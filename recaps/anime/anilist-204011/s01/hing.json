@@ -1,0 +1,182 @@
+{
+  "pages": [
+    {
+      "content_hash": "1798dbe7b2923a88a42ac35bb99b78dbbfa5ae233f1806efe3508314bd550a66",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha Yoshina ko ek enigmatic red phone card milta hai, aur jab uski childhood friend Sakurako Amamiya gayab hoti hai, toh wo Psyren ke dangerous game mein phas jata hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sakurako Amamiya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Mysterious Disappearance"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Searching for Amamiya"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakurako Amamiya",
+            "roleBadge": "Friend",
+            "statusLine": "Missing"
+          }
+        ],
+        "hook_title": "Red Phone Card Ka Raaz",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Ageha sach mein Psyren ki duniya mein pohoch payega?",
+        "prev_bridge": "Starting the journey with a mysterious card.",
+        "pulse_lines": [
+          "Ageha ko ek mysterious red phone card milta hai.",
+          "Amamiya achanak se disappear ho jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4e0666d15317a7b660d1394e8b8fadd432191660e1ca06bdc1f3e69f98bae29e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Phone card ka use karke Ageha ek desolate aur hostile future world mein teleport ho jata hai, jahan monstrous creatures har jagah shikar ki talash mein ghoom rahe hain.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Welcome To Wasteland"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Surviving Wasteland"
+          }
+        ],
+        "hook_title": "Entering Psyren World",
+        "is_major_twist": false,
+        "next_up_hook": "Survival ki is pehli ladai mein kya wo bach payega?",
+        "prev_bridge": "Stepping into the unknown wasteland.",
+        "pulse_lines": [
+          "Ageha ek desolate aur dangerous wasteland mein enter karta hai.",
+          "Tapoise jaise dangerous creatures se samna hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7eb0bc813d36def419b80ab1907c2519917022cceb51888627a2047b41214076",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Deadly Tapoise monsters ke attack ke beech Ageha apni jaan bachane ke liye desperate struggle karta hai, aur use pata chalta hai ki ye game kitna brutal hai.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Brutal Struggle"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Fighting Monsters"
+          }
+        ],
+        "hook_title": "First Deadly Encounter",
+        "is_major_twist": false,
+        "next_up_hook": "Kya koi aur bhi survivor is dangerous world mein bacha hai?",
+        "prev_bridge": "Facing terrifying creatures in the wasteland.",
+        "pulse_lines": [
+          "Deadly monsters ke samne jaan bachane ki koshish.",
+          "Survival instincts ki asli pariksha shuru hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d04ae15f32d5d06732e737dc1bdda4bec6ecb2d5412d02955bc39b50384ab42f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Wasteland ke andar kuch naye survivors se mulakat hoti hai, jo is deadly secret organization ke sach ko samjhane mein Ageha ki help karte hain.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Setup",
+            "title": "New Alliances"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Finding Allies"
+          }
+        ],
+        "hook_title": "Allies And Secrets",
+        "is_major_twist": true,
+        "next_up_hook": "Agla game aur bhi zyada khatarnak hone wala hai.",
+        "prev_bridge": "Discovering survivors in the hostile world.",
+        "pulse_lines": [
+          "Achanak kuch naye faces samne aate hain.",
+          "Psyren ke raaz khulne ki shuruat hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s01",
+  "work_key": "anilist:204011"
+}
