@@ -1,0 +1,432 @@
+{
+  "pages": [
+    {
+      "content_hash": "d516220e8f33d52b1524096b8701bcb9e5e3e43b87538aa1d667448a7f3b1a12",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha Yoshina ko ek ajeebo-garib red phone card milta hai, aur jab uski childhood friend Sakurako Amamiya gayab ho jati hai, tab wo Psyren naam ke secret organization ki talaash shuru karta hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha Yoshina"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sakurako Amamiya"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Psyren"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Mysterious Disappearance"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Active student searching for clues"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakurako Amamiya",
+            "roleBadge": "Key Figure",
+            "statusLine": "Missing classmate"
+          }
+        ],
+        "hook_title": "Red Calling Card",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya raaz khulenge jab game ka asli face samne aayega?",
+        "prev_bridge": "Red phone card aur mysterious disappearances ki shuruat.",
+        "pulse_lines": [
+          "Ageha ek mysterious red phone card ke zariye ek dangerous game mein phass jata hai.",
+          "Sakurako Amamiya ke sudden gayab hone ke baad, tension aur mystery badhti chali jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8d5474b780718565d20c497399fbde4d0c87fc1f11ba656a87c4e366585b7cd6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha gehre rahasya ke andar kadam rakhta hai jahan use pata chalta hai ki ye khel kitna jaanleva hai, aur use apni survival ke liye apni saari taqat aur dimag ka istemal karna padta hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Into The Unknown"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha",
+            "roleBadge": "Protagonist",
+            "statusLine": "Struggling to survive"
+          }
+        ],
+        "hook_title": "Entering The Game",
+        "is_major_twist": false,
+        "next_up_hook": "Khatre aur badhte hain jab naye dushman samne aate hain.",
+        "prev_bridge": "Ageha ne Psyren ke andar apna pehla kadam rakha.",
+        "pulse_lines": [
+          "Ageha ka samna ek naye aur khatarnak duniya se hota hai.",
+          "Survival ki is ladai mein har kadam par naye challenges milte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c7fceea1ce1de2697ea160a63fe371b3979b0b329eb853088ed6975d2f6b956c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Is episode mein worldbuilding aur mazeed expand hoti hai, jahan Ageha ko samajh aata hai ki ye organization sirf ek game nahi balki ek bohot bada conspiracy hai.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Deepening Conspiracy"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha",
+            "roleBadge": "Protagonist",
+            "statusLine": "Uncovering secrets"
+          }
+        ],
+        "hook_title": "Shadows And Secrets",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Ageha aur uske sathi is deadly trap se bach payenge?",
+        "prev_bridge": "Game ki asliyat ke thode aur sanket milte hain.",
+        "pulse_lines": [
+          "Sazishein aur geheri hoti hain jab naye log is dark world se judte hain.",
+          "Har ek raaz ek naya sawal khada karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "01e84903c6595dcdd1f03781defd3e4440035049621024ea59fc9ae21e41f3e6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Apne doston ko bachane ki chah mein Ageha aur aage badhta hai, aur is deadly environment mein khud ko sabit karne ke liye naye steps uthata hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Unwavering Will"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha",
+            "roleBadge": "Protagonist",
+            "statusLine": "Determined to fight back"
+          }
+        ],
+        "hook_title": "Test Of Resolve",
+        "is_major_twist": false,
+        "next_up_hook": "Agli chunautiyan aur bhi zyada bhayanak hone wali hain.",
+        "prev_bridge": "Ageha ka irada aur pakka ho jata hai.",
+        "pulse_lines": [
+          "Ageha ki kshamata aur uski willpower ka bada test hota hai.",
+          "Tension apke peak par hoti hai jab khatra kareeb aa jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1579c4403eaeaafaab4452c59d55d2cb991779e2ea1911758f0b36147f1da2a7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha Yoshina ko apne mission mein naye sanket milte hain aur wo apni tayari shuru karta hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha Yoshina"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Tayari"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Active student searching for clues"
+          }
+        ],
+        "hook_title": "Khatre Ke Saaye Mein",
+        "is_major_twist": false,
+        "next_up_hook": "Agli musibat aur bhi badi hone wali hai.",
+        "prev_bridge": "Pichli kadi se jude rahte hue safar aage badhta hai.",
+        "pulse_lines": [
+          "Ageha apni talash jari rakhta hai",
+          "Khatra aur bhi kareeb aa jata hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "442ed5bdd17e74dc35b194e4b7602cf7cb8d7a44ce8346da4da5cacef0ae8b56",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Safar mein naye halaat ka samna karte hue Ageha aur uske sathi aage ki chhalang lagate hain.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Rahasya Ki Khoj"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Ageha",
+            "roleBadge": "Fighter",
+            "statusLine": "Determined to fight back"
+          }
+        ],
+        "hook_title": "Anjaan Rahon Par",
+        "is_major_twist": false,
+        "next_up_hook": "Khatra abhi tala nahi hai.",
+        "prev_bridge": "Sanketon ki pichli kadi.",
+        "pulse_lines": [
+          "Sajagta aur chaukasi badh jati hai",
+          "Rahasya gehre hote chale jate hain"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8483aac5eac6253416f007aa83866cfc66991668bb27d27ea87705c43f9ce587",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sakurako Amamiya ki yaad mein Ageha aur zyada dridh sankalp ho jata hai.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sakurako Amamiya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Dridh Sankalp"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakurako Amamiya",
+            "roleBadge": "Missing",
+            "statusLine": "Missing classmate"
+          }
+        ],
+        "hook_title": "Tension Ka Mahual",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale din aur bhi kathin honge.",
+        "prev_bridge": "Aatmavishwas ke sath naye raste.",
+        "pulse_lines": [
+          "Mahual mein tanav bana rehta hai",
+          "Har kadam par naya imtihan hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d1f15064d4bbaef7be96bc70cec3c6a75961592c3dfd46149572abe536da2c77",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Psyren ke baare mein naye tathya samne aate hain jo sthiti ko aur bhi rochak bana dete hain.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Psyren"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Naye Tathya"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Active student searching for clues"
+          }
+        ],
+        "hook_title": "Chunautiyon Ka Samna",
+        "is_major_twist": false,
+        "next_up_hook": "Rahasya se parda uthne ka waqt kareeb hai.",
+        "prev_bridge": "Pichli khoj ka asar.",
+        "pulse_lines": [
+          "Halat tezi se badalte hain",
+          "Koshishein jari rehti hain"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bfcd518ca0bf0d2f6772d8ecfcf1ea291c03d1bc0fedf6fc1a9f0394b937f244",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha apne lakshya ki taraf ek aur mazboot kadam badhata hai aur apne doston ke sath khada hota hai.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Mazboot Kadam"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Ageha",
+            "roleBadge": "Fighter",
+            "statusLine": "Determined to fight back"
+          }
+        ],
+        "hook_title": "Antim Padav Ki Ore",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bhi rochak hoga.",
+        "prev_bridge": "Safar ka naya mod.",
+        "pulse_lines": [
+          "Safar ka agla rukh tay hota hai",
+          "Josh aur junoon barkrar hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6ba5ca4facba001756d7d29e5b80c4bd6a28b09c2537e99b1b0510a08c7841a4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ageha Yoshina apni talash ke dauran ek naye mod par pahunchta hai, jahan uska samna nayi chunautiyo aur rahasyamayi halato se hota hai.",
+            "epRef": "Ch 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ageha Yoshina"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "CHAPTER 10",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ageha Yoshina",
+            "roleBadge": "Protagonist",
+            "statusLine": "Talaash mein aage badhta hua"
+          }
+        ],
+        "hook_title": "Ek Naya Safar Aur Anjaan Khatra",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale safar mein rahasya aur gehre honge.",
+        "prev_bridge": "Pichle safar ka silsila yahan jari rehta hai.",
+        "pulse_lines": [
+          "Safar mein naye raaste khulte hain.",
+          "Ageha apne maqsad ki taraf badhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "anilist:204011"
+}
