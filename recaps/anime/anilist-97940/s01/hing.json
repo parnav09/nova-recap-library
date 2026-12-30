@@ -1,0 +1,1303 @@
+{
+  "pages": [
+    {
+      "content_hash": "96c5451810fde2553ce15dbe3a477f6cb3c61ef1978ebed6a0ef6f1275e41b74",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta aur Yuno dono ek church ke paas chhote bachche ke roop mein milte hain, jahan bade hokar Yuno ek genius mage banta hai jabki Asta bina kisi magical ability ke struggle karta hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuno"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Magic-less orphan with anti-magic power"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Yuno",
+            "roleBadge": "Rival",
+            "statusLine": "Prodigy mage with four-leaf clover grimoire"
+          }
+        ],
+        "hook_title": "Asta aur Yuno ka Safar",
+        "is_major_twist": false,
+        "next_up_hook": "Asta aur Yuno ka promise unhe capital tak le jata hai.",
+        "prev_bridge": "Starting the journey of two rival orphans in a magic-dominated world.",
+        "pulse_lines": [
+          "Jahan magic hi sab kuch hai, wahan Asta bina magic ke paida hota hai.",
+          "Yuno ko ek powerful grimoire milta hai aur Asta ko mysterious anti-magic power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2392889e8ab83d57236bdad20fbb2eaa2749323c56625b03a481957a4ea48f56",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta aur Yuno ek doosre ke sath Wizard King banne ka wada karte hain, jo unke future ke dangerous adventures aur magic knight exams ki shuruat banta hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Wizard King"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Determined to prove his worth"
+          }
+        ],
+        "hook_title": "The Boys' Promise",
+        "is_major_twist": false,
+        "next_up_hook": "Royal Capital ki taraf unka pehla kadam.",
+        "prev_bridge": "Promising each other to reach the peak of the Clover Kingdom.",
+        "pulse_lines": [
+          "Dono dost bachpan ki kasam khate hain ki woh Wizard King banenge.",
+          "Ek sankalp jo unke beech ke fierce competition ko aur badha deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cd0f1fbba0e98400fa4484259ae23e595d4312bb35737a2fea9058f66b25f8b9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta aur Yuno Royal Capital pahunchte hain jahan unka samna arrogant nobles aur aane wale Magic Knight entrance exam ki kathinaiyon se hota hai.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Royal Capital"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "entityType": "LOCATION",
+            "episodeRoleSummary": [],
+            "name": "Royal Capital",
+            "roleBadge": "Setting",
+            "statusLine": "Center of Clover Kingdom politics and magic"
+          }
+        ],
+        "hook_title": "To the Royal Capital",
+        "is_major_twist": false,
+        "next_up_hook": "Entrance exam ka shuru hona baaki hai.",
+        "prev_bridge": "Arriving at the magnificent Royal Capital for the upcoming exams.",
+        "pulse_lines": [
+          "Clover Kingdom ke grand capital mein naye log aur naye challenges milte hain.",
+          "Asta apni unique powers ke sath bade sheher mein kadam rakhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ad600a6e94d03603ed96764cc544783b88e6d6e2f2449c4ee9fe4af776c316a6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Magic Knights entrance exam ke dauran Asta apni anti-magic sword ka use karke sabhi ko chhaunk deta hai jabki Yuno apni exceptional wind magic se captains ka dhyan khinchta hai.",
+            "epRef": "Ep 4",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "entityType": "FACTION",
+            "episodeRoleSummary": [],
+            "name": "Magic Knights",
+            "roleBadge": "Organization",
+            "statusLine": "Elite military forces of the kingdom"
+          }
+        ],
+        "hook_title": "The Magic Knights Entrance Exam",
+        "is_major_twist": false,
+        "next_up_hook": "Kaunsa squad chunega in dono ko?",
+        "prev_bridge": "Demonstrating raw skills in front of the stern Magic Knight captains.",
+        "pulse_lines": [
+          "Kareeb sabhi captains ke samne candidates apni taqat ka pradarshan karte hain.",
+          "Asta bina magic ke bhi apni hatasha ko peeche chhodkar sabko hairaan karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "db744514ba021f66f786f3e003ec98f42b00f42ef87da3f3e22ea150411c7f51",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Exam ke ant mein Yuno ko Golden Dawn chunti hai aur aakhirkar Yami Sukehiro Asta ko Black Bulls squad mein shamil kar leta hai, jisse unke sapne ki shuruat hoti hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Black Bulls"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yami Sukehiro"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Yami Sukehiro",
+            "roleBadge": "Captain",
+            "statusLine": "Captain of the Black Bulls squad"
+          },
+          {
+            "entityType": "FACTION",
+            "episodeRoleSummary": [],
+            "name": "Black Bulls",
+            "roleBadge": "Squad",
+            "statusLine": "Notorious squad known as problem children"
+          }
+        ],
+        "hook_title": "The Path to the Wizard King",
+        "is_major_twist": false,
+        "next_up_hook": "Black Bulls ke sath Asta ka naya safar shuru hota hai.",
+        "prev_bridge": "Joining respective squads to begin the long climb toward becoming Wizard King.",
+        "pulse_lines": [
+          "Selection ke baad squads mein bharti hone ka faisla hota hai.",
+          "Asta ke liye naya rasta khulta hai jabki Yuno ko top squad milti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e74f8dfa1e231091a4944e98f07cb98f1ccdef4dd3ffa15dd105dcd06d630e3d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta jab apne naye squad Black Bulls ke hideout mein enter karta hai, toh use pata chalta hai ki yeh sabhhi ajeeb aur chaotic characters se bhara hua hai.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "Black Bulls"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Entered Black Bulls base"
+          }
+        ],
+        "hook_title": "The Black Bulls Hideout",
+        "is_major_twist": false,
+        "next_up_hook": "Ek aur naya recruit squad mein shamil hone aata hai.",
+        "prev_bridge": "Black Bulls ke sath Asta ka naya safar shuru hota hai.",
+        "pulse_lines": [
+          "Asta apne naye squad ke base par pahunchta hai.",
+          "Sabhhi members ka ajeeb aur wild raw roop saamne aata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "960606c13c46f4e7bff29850e39ed83008ae2dcde27026441fa10bfbd96382f0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Squad mein ek aur naya member Noelle Silva judti hai, jise apna magic control karne mein mushkil hoti hai lekin woh apne royal status par garv karti hai.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Noelle Silva"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Noelle Silva",
+            "roleBadge": "Deuteragonist",
+            "statusLine": "New royal recruit"
+          }
+        ],
+        "hook_title": "The Other New Recruit",
+        "is_major_twist": false,
+        "next_up_hook": "Pehli mission par jaane ka waqt aa gaya hai.",
+        "prev_bridge": "Asta apne naye squad ke base par pahunchta hai.",
+        "pulse_lines": [
+          "Noelle Silva squad mein entry leti hai.",
+          "Uska royal background aur magic control ek naya angle lata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a0f116880b557156618b1aa8dddc0d7e2b874c5d88535aa1f95678ee25c2da19",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta aur Noelle ko ek chhote gaon mein wild boars ko pakdne ka pehla mission milta hai, jahan unhe team work ki asli ahmiyat samajh aati hai.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "On first mission"
+          }
+        ],
+        "hook_title": "Go! Go! First Mission",
+        "is_major_twist": false,
+        "next_up_hook": "Khatarnak beasts ke khilaf asli ladai shuru hoti hai.",
+        "prev_bridge": "Squad mein ek aur naya member Noelle Silva judti hai.",
+        "pulse_lines": [
+          "Asta aur Noelle ko ek gaon mein mission milta hai.",
+          "Boar hunting ke dauran asli chunauti saamne aati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "95cca0b8d60076602c9af49525bf981656e34b5eb87cf5fb7d192b7691e3f1cc",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Mission ke beech mein achanak khatarnak beasts hamla kar dete hain, jisse Asta aur Noelle ko apni puri taqat lagakar gaon ke logon ko bachana padta hai.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Fighting beasts"
+          }
+        ],
+        "hook_title": "Beasts",
+        "is_major_twist": false,
+        "next_up_hook": "Gaon ki suraksha ke liye antim kadam uthana hoga.",
+        "prev_bridge": "Asta aur Noelle ko ek chhote gaon mein wild boars ka mission milta hai.",
+        "pulse_lines": [
+          "Mission ke dauran danger badh jata hai.",
+          "Asta aur Noelle apni takat ka istemal karke kharaab sthiti sambhalte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ef920dd9e7e0455da1bcf4d0246dc75991a83c7150e3046b71195434e297d24e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaon walon ki raksha karte hue Asta aur Noelle apne darr par kabu paate hain aur Black Bulls ke roop mein apni pehli jeet darj karke wapas lautte hain.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Victorious on first mission"
+          }
+        ],
+        "hook_title": "Those Who Protect",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ke safar mein aur bhi bade khatre intezaar kar rahe hain.",
+        "prev_bridge": "Mission ke beech mein achanak khatarnak beasts hamla kar dete hain.",
+        "pulse_lines": [
+          "Asta aur Noelle sabhi ki raksha karne mein safal hote hain.",
+          "Unke beech ek naya trust aur bond banta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "85d429d31a8d53bc928d9b71e47517e8ea2940ac4b3ec466b8fa9d1f4eb0d6d9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Asta aur Yuno capital ke castle town pahunchte hain, tab unhe waha ke halaat dekhne ko milte hain aur unka samna kuch alag vyaktiyon se hota hai.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuno"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist-AntiMagicSprouter-11-15-B11E11A11S11D11F11G11H11I11J11K11L11M11N11O11P11Q11R11S11T11U11V11W11X11Y11Z11A11B11C11D11E11F11G11H11I11J11K11L11M11N11O11P11Q11R11S11T11U11V11W11X11Y11Z11A12B12C12D12E12F12G12H12I12J12K12L12M12N12O12P12Q12R12S12T12U12V12W12X12Y12Z12A13B13C13D13E13F13G13H13I13J13K13L13M13N13O13P13Q13R13S13T13U13V13W13X13Y13Z13A14B14C14D14E14F14G14H14I14J14K14L14M14N14O14P14Q14R14S14T14U14V14W14X14Y14Z14A15B15C15D15E15F15G15H15I15J15K15L15M15N15O15P15Q15R15S15T15U15V15W15X15Y15Z15A16B16C16D16E16F16G16H16I16J16K16L16M16N16O16P16Q16R16S16T16U16V16W16X16Y16Z16A17B17C17D17E17F17G17H17I17J17K17L17M17N17O17P17Q17R17S17T17U17V17W17X17Y17Z17A18B18C18D18E18F18G18H18I18J18K18L18M18N18O18P18Q18R18S18T18U18V18W18X18Y18Z18A19B19C19D19E19F19G19H19I19J19K19L19M19N19O19P19Q19R19S19T19U19V19W19X19Y19Z19A20B20C20D20E20F20G20H20I20J20K20L20M20N20O20P20Q20R20S20T20U20V20W20X20Y20Z20A21B21C21D21E21F21G21H21I21J21K21L21M21N21O21P21Q21R21S21T21U21V21W21X21Y21Z21A22B22C22D22E22F22G22H22I22J22K22L22M22N22O22P22Q22R22S22T22U22V22W22X22Y22Z22A23B23C23D23E23F23G23H23I23J23K23L23M23N23O23P23Q23R23S23T23U23V23W23X23Y23Z23A24B24C24D24E24F24G24H24I24J24K24L24M24N24O24P24Q24R24S24T24U24V24W24X24Y24Z24A25B25C25D25E25F25G25H25I25J25K25L25M25N25O25P25Q25R25S25T25U25V25W25X25Y25Z25A26B26C26D26E26F26G26H26I26J26K26L26M26N26O26P26Q26R26S26T26U26V26W26X26Y26Z26A27B27C27D27E27F27G27H27I27J27K27L27M27N27O27P27Q27R27S27T27U27V27W27X27Y27Z27A28B28C28D28E28F28G28H28I28J28K28L28M28N28O28P28Q28R28S28T28U28V28W28X28Y28Z28A29B29C29D29E29F29G29H29I29J29K29L29M29N29O29P29Q29R29S29T29U29V29W29X29Y29Z29A30B30C30D30E30F30G30H30I30J30K30L30M30N30O30P30Q30R30S30T30U30V30W30X30Y30Z30A31B31C31D31E31F31G31H31I31J31K31L31M31N31O31P31Q31R31S31T31U31V31W31X31Y31Z31A32B32C32D32E32F32G32H32I32J32K32L32M32N32O32P32Q32R32S32T32U32V32W32X32Y32Z32",
+            "statusLine": "Exploring the Capital"
+          }
+        ],
+        "hook_title": "Castle Town Ke Din",
+        "is_major_twist": false,
+        "next_up_hook": "Wizard King ka saamna hota hai aur ek naya safar shuru hota hai.",
+        "prev_bridge": "Pichle mission ke baad ab sabhi naye ilaqe mein hain.",
+        "pulse_lines": [
+          "Asta aur Yuno castle town mein apne alag safar par nikalte hain.",
+          "Kuch naye logo se milkar unhe duniya ki sachai ka pata chalta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3a606843d24b1e9d11032553b88ba268386b43412572a6bb11f9525cf6c1016b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Wizard King Julius achanak waha aate hain, toh sabhi hairan reh jate hain aur Asta ke anokhe anti-magic grimoire ko dekhkar unme ek alag utsukta jagti hai.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wizard King"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Julius",
+            "roleBadge": "Wizard King",
+            "statusLine": "Observed Asta"
+          }
+        ],
+        "hook_title": "Wizard King Ka Milan",
+        "is_major_twist": false,
+        "next_up_hook": "Wizard King ki nazar mein Asta aur Yuno ka agla padaav shuru hota hai.",
+        "prev_bridge": "Castle town ki galiyon mein Asta aur Yuno ghum rahe the.",
+        "pulse_lines": [
+          "Wizard King khud samne aate hain aur Asta ko dekhte hain.",
+          "Yuno ke sath Asta ki takat ka naya roop samne aata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1fd552e9fda3e76412410d15184fe67dd87d845577236fb88074b6268b1d5ff2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Wizard King ke samne Asta aur Yuno apni baatein rakhte hain, jisse unhe yeh samajh aata hai ki Wizard King banne ke liye kitni kathinaiyon ka samna karna padega.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wizard King"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Yuno",
+            "roleBadge": "Rival",
+            "statusLine": "Focused"
+          }
+        ],
+        "hook_title": "Wizard King Ki Baatein",
+        "is_major_twist": false,
+        "next_up_hook": "Ek naye dungeon ki khabar milti hai jo sabhi ko wahan khich kar le jati hai.",
+        "prev_bridge": "Julius ke samne dono ne apni takat aur sapne dikhaye the.",
+        "pulse_lines": [
+          "Wizard King ke sath aage ki charcha hoti hai.",
+          "Sabhi ko apne sapno ki taraf aur dhyan dene ko milta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6078adaa51137d000671e7320fc0c8ab0c52cfff79e2ccdd8fe0eac638c09f09",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab ek rahasyamayi dungeon milta hai, tab Asta aur uski team uske andar ghuste hain jahan unhe purani takatein aur traps ka samna karna padta hai.",
+            "epRef": "Ep 14",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 14",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Noelle Silva",
+            "roleBadge": "Mage",
+            "statusLine": "Entered Dungeon"
+          }
+        ],
+        "hook_title": "Dungeon Ki Khoj",
+        "is_major_twist": false,
+        "next_up_hook": "Dungeon ke andar Diamond Kingdom ke mages ka samna hota hai.",
+        "prev_bridge": "Wizard King se milne ke baad ab naya mission shuru ho gaya tha.",
+        "pulse_lines": [
+          "Achanak ek purana dungeon milta hai jahan khatre chupe hain.",
+          "Team banakar sabhi us dungeon ke andar qadam rakhte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 14,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d24f24e1d536ab01871014fd8105a135fd2abd829991ba4e9db74f595874b9ad",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon ke andar jab Diamond Kingdom ke khatarnak mages aate hain, tab Asta aur Yuno dono ko apni saari takat lagakar unse mukabla karna padta hai.",
+            "epRef": "Ep 15",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 15",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Diamond Mage",
+            "roleBadge": "Enemy",
+            "statusLine": "Attacking"
+          }
+        ],
+        "hook_title": "Diamond Mage Ka Hamla",
+        "is_major_twist": true,
+        "next_up_hook": "Dungeon ke andar aur bhi bhayankar yuddh hone wala hai.",
+        "prev_bridge": "Sabhi log dungeon ke andar khofnaak mahol mein pahunch chuke the.",
+        "pulse_lines": [
+          "Diamond Kingdom ke mages achanak hamla kar dete hain.",
+          "Asta aur uske dosto ko apni jaan bachane ke liye ladi karni padti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 15,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e7b0f2bd6d277bafa055b5c7db3a662b5e7c86756f69aa6b4f1d6e7910bc55fd",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta ne apne dosto ko bachane ke liye apni puri takat laga di, aur saare dushman hairan reh gaye jab usne apni anti-magic ka kamaal dikhaya.",
+            "epRef": "Ep 16",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Dosti Ka Imtihan"
+          }
+        ],
+        "display_label": "EPISODE 16",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist, Magic Knight Rookie",
+            "statusLine": "Fighting in dungeon"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Yuno",
+            "roleBadge": "Rival, Magic Knight Rookie",
+            "statusLine": "Supporting allies"
+          }
+        ],
+        "hook_title": "Dosti Ki Takat",
+        "is_major_twist": false,
+        "next_up_hook": "Aage dekhiye kaise ek naya vinashak samne aata hai.",
+        "prev_bridge": "Pichli ladai ke baad sabhi ka dhyan dungeon ke rahasya par tha.",
+        "pulse_lines": [
+          "Asta aur uske dosti ka asli imtihan shuru ho chuka hai.",
+          "Dungeon ke andar khatra lagatar badhta hi ja raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 16,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bf9d29223e9e994f688e938ee5d4dd544cf0bae878f6b4cfd6de0a4ff6cda268",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Mars ke sath khunkhaar yuddh ke dauran, Asta ne ek aisi shakti ka prayog kiya jisne sabhi ko chintit kar diya aur dushman ki chaal ko nakam kar diya.",
+            "epRef": "Ep 17",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Mars"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Aakhri Vaar"
+          }
+        ],
+        "display_label": "EPISODE 17",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Mars",
+            "roleBadge": "Diamond Mage",
+            "statusLine": "Defeated in battle"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Exhausted after fight"
+          }
+        ],
+        "hook_title": "Vinashak Ka Aagman",
+        "is_major_twist": false,
+        "next_up_hook": "Yaadein aur purane raj ab samne aane wale hain.",
+        "prev_bridge": "Dungeon ke andar Mars ke sath ghamasaan yuddh chal raha tha.",
+        "pulse_lines": [
+          "Ek aisi takat samne aati hai jo sab kuch tabaah kar sakti hai.",
+          "Asta ko apni seemaon se pare ja kar ladna padta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 17,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c85549bc209dc2a73d6842d8244cd28a1a018fc59832178b7ec9647187dc822b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuddh ke ant mein Mars ke atit ki dardnak yaadein samne aayin, jisse pata chala ki use kaise ek hathyara banaya gaya tha.",
+            "epRef": "Ep 18",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Mars"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Atit Ka Sach"
+          }
+        ],
+        "display_label": "EPISODE 18",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Mars",
+            "roleBadge": "Diamond Mage",
+            "statusLine": "Reflecting on past"
+          }
+        ],
+        "hook_title": "Purani Yaadein",
+        "is_major_twist": false,
+        "next_up_hook": "Ab sabhi wapas apni rajdhani ki taraf lautte hain.",
+        "prev_bridge": "Dungeon ab dhah chuka tha aur sabhi bahar aa rahe the.",
+        "pulse_lines": [
+          "Har yoddha ke peechhe ek dardnak kahani chhupi hoti hai.",
+          "Mars aur Fana ke atit ke panne khulte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 18,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4b7d65ead04cd27bff4a1153016736702db5fc53ca5f98ecc601eb39ba79829a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon mission ke safal hone ke baad Asta aur uske sathi apne rajya lautte hain, jahan unhe unke sahas ke liye shabashi milti hai.",
+            "epRef": "Ep 19",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Wapsi Ka Safar"
+          }
+        ],
+        "display_label": "EPISODE 19",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Returning home"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Noelle Silva",
+            "roleBadge": "Royal Magic Knight",
+            "statusLine": "Travelling with squad"
+          }
+        ],
+        "hook_title": "Vinash Aur Uddhar",
+        "is_major_twist": false,
+        "next_up_hook": "Rajdhani mein ek badi sabha hone wali hai.",
+        "prev_bridge": "Mission khatam ho chuka tha aur sabhi apne ghar ki ore chal pade the.",
+        "pulse_lines": [
+          "Sankat talne ke baad naye kadmo ki shuruwat hoti hai.",
+          "Sabhi Magic Knights apni jeet ka جشن manate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 19,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a4777d3b959804d87655b5634bf2d793599461276f5855cb63f2d8f816c799ab",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asta aur Yuno rajdhani pahunchte hain jahan unki mulakat bade-bade mantriyon aur Wizard King se hoti hai, jo unke pichle karno se prabhavit hain.",
+            "epRef": "Ep 20",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuno"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Royal Darbar"
+          }
+        ],
+        "display_label": "EPISODE 20",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "In Royal Capital"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Yuno",
+            "roleBadge": "Rival",
+            "statusLine": "In Royal Capital"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Julius",
+            "roleBadge": "Wizard King",
+            "statusLine": "Meeting rookies"
+          }
+        ],
+        "hook_title": "Rajdhani Mein Sabha",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ki chunautiyaan aur bhi kathin hone wali hain.",
+        "prev_bridge": "Sabhi Magic Knights rajdhani ke mukhya sabhagar mein ikatthe ho chuke the.",
+        "pulse_lines": [
+          "Clover Kingdom ki rajdhani mein sabhi sadasy ikatthe hote hain.",
+          "Wizard King ke samne naye rahasya khulne wale hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 20,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c962b35cafe421769ee0b32d6c7c7818c93121a849a252ac42ae13ca3bfa468c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Royal Capital mein achanak dushmanon ka hamla shuru ho jata hai, jisse afra-tafri mach jati hai aur Asta apni taqat se nagrikon ki raksha karne ke liye kood padta hai.",
+            "epRef": "Ep 21",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Royal Capital"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Capital par Hamla"
+          }
+        ],
+        "display_label": "EPISODE 21",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Protecting citizens from sudden attack."
+            ],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Fighting invaders in capital"
+          }
+        ],
+        "hook_title": "Capital Riot",
+        "is_major_twist": false,
+        "next_up_hook": "Wild magic dance shuru hone wala hai.",
+        "prev_bridge": "Capital mein naye sankat ki shuruwat.",
+        "pulse_lines": [
+          "Royal Capital par achanak hamla ho jata hai",
+          "Asta aur baaki knights sabko bachane ke liye nikalte hain"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 21,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "96e39c92e854ef140543793d46febd32eb31d5c55cf1f009562165520ac0255d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuddh ka maidan aur bhi bhayankar ho jata hai jab dushman apne khatarnak spells ka upyog karke sabhi ko chunouti dete hain aur Asta unka samna karta hai.",
+            "epRef": "Ep 22",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Wild Magic Dance"
+          }
+        ],
+        "display_label": "EPISODE 22",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Fighting fierce enemies with anti-magic."
+            ],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Battling strong enemies"
+          }
+        ],
+        "hook_title": "Wild Magic Dance",
+        "is_major_twist": false,
+        "next_up_hook": "Crimson Lion King maidan mein utarte hain.",
+        "prev_bridge": "Capital riot aur bhayanak hota ja raha hai.",
+        "pulse_lines": [
+          "Dushman apni bhayanak jaadu ka pradarshan karte hain",
+          "Asta aur uske sathi kathin paristhiti mein faste hain"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 22,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "289da75b2805fd76985acf3dfe7eafdb6489fc4b0c413ca9457be862d5a43e40",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Crimson Lion King squad ke leader Fuegoleon maidan mein aakar sthiti ko niyantrit karte hain aur Asta ko apni kshamtaon ka aur behtar upyog karne ki sikh dete hain.",
+            "epRef": "Ep 23",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Crimson Lion King ki Entry"
+          }
+        ],
+        "display_label": "EPISODE 23",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Observing squad leaders in action."
+            ],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Learning under Crimson Lions"
+          }
+        ],
+        "hook_title": "The Crimson Lion King",
+        "is_major_twist": false,
+        "next_up_hook": "Achanak poori jagah par andhera chhane lagta hai.",
+        "prev_bridge": "Crimson Lions ki entry se asha jagti hai.",
+        "pulse_lines": [
+          "Fuegoleon aur unki sena morcha sambhalti hai",
+          "Asta apne saahas ka parichay deta hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 23,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "20821ed3b59fa834fe58689b686be5f58e9c342ad5f1b07b7b3b9dd03191e2d9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek rahasyamayi jaadu ke karan poori capital mein black-out ho jata hai aur ishi dauran Fuegoleon par ek jaanleva hamla hota hai jo sabko dang kar deta hai.",
+            "epRef": "Ep 24",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Fuegoleon"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Rahasyamayi Blackout"
+          }
+        ],
+        "display_label": "EPISODE 24",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Witnessing the devastating attack."
+            ],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Shocked by sudden tragedy"
+          }
+        ],
+        "hook_title": "Blackout",
+        "is_major_twist": true,
+        "next_up_hook": "Is kathin adversity ka samna kaise hoga?",
+        "prev_bridge": "Blackout ke baad darr ka mahaul ban jata hai.",
+        "pulse_lines": [
+          "Achanak sabhi jagah andhera aur sannata chha jata hai",
+          "Fuegoleon par bada hamla hota hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 24,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b4e275a0ea7e240000535d211f8444165076ddd7d1a639b6777e01ba9ad9da42",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Bhaari nuksan aur adversity ke bawajood Asta aur uske sathi apne hosle ko buland rakhte hain aur is sankat se ladne ke liye ekjut ho kar samne aate hain.",
+            "epRef": "Ep 25",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Adversity ka Samna"
+          }
+        ],
+        "display_label": "EPISODE 25",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Inspiring others to keep fighting."
+            ],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Determined to fight back"
+          }
+        ],
+        "hook_title": "Adversity",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ki yatra mein aur bhi naye rahasya khulenge.",
+        "prev_bridge": "Adversity ke samay sabhi ka sankalp mazboot hota hai.",
+        "pulse_lines": [
+          "Is badi chunouti ke samne sabhi sadasy khade hain",
+          "Asta haar na manne ka sankalp leta hai"
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 25,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8ba4f5088de20f2a2bc9a8a727fe4a48193151b1d45bdad544a4a0ec731b8879",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Khatarnak halat mein Asta apne dushmano ka samna karta hai aur haar na manne ki apni zid se sabko hairan kar deta hai.",
+            "epRef": "Ep 26",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asta"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Zakhmi Sher"
+          }
+        ],
+        "display_label": "EPISODE 26",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist, Anti-Magic User",
+            "statusLine": "Fighting while injured"
+          }
+        ],
+        "hook_title": "Wounded Beasts ka Sangharsh",
+        "is_major_twist": false,
+        "next_up_hook": "Light ki chamak sab kuch badal degi.",
+        "prev_bridge": "Pichli ladai ke baad sabhi zakhmi hain.",
+        "pulse_lines": [
+          "Asta aur uske sathi naye sankat mein hain.",
+          "Zakhmi halat mein bhi ladne ka jazba dikhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 26,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a00bc962a544df1c2aa2dce587a2ca155a1c7095254f9f1c8a33a1e78d38b956",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Tez roshni ke beech ek naya khulasa hota hai, jo sabhi ke rasto ko prabhavit karta hai aur nayi chunoutiya khadi karta hai.",
+            "epRef": "Ep 27",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Roshni ka Safar"
+          }
+        ],
+        "display_label": "EPISODE 27",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Pushing limits"
+          }
+        ],
+        "hook_title": "Ujala aur Andhera",
+        "is_major_twist": false,
+        "next_up_hook": "Dil ki baatein ab khulkar samne aayengi.",
+        "prev_bridge": "Wounded Beasts ke baad roshni phailti hai.",
+        "pulse_lines": [
+          "Light ka rahasya samne aata hai.",
+          "Yoddha apni taqat ka naya istemal karte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 27,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9aca5bcbe8f5f423ce4c08a7f2634d02df036d1cff0de2d593cebbc273998535",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kirdar apne andar ke jazbaat ko pehchante hain aur apne lakshya ke prati aur zyada samarpit ho jate hain is mushkil daur mein.",
+            "epRef": "Ep 28",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Sacha Pyar aur Lakshya"
+          }
+        ],
+        "display_label": "EPISODE 28",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Reflecting on goals"
+          }
+        ],
+        "hook_title": "Dil ki Baat aur Jazbaat",
+        "is_major_twist": false,
+        "next_up_hook": "Naya rasta abhi tay karna baki hai.",
+        "prev_bridge": "Light ke baad ab jazbaat jude hain.",
+        "pulse_lines": [
+          "Rishton mein gehrayi aati hai.",
+          "Apno ke liye kuch bhi kar guzarne ka waqt hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 28,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "38b54004a8d0789d4e74db079da317b2b170cc9c0f4701f53418a7a63146e612",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi yoddha apni agli manzil ki ore rawana hote hain, jahan unka samna naye rahasyo aur takatvar dushmano se hone wala hai.",
+            "epRef": "Ep 29",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Naya Marg"
+          }
+        ],
+        "display_label": "EPISODE 29",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Moving forward"
+          }
+        ],
+        "hook_title": "Agla Rasta",
+        "is_major_twist": false,
+        "next_up_hook": "Mirror Mage ka samna hone wala hai.",
+        "prev_bridge": "Path tay karne ka samna shuru hota hai.",
+        "pulse_lines": [
+          "Naye raste par kadam rakhte hain.",
+          "Manzil ki taraf badhte hue naye khatre hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 29,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "48076538e4a88ddb22fa1649e9da58f0e6bae34e44f32b3c43e4682dae6556f6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Achanak ek naya dushman Mirror Mage samne aata hai aur apni ajeeb takat se sabhi ko chakrvyuh mein fasa leta hai.",
+            "epRef": "Ep 30",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "Mirror Mage"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Aaine ka Dhokha"
+          }
+        ],
+        "display_label": "EPISODE 30",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Asta",
+            "roleBadge": "Protagonist",
+            "statusLine": "Trapped in mirror illusions"
+          }
+        ],
+        "hook_title": "Mirror Mage ka Jaal",
+        "is_major_twist": true,
+        "next_up_hook": "Aage ka safar aur bhi romanchak hoga.",
+        "prev_bridge": "Path par chalte hue mirror mage milta hai.",
+        "pulse_lines": [
+          "Aaina sabhi sachaiyan dikhata hai.",
+          "Mirror Mage ke sath ghamasand yuddh shuru hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 30,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s01",
+  "work_key": "anilist:97940"
+}

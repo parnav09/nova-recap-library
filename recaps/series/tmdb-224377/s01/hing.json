@@ -1,0 +1,108 @@
+{
+  "pages": [
+    {
+      "content_hash": "42cb89bbf2e83ed23f9a17f0997ae489dd984d0ab8f35749dd8aac179c1ca066",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Aunt Petunia ke ghar par pale-badhe Harry Potter ko jab ek mysterious letter milta hai, tab uski ordinary zindagi ekdum se palat jati hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Harry Potter"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Aunt Petunia"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Harry Potter",
+            "roleBadge": "Protagonist",
+            "statusLine": "Aam zindagi se jadui duniya mein kadam rakhta hai."
+          }
+        ],
+        "hook_title": "The Boy Who Lived",
+        "is_major_twist": false,
+        "next_up_hook": "Diagon Alley ke safar mein Harry ko naye raaz milte hain.",
+        "prev_bridge": "Pehle episode mein Harry ko apni pehchan ka pehla hint milta hai.",
+        "pulse_lines": [
+          "Harry ko apne past ka sach pata chalta hai.",
+          "Ek mysterious letter se duniya badal jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e3905ec7a77b3cd27441b0a931d38f47658f9a2c0cd80f979686fc72abffb631",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hagrid ke sath Diagon Alley visit karne ke baad, Harry train mein Ron se milta hai aur Hermione sabki help karti hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Harry"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Ron"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hermione"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Ron",
+            "roleBadge": "Ally",
+            "statusLine": "Train mein Harry ka dost banta hai."
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Hermione",
+            "roleBadge": "Ally",
+            "statusLine": "Magic ki padhai mein tez hai."
+          }
+        ],
+        "hook_title": "The Sorting Hat",
+        "is_major_twist": false,
+        "next_up_hook": "Hogwarts ke andar ab naye khatre aur chunaotiyan uska intezaar kar rahi hain.",
+        "prev_bridge": "Diagon Alley se nikal kar train ka safar shuru hota hai.",
+        "pulse_lines": [
+          "Hogwarts Express par dosti ki shuruat hoti hai.",
+          "Sorting Hat decide karta hai naya safar."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s01",
+  "work_key": "tmdb:224377"
+}

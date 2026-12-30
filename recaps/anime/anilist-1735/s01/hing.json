@@ -1,0 +1,4863 @@
+{
+  "pages": [
+    {
+      "content_hash": "91d116a57ff87afc131904f22fcc0e4cad352391547ad707da1d7928b9b5c4eb",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto Uzumaki village mein wapas lautata hai aur dekhta hai ki uske saare purane dost ab chunin aur jonin ban chuke hain.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto Uzumaki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto Uzumaki",
+            "roleBadge": "Protagonist",
+            "statusLine": "Returned to Konoha"
+          }
+        ],
+        "hook_title": "Homecoming aur Nayi Shuruwat",
+        "is_major_twist": false,
+        "next_up_hook": "Akatsuki ka saaya mandrane lagta hai.",
+        "prev_bridge": "Training ke baad lambe safar ka ant hota hai.",
+        "pulse_lines": [
+          "Naruto 2.5 saal ki training ke baad Konoha wapas aata hai.",
+          "Sabhi dost bade ho chuke hain aur naye rang mein dikhte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f1d234b157a9255b19787e1f3b431a74d85fa5b1ee6227f4cb41198619abb849",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki organization apne mission ki taraf pehla kadam badhati hai aur sand village ke Kazekage par nazar rakhti hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "Akatsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "entityType": "Organization",
+            "episodeRoleSummary": [],
+            "name": "Akatsuki",
+            "roleBadge": "Antagonist",
+            "statusLine": "Active"
+          }
+        ],
+        "hook_title": "Akatsuki Ki Dahshat",
+        "is_major_twist": false,
+        "next_up_hook": "Training ke naye natije samne aate hain.",
+        "prev_bridge": "Naruto ki wapsi ke baad dushman active ho gaye hain.",
+        "pulse_lines": [
+          "Andhere mein Akatsuki ke members apni chaal chalte hain.",
+          "Gaara par khatra badhta ja raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b9cc61b4abb738805df126c0262fc475b84f84d5d78edf72144cd3055862fe51",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kakashi ke khilaf bell test mein Naruto aur Sakura apni badhi hui skills aur teamwork ka pradarshan karte hain.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Kakashi Hatake",
+            "roleBadge": "Mentor",
+            "statusLine": "Testing Team 7"
+          }
+        ],
+        "hook_title": "Naye Skills Ka Imtehan",
+        "is_major_twist": false,
+        "next_up_hook": "Sand village mein sankat badhta hai.",
+        "prev_bridge": "Team 7 phir se ek sath train karne lagti hai.",
+        "pulse_lines": [
+          "Kakashi ke sath naya test shuru hota hai.",
+          "Naruto aur Sakura apni taqat dikhate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "def0a29c8d9fc0a1a4202affc68493a6fd3ee3091acf4402db4d84e5a5989eb4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaara apni village ki raksha karte hue Akatsuki ke member Deidara ke khilaf khunkhaar mukabla shuru karta hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Deidara"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Kazekage",
+            "statusLine": "Defending Village"
+          }
+        ],
+        "hook_title": "Sand Ka Jinchuriki",
+        "is_major_twist": true,
+        "next_up_hook": "Konoha ki team sand village ki madad ke liye nikalta hai.",
+        "prev_bridge": "Akatsuki ka asar ab samne dikhne laga hai.",
+        "pulse_lines": [
+          "Gaara ka samna Deidara se hota hai.",
+          "Sunagakure par bada hamla hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "431b091458b2eed5ef80366538afae1e4d60794f41c632bb37e79428c8c6851d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaara apne Kazekage hone ka farz nibhata hai aur Deidara ke hamle se Sunagakure ko bachane ke liye apni sand powers ka poora istemal karta hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Deidara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Kazekage",
+            "statusLine": "Defending Village"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Deidara",
+            "roleBadge": "Akatsuki",
+            "statusLine": "Attacking Suna"
+          }
+        ],
+        "hook_title": "Kazekage Ki Takat",
+        "is_major_twist": false,
+        "next_up_hook": "Deidara apni chaal chalta hai.",
+        "prev_bridge": "Sunagakure par khatra mandra raha hai.",
+        "pulse_lines": [
+          "Gaara apni shakti se village ko bachata hai.",
+          "Deidara ke sath mukabla aur tez ho jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2045997dfbe549947d91369ad9296bfb20274a0d365093a9b27832f886ad3f6a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Konoha mein mission clear karke Team Kakashi sand village ki taraf rawana hoti hai taaki waqt par wahan pahunch kar dushmanon ka samna kar sakein.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Team Kakashi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kakashi Hatake",
+            "roleBadge": "Captain",
+            "statusLine": "Leading Team"
+          }
+        ],
+        "hook_title": "Mission Safal",
+        "is_major_twist": false,
+        "next_up_hook": "Kankuro ki ladaai shuru hoti hai.",
+        "prev_bridge": "Gaara ne village ko bachaya.",
+        "pulse_lines": [
+          "Team Kakashi ka safar shuru hota hai.",
+          "Konoha se madad ke liye nikalte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "74bbc224bdcc45242a769982309ccdd3780a794b56599f02a9c17f11ce38a251",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kankuro apne bhai Gaara ko bachane ke liye Akatsuki ke member Sasori se bhid jata hai, lekin use ek khatarnak zehar ka samna karna padta hai.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kankuro"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kankuro",
+            "roleBadge": "Puppeteer",
+            "statusLine": "Poisoned"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Akatsuki",
+            "statusLine": "Engaged in Combat"
+          }
+        ],
+        "hook_title": "Kankuro Ki Jung",
+        "is_major_twist": false,
+        "next_up_hook": "Team Kakashi ka safar jari hai.",
+        "prev_bridge": "Team Kakashi mission par nikal chuki hai.",
+        "pulse_lines": [
+          "Kankuro apni jaan jokhon mein dalta hai.",
+          "Sasori ke sath bhayanak mukabla hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e409ddd0d1654d60858d7d1c5cf58706ba87adfc316253e45ac644f9111b2739",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto Uzumaki aur baaki sathi apni poori taakat ke sath sand village ki taraf badh rahe hain taki waqt par pahunch kar dushmanon ko rok sakein.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto Uzumaki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto Uzumaki",
+            "roleBadge": "Ninja",
+            "statusLine": "Traveling to Suna"
+          }
+        ],
+        "hook_title": "Team Kakashi Deployed",
+        "is_major_twist": false,
+        "next_up_hook": "Jinchuriki ka dard samne aata hai.",
+        "prev_bridge": "Kankuro zakhmi ho chuka hai.",
+        "pulse_lines": [
+          "Naruto aur uski team tezi se aage badhti hai.",
+          "Raste mein naye khatre samne aate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8f095a18cb893ea1737e004020a1ddbd1d2b3687e86554627600ef2ea786af93",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaara ke atit aur uske dard bhare safar ko yaad karte hue, sabhi ko pata chalta hai ki ek Jinchuriki ki zindagi kitni akeli aur kathin hoti hai.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Jinchuriki",
+            "statusLine": "Captive of Akatsuki"
+          }
+        ],
+        "hook_title": "Jinchuriki Ke Aansu",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bada khatra layega.",
+        "prev_bridge": "Team Kakashi destination ke kareeb hai.",
+        "pulse_lines": [
+          "Gaara ki pehchaan aur dard dikhta hai.",
+          "Sabhi ke dil mein ladaai ki aag aur tez hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ed5b397ef3b0d20dde0e0d54d6fdba28857a89536fcea0b59bbd2e388af0327c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki ke hideout mein Pain ne Sealing Jutsu: Nine Phantom Dragons shuru kiya jisse Gaara ke andar se Tailed Beast ko nikala ja sake.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Akatsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Kazekage in Danger",
+            "statusLine": "Sealing process ke under captive hai"
+          },
+          {
+            "entityType": "FACTION",
+            "episodeRoleSummary": [],
+            "name": "Akatsuki",
+            "roleBadge": "Antagonists",
+            "statusLine": "Tailed Beast extraction chala rahe hain"
+          }
+        ],
+        "hook_title": "Nine Phantom Dragons",
+        "is_major_twist": false,
+        "next_up_hook": "Kankuro ki zindgi bachaane ke liye Sakura kya karegi?",
+        "prev_bridge": "Suna par attack ke baad Akatsuki Gaara ko lekar farar ho chuki hai.",
+        "pulse_lines": [
+          "Akatsuki ne Gaara ki Shukaku chakra ko extract karna shuru kar diya hai.",
+          "Team Kakashi Suna ki taraf bina ruke tezi se badh rahi hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e45eca21784ed59b230f15597e4769231bf54b5ba92f013b8f0d97e0be9b508a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sakura ne apni medical ninjutsu se Kankuro ke poison ko nikala aur Chiyo unki iss shandar skill ko dekhkar hairan reh gayi.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kankuro"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakura Haruno",
+            "roleBadge": "Medical Ninja",
+            "statusLine": "Kankuro ko treat kar chuki hai"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Suna Elder",
+            "statusLine": "Team Kakashi ke saath judne ka soch rahi hai"
+          }
+        ],
+        "hook_title": "The Medical Ninja's Student",
+        "is_major_twist": false,
+        "next_up_hook": "Sasori ke baare mein Chiyo kya bada raaz kholegi?",
+        "prev_bridge": "Suna pahunchkar Team Kakashi ne Kankuro ko critically poisoned paaya.",
+        "pulse_lines": [
+          "Sakura ne Kankuro ke sharir se fatal poison nikala.",
+          "Chiyo ne Akatsuki ke khilaf ladaai mein madad karne ka faisla kiya."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "17155cd71fd0eb0c9f666d41c4070dc975cccc10bd757e284a4990c356f9c3b9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Chiyo ne bataya ki Sasori uski grandchild hai aur wo Team Kakashi ke saath Akatsuki hideout ki taraf nikal gayi.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Retired Veteran",
+            "statusLine": "Mission par Team Kakashi ke saath ravana hui hai"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Rogue Shinobi",
+            "statusLine": "Akatsuki member aur puppet master"
+          }
+        ],
+        "hook_title": "The Retired Granny's Determination",
+        "is_major_twist": false,
+        "next_up_hook": "Raste mein Kaun Sa Purana Dushman Inka Raasta Rokega?",
+        "prev_bridge": "Kankuro ki jaan bachaane ke baad rescue mission ka rasta saaf ho gaya.",
+        "pulse_lines": [
+          "Chiyo ne reveal kiya ki Sasori uska apna pota hai.",
+          "Team Guy aur Team Kakashi extraction site ki taraf nikle."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4ed0e7b078173806ff175e5623fd49046ffa5d807aefe95b31c577f58b7560e6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Itachi Uchiha ne Team Kakashi ka raasta roka jabki Kisame ne Team Guy par behad khatarnak attack kiya.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Itachi Uchiha"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kisame"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Itachi Uchiha",
+            "roleBadge": "Akatsuki Member",
+            "statusLine": "Team Kakashi ke samne aya hai"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kisame Hoshigaki",
+            "roleBadge": "Akatsuki Member",
+            "statusLine": "Team Guy se ladaai kar raha hai"
+          }
+        ],
+        "hook_title": "A Meeting With Destiny",
+        "is_major_twist": true,
+        "next_up_hook": "Naruto aur Kakashi kaise karenge Itachi ke Genjutsu ka samna?",
+        "prev_bridge": "Suna se nikalte hi dono teams ko Akatsuki agents ne intercept kar liya.",
+        "pulse_lines": [
+          "Itachi Uchiha ne Team Kakashi ke samne aakar raasta rok liya.",
+          "Kisame Hoshigaki ne Team Guy par attack kar diya."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6c84344055705d77e276041947af17cfb8ee1ac9b7178f703801013ac2561dc4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto ne Itachi ke Genjutsu se bahar nikalkar apni nayi training aur Rasengan ki takat se dushman ko pechhe dhakela.",
+            "epRef": "Ep 14",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Itachi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 14",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto Uzumaki",
+            "roleBadge": "Hero",
+            "statusLine": "Itachi ke khilaf ladaai mein aage badh raha hai"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kakashi Hatake",
+            "roleBadge": "Team Leader",
+            "statusLine": "Naruto ko Genjutsu se bachne mein support kar raha hai"
+          }
+        ],
+        "hook_title": "Naruto’s Growth",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Itachi aur Kisame asli hain ya koi chalawa?",
+        "prev_bridge": "Itachi ke samne aate hi Naruto ne apni improved combat skills ka istemal shuru kiya.",
+        "pulse_lines": [
+          "Naruto ne Kakashi ke saath milkar Itachi ke Genjutsu ko counter kiya.",
+          "Rasengan aur naye tactical skills se Naruto ne apni growth dikhai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 14,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b29c163398173bda23084dc868408fd395cc44ab3cc9b0cdc204d2a69f9917aa",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kakashi ne apna Sharingan istemal karke Itachi ke clone par dabav banaya, aur tabhi Naruto ne ek naye level ka Rasengan lagakar dushman ko khatam kar diya.",
+            "epRef": "Ep 15",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "POWER",
+                "text": "Rasengan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Kakashi Aur Naruto Ka Vaar"
+          }
+        ],
+        "display_label": "EPISODE 15",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kakashi Hatake",
+            "roleBadge": "Leader",
+            "statusLine": "Team Kakashi ka leader"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto Uzumaki",
+            "roleBadge": "Protagonist",
+            "statusLine": "Konoha ka ninja"
+          }
+        ],
+        "hook_title": "Secret Weapon Revealed",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Jinchuriki ka rahasya samne aayega?",
+        "prev_bridge": "Itachi ke clone ko harane ke baad Team Kakashi aage badhti hai.",
+        "pulse_lines": [
+          "Kakashi aur Naruto ne ek naye jutsu ka istemal kiya.",
+          "Itachi ke clone ka ant ho gaya hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 15,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "685c1171eeb9ffa6a5dd52842ee9df431252ec58bd34f9cb3a0625014893967e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki ke base par Tailed Beast extraction process zoron par hai, jisse yeh pata chalta hai ki Jinchuriki ke andar se chakra khinchne par unki maut ho jati hai.",
+            "epRef": "Ep 16",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Akatsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Extraction Process"
+          }
+        ],
+        "display_label": "EPISODE 16",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Jinchuriki",
+            "statusLine": "Extraction process ke under captive hai"
+          },
+          {
+            "entityType": "Organization",
+            "episodeRoleSummary": [],
+            "name": "Akatsuki",
+            "roleBadge": "Antagonist",
+            "statusLine": "Tailed Beast extraction chala rahe hain"
+          }
+        ],
+        "hook_title": "Jinchuriki Ka Sach",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Gaara ko bachane ka waqt nikal chuka hai?",
+        "prev_bridge": "Extraction ke dauran khatra badhta ja raha hai.",
+        "pulse_lines": [
+          "Akatsuki ne extraction process shuru kar diya hai.",
+          "Gaara ki jaan par khatra mandra raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 16,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c2d2a49064b2f3b613795f04e5e7d12bf4c247965ea2d93af5b76b79f3fa9d93",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki ne Shukaku ko Gaara ke sharir se puri tarah nikal liya hai, aur is dardnak prakriya ke baad Gaara ki maut ho jati hai jo sabko shok mein daal deti hai.",
+            "epRef": "Ep 17",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              },
+              {
+                "category": "TWIST",
+                "text": "Shukaku"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Emotional",
+            "title": "Tragic Loss"
+          }
+        ],
+        "display_label": "EPISODE 17",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Gaara",
+            "roleBadge": "Kazekage",
+            "statusLine": "Extraction ke baad mrit ghoshit"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Elder",
+            "statusLine": "Gaara ki halat dekhkar dukhi"
+          }
+        ],
+        "hook_title": "Gaara Ki Maut",
+        "is_major_twist": true,
+        "next_up_hook": "Team Guy ka samna kis dushman se hoga?",
+        "prev_bridge": "Gaara ki maut ke baad sabhi ninjas mein gussa aur nirasha hai.",
+        "pulse_lines": [
+          "Extraction poori ho chuki hai.",
+          "Gaara ki saansein tham chuki hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 17,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "89e59763535c4dd7a82f9d0c12b75c611b45ad6a8705ea8d8494de9c3c31380b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team Guy ne waqt par pahunchkar Akatsuki ke hideout ka rasta dhoondh liya hai, lekin wahan ek mazboot barrier unka intezaar kar raha hai jise todna aasan nahi hai.",
+            "epRef": "Ep 18",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Team Guy"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Team Guy Ki Entry"
+          }
+        ],
+        "display_label": "EPISODE 18",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Might Guy",
+            "roleBadge": "Captain",
+            "statusLine": "Team Guy ko lead kar rahe hain"
+          }
+        ],
+        "hook_title": "Button Hook Entry",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Team Guy barrier ko tod payegi?",
+        "prev_bridge": "Hideout ke bahar naye dushman rasta roke khade hain.",
+        "pulse_lines": [
+          "Team Guy ne entry mar di hai.",
+          "Rasta rokne ke liye barrier activate ho gaya hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 18,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e81c5f800281a3cf9eb6d21de561a9220c3e75c6c8258135dc4e20a75e0c843d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jaise hi barrier khula, khatarnak traps activate ho gaye aur Team Guy ke sadasyaon ke bilkul waisi hi shakti wale clones unke samne ladne ke liye khade ho gaye.",
+            "epRef": "Ep 19",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Team Guy"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Apne Hi Clones Se Jung"
+          }
+        ],
+        "display_label": "EPISODE 19",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Rock Lee",
+            "roleBadge": "Ninja",
+            "statusLine": "Apne clone se mukabla kar raha hai"
+          }
+        ],
+        "hook_title": "Traps Activate",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Team Guy apne hi clones ko hara payegi?",
+        "prev_bridge": "Trap activate hone ke baad ladai aur bhayankar ho gayi hai.",
+        "pulse_lines": [
+          "Team Guy ke samne unke apne clones aa gaye hain.",
+          "Har ek sadasya ko apni hi taaqat se ladna pad raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 19,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "619d802e713947b2d160e556c1e744f07cbe8f321d95bb681daf93e8e4d85f0a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sakura Uzumaki aur Chiyo ne milkar Hiruko puppet ka samna kiya, jahan unhe pata chalta hai ki iske andar Sasori chhipa hua hai.",
+            "epRef": "Ep 20",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Hiruko ki Chunouti"
+          }
+        ],
+        "display_label": "EPISODE 20",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Kunoichi",
+            "statusLine": "Ladai mein shamil"
+          },
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Elder",
+            "statusLine": "Puppet master"
+          }
+        ],
+        "hook_title": "Hiruko ka Aatank",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Asli Sasori samne aayega?",
+        "prev_bridge": "Team Guy ki ladai ke baad ab dhyan Sakura aur Chiyo par jata hai.",
+        "pulse_lines": [
+          "Sakura aur Chiyo ka muqabla Akatsuki ke khaufnaak puppet Hiruko ke sath shuru hota hai.",
+          "Sasori ke is hatyare puppet ke andar chhipa rahasya ladai ko aur bhi mushkil bana deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 20,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f588bebb724482432157e5c62a3557e89a1b2a681adc0fcc0c392949040f4cc3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sasori ne apna mask utar kar apna asli roop dikhaya, jise dekhkar sabhi hairaan reh gaye kyunki wo aaj bhi ek yuvak lagta hai.",
+            "epRef": "Ep 21",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Asli Roop"
+          }
+        ],
+        "display_label": "EPISODE 21",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Akatsuki member"
+          }
+        ],
+        "hook_title": "Sasori ka Asli Chehra",
+        "is_major_twist": true,
+        "next_up_hook": "Chiyo apni kaun si nayi takat ka istemal karegi?",
+        "prev_bridge": "Hiruko ke tutne ke baad Sasori ka rahasya khulta hai.",
+        "pulse_lines": [
+          "Hiruko tutne ke baad Sasori apna asli roop sabke samne lata hai jo bilkul jawan dikhta hai.",
+          "Is bhayanak sach se pata chalta hai ki usne khud ko ek puppet mein badal liya hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 21,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9b9fad636e4f40721aa6eb0c0381e6250b7b554a03bcd1b68d2c761a58c02da4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Chiyo ne apni purani aur khatarnak puppet techniques ka istemal karke Sasori ke hamlon ka jabardast jawab diya hai.",
+            "epRef": "Ep 22",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Chiyo ka Vaar"
+          }
+        ],
+        "display_label": "EPISODE 22",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Fighter",
+            "statusLine": "Ladai mein active"
+          }
+        ],
+        "hook_title": "Chiyo ki Gupt Takneek",
+        "is_major_twist": false,
+        "next_up_hook": "Kya mata-pita ki yaad Sasori par asar dalegi?",
+        "prev_bridge": "Sasori ke asli roop ke baad Chiyo ne morcha sambhal liya hai.",
+        "pulse_lines": [
+          "Chiyo ne apni anokhi puppet skills ka istemal karke Sasori ko takkar di.",
+          "Ladai mein dono taraf se khatarnak chalo ka khel shuru ho jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 22,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7e8eb23d6e552e073059ac4b3f50251b91397f4b6378b1544812445cd3ecbaaa",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ladai ke beech Sasori ke mata-pita ke puppets ka zikr aata hai, jo uske akela pan aur dard bhari zindagi ko darshata hai.",
+            "epRef": "Ep 23",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Bhootkal ka Dard"
+          }
+        ],
+        "display_label": "EPISODE 23",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Puppeteer",
+            "statusLine": "Emotional conflict mein"
+          }
+        ],
+        "hook_title": "Mata aur Pita",
+        "is_major_twist": false,
+        "next_up_hook": "Third Kazekage ki taqat ka samna kaise hoga?",
+        "prev_bridge": "Chiyo ne purani yaado aur puppets ke zariye Sasori ko gher liya hai.",
+        "pulse_lines": [
+          "Sasori ke bachpan aur uske mata-pita ki dard bhari kahani samne aati hai.",
+          "Puppets ke zariye Sasori ko apne bhootkal ki yaadein yaad dilane ki koshish ki jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 23,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6bd9eeb3d80eeae93973d20fa351e2a5ba5c8fb86d350fe7ec6a22432271e16b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sasori ne apne sabse powerful puppet yani Third Kazekage ko samne lakar Iron Sand ka khatarnak hamla shuru kar diya.",
+            "epRef": "Ep 24",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Third Kazekage"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Iron Sand ka Hamla"
+          }
+        ],
+        "display_label": "EPISODE 24",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "name": "Third Kazekage",
+            "roleBadge": "Weapon",
+            "statusLine": "Puppet ke roop mein"
+          }
+        ],
+        "hook_title": "Teesra Kazekage",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Sakura aur Chiyo is Iron Sand se bach payengi?",
+        "prev_bridge": "Mata-pita ki yaado ke baad ab asli khatra samne aa chuka hai.",
+        "pulse_lines": [
+          "Sasori ne apne sabse shaktishalij hatyar yaani Third Kazekage ke puppet ko nikal liya.",
+          "Iron Sand ka istemal karke wo Sakura aur Chiyo ke liye ek bada khatra paida kar deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 24,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bd7d1c5d98a109907e8f6cb21ef0dd7c991f7b70f4929c055709dc5a9360b871",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Sasori ne deadly Iron Sand ka barrage chhodha, tab Sakura ne apni intelligence aur Chiyo ki madad se us deadly attack se bachne ka rasta nikal liya.",
+            "epRef": "Ep 25",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 25",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Heroine",
+            "statusLine": "Battle mein active"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Ally",
+            "statusLine": "Expert puppet master"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Akatsuki member"
+          }
+        ],
+        "hook_title": "Three Minutes Between Life and Death",
+        "is_major_twist": false,
+        "next_up_hook": "Kya 10 vs 100 puppet battle mein Chiyo aur Sakura tik payengi?",
+        "prev_bridge": "Iron Sand ki tabahi ke baad mukabla aur bhi zyada khatarnak ho gaya hai.",
+        "pulse_lines": [
+          "Sasori ke Iron Sand attack se bachne ke liye Sakura aur Chiyo apni poori taakat laga deti hain.",
+          "Ek critical moment mein Chiyo ne antidote ka istemal karke situation ko sambhala."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 25,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "97501aa736388c8a9ddaffe9fb59e378f898341e981d878b9362c4651490cf9f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Chiyo ne apne White Secret Technique: Ten Puppets Collection ko use kiya, jiske jawab mein Sasori ne ek sath sau puppets ki fauj khadi kar di.",
+            "epRef": "Ep 26",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 26",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Ally",
+            "statusLine": "Puppet battle meinengaged"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Controlling 100 puppets"
+          }
+        ],
+        "hook_title": "Puppet Fight: 10 vs. 100!",
+        "is_major_twist": false,
+        "next_up_hook": "Kya is bhayankar yuddh mein jeet hasil ho payegi?",
+        "prev_bridge": "Puppets ki yeh takkar ek naye level par pahunch chuki hai.",
+        "pulse_lines": [
+          "Chiyo ne apne 10 secret puppets ko मैदान mein utaar diya.",
+          "Sasori ne apni ultimate technique se 100 puppets nikal kar war shuru kar di."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 26,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ab451d42f36fa9ebd242f95fba5f2a1b97ea6d15bb956e39718c69ff92107fc1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kadi mehnat aur anmol strategy ke baad, Sakura ne apne mukka se Sasori ke puppet body ko tod diya aur uske andar chhupe asli shakhsiyat ko bahar la diya.",
+            "epRef": "Ep 27",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 27",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Heroine",
+            "statusLine": "Victorious in strike"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Exposed"
+          }
+        ],
+        "hook_title": "Impossible Dream",
+        "is_major_twist": true,
+        "next_up_hook": "Kya Sasori ka ant ho chuka hai ya koi aur rahasya baki hai?",
+        "prev_bridge": "Mukabla apne sabse romanchak mod par aa gaya hai.",
+        "pulse_lines": [
+          "Sakura aur Chiyo ne apni saari takakat laga kar Sasori ke core par hamla kiya.",
+          "Akhirkar Sasori ke asli roop ka pardafash hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 27,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f00f69c184bb2270e9a5ade39e71f921c3667bace6e4c8eb621bfcf5d466538e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sasori ne apne bachpan ki yaadon ko yaad karte hue bataya ki kaise usne khud ko ek immortal puppet mein badal liya tha taaki woh kabhi kamzor na pade.",
+            "epRef": "Ep 28",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 28",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Fighting in puppet form"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Chiyo",
+            "roleBadge": "Ally",
+            "statusLine": "Determined to end it"
+          }
+        ],
+        "hook_title": "Beasts: Alive Again!",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Kakashi aur Naruto apni taraf chal rahi ladai mein safal ho payenge?",
+        "prev_bridge": "Sasori ki sachchai saamne aane ke baad yuddh aur bhi bhavuk ho gaya hai.",
+        "pulse_lines": [
+          "Sasori ne apne akhri daav ke roop mein khud ko ek nayi puppet body mein badal liya.",
+          "Chiyo ne bhi apne aakhri hathyaron ka istemal karke use roknay ki koshish ki."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 28,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e3e85d803f545e7865fcb012a167dacba8012e33038e99cedeea399991b335fb",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kakashi ne apni nayi power Kamui ka istemal karke Deidara ke ek haath ko space mein teleport kar diya, jisse unhe ek bada tactical advantage mil gaya.",
+            "epRef": "Ep 29",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Deidara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 29",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kakashi",
+            "roleBadge": "Leader",
+            "statusLine": "Using Kamui"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Deidara",
+            "roleBadge": "Villain",
+            "statusLine": "Cornered by Kakashi"
+          }
+        ],
+        "hook_title": "Kakashi Enlightened!",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Akatsuki ke in dono khiladiyon ka ant nazdeek hai?",
+        "prev_bridge": "Dusri taraf Kakashi aur Naruto ki team bhi dushman par bhari pad rahi hai.",
+        "pulse_lines": [
+          "Kakashi ne apni Sharingan ka naya roop yani Mangekyo Sharingan activate kar diya.",
+          "Isse Deidara ko pakadne ki koshish tezi se aage badhti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 29,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c8ba061c1c65534b56f2c7f0adf447e6109e28e0d79e64221e25ae9843577793",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Sasori apni maut ke kareeb pahunchta hai, tab Chiyo aur Sakura ne milkar uske upar ek aakhiri aur khatarnak vaar karke usko puri tarah se hara diya.",
+            "epRef": "Ep 30",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sasori"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Sasori ka Ant"
+          }
+        ],
+        "display_label": "EPISODE 30",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apni akhiri koshish mein bhi haar gaya.",
+              "Chiyo aur Sakura ke haathon parajit hua."
+            ],
+            "name": "Sasori",
+            "roleBadge": "Villain",
+            "statusLine": "Defeated in combat"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apne pote Sasori ka ant kiya."
+            ],
+            "name": "Chiyo",
+            "roleBadge": "Hero",
+            "statusLine": "Victorious yet exhausted"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Chiyo ka poora sath diya."
+            ],
+            "name": "Sakura",
+            "roleBadge": "Hero",
+            "statusLine": "Standing strong"
+          }
+        ],
+        "hook_title": "Aesthetics of an Instant",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Deidara bhi is sankat se bach payega?",
+        "prev_bridge": "Kakashi ki nayi takat ne maidan mein halchal macha di hai.",
+        "pulse_lines": [
+          "Sasori aur Chiyo ki ladai apne antim padav par pahunch chuki hai.",
+          "Deidara ko Kakashi ke Mangekyo Sharingan ne buri tarah gher liya hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 30,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "322efab4a6ed69c2243365f6df341983f500bf31583383f2c7d7307308f6d173",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaara ki jaan bachane ke liye Chiyo ne apni jaan ki baazi laga di aur apni life chakra transfer karke usko wapas zinda kar diya.",
+            "epRef": "Ep 31",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Chiyo"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Emotional",
+            "title": "Chiyo ka Balidan"
+          }
+        ],
+        "display_label": "EPISODE 31",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apni jaan dekar Gaara ko naya jeevan diya."
+            ],
+            "name": "Chiyo",
+            "roleBadge": "Hero",
+            "statusLine": "Sacrificed her life"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Chiyo ke balidan ke baad wapas zinda hua."
+            ],
+            "name": "Gaara",
+            "roleBadge": "Kazekage",
+            "statusLine": "Resurrected"
+          }
+        ],
+        "hook_title": "The Legacy",
+        "is_major_twist": true,
+        "next_up_hook": "Sabhi log Gaara ki wapsi par khush hain.",
+        "prev_bridge": "Sasori ke harne ke baad ab sabki nazar Gaara par hai.",
+        "pulse_lines": [
+          "Gaara ki saansein tham chuki hain aur sabhi log shok mein hain.",
+          "Chiyo ne apni poori chakra shakti ka istemal karke ek bada faisla liya."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 31,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e748a46848a4a476a21d24ef352a523cdbe78a0aef73e44e6ddb0f8cdd644100",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Gaara ke wapas zinda hone par sabhi log bahut khush hain aur Chiyo ke balidan ko yaad karke sabhi ki aankhein nam ho gayi hain.",
+            "epRef": "Ep 32",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Gaara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Subah"
+          }
+        ],
+        "display_label": "EPISODE 32",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apne gaon ke logon ke beech surakshit laut aaya."
+            ],
+            "name": "Gaara",
+            "roleBadge": "Kazekage",
+            "statusLine": "Safe and sound"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Gaara ko zinda dekhkar behad khush hua."
+            ],
+            "name": "Naruto",
+            "roleBadge": "Hero",
+            "statusLine": "Relieved"
+          }
+        ],
+        "hook_title": "Return of the Kazekage",
+        "is_major_twist": false,
+        "next_up_hook": "Ab agla safar aur bhi kathin hone wala hai.",
+        "prev_bridge": "Chiyo ke balidan se sabhi log bhavuk ho gaye hain.",
+        "pulse_lines": [
+          "Gaara ke zinda hone ki khabar poore gaon mein phail gayi hai.",
+          "Team Kakashi aur Sand Village ke log apni jeet ka jashn mana rahe hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 32,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "eeeda200b94a8c5174daa3662c4dcd9b75d4a1e22248cac39f0c0aeddfc62b9c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Mission safal hone ke baad Naruto aur uske saathi Konoha gaon wapas jaane ki taiyari karte hain aur naye khatron ka samna karne ke liye tayar hote hain.",
+            "epRef": "Ep 33",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Wapsi ka Safar"
+          }
+        ],
+        "display_label": "EPISODE 33",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apne gaon wapas lautne ki taiyari kar raha hai."
+            ],
+            "name": "Naruto",
+            "roleBadge": "Hero",
+            "statusLine": "Heading home"
+          }
+        ],
+        "hook_title": "New Targets",
+        "is_major_twist": false,
+        "next_up_hook": "Konoha ki raah mein nayeraaz intezaar kar rahe hain.",
+        "prev_bridge": "Sand Village mein sab kuch shant ho chuka hai.",
+        "pulse_lines": [
+          "Mission poora hone ke baad Team Kakashi apne ghar ki taraf rawana hoti hai.",
+          "Akatsuki ke naye plans ke baare mein pata chalta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 33,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "984ad6e14d7eda1d507017ce37e0cfda7afd8179d1893f2d1c4eee11d63fd9bc",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kakashi ke aaram karne ki wajah se Team 7 mein naye sadasyo ko jodne ki charcha hoti hai taaki aane wale missions ke liye team puri tarah se tayar rahe.",
+            "epRef": "Ep 34",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Team ka Gathan"
+          }
+        ],
+        "display_label": "EPISODE 34",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Zyaada istemal ki wajah se aaram kar raha hai."
+            ],
+            "name": "Kakashi",
+            "roleBadge": "Mentor",
+            "statusLine": "Recovering"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Team 7 ke liye naye sadasyo ki talash kar rahi hai."
+            ],
+            "name": "Tsunade",
+            "roleBadge": "Hokage",
+            "statusLine": "Planning ahead"
+          }
+        ],
+        "hook_title": "The Formation of a New Team",
+        "is_major_twist": false,
+        "next_up_hook": "Dekhte hain naye sadasya team mein kya naya mod late hain.",
+        "prev_bridge": "Gaon wapas aane ke baad sabhi log apni agli chal ki taiyari kar rahe hain.",
+        "pulse_lines": [
+          "Kakashi ke ghayal hone ki wajah se team mein naye badlav ki zarurat hai.",
+          "Tsunade naye sadasyo ko shamil karne ka faisla karti hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 34,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1186166d3c174c5c1436d9c80b487416e1e18e7ad95fedd0b8dd109166032ab1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Kakashi ke ghayal hone ke baad, Team 7 mein naye sadasya shamil hote hain aur sabhi ek naye safar ki shuruat karte hain.",
+            "epRef": "Ep 35",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Team 7"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 35",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ready for action"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Ninja",
+            "statusLine": "Determined"
+          }
+        ],
+        "hook_title": "Naye Sadasya Ka Aagaman",
+        "is_major_twist": false,
+        "next_up_hook": "Dekhte hain agla safar kahan jata hai.",
+        "prev_bridge": "Pichle halat ke baad naye mod par.",
+        "pulse_lines": [
+          "Team Kakashi mein naye badlav hote hain.",
+          "Halat aur kathin ho jate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 35,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bd8b52a3b7ecf69e3cded2eebe2509978327c76c873baffb83c0937f7b8d9021",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naye sadasyo ke aane se team ke andar tanao badhta hai, lekin sabhi ko milkar aage badhna padta hai.",
+            "epRef": "Ep 36",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 36",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Training hard"
+          }
+        ],
+        "hook_title": "Naya Anubhav",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wali mushkilein aur bhi khatarnak hain.",
+        "prev_bridge": "Naye sadasyo ke sath shuruwat.",
+        "pulse_lines": [
+          "Team ke beech naye rishte bante hain.",
+          "Chunotiyan aur badh jati hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 36,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "930ee5f8ea0f50e3d66b1a1ff1a0ca4625581c012df3476eb09a57a93c6a6d6f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team ko ek naye dushman ki khabar milti hai, jisse unka maqsad aur bhi saaf ho jata hai.",
+            "epRef": "Ep 37",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 37",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Ninja",
+            "statusLine": "Focused"
+          }
+        ],
+        "hook_title": "Chhupa Hua Sach",
+        "is_major_twist": false,
+        "next_up_hook": "Muqabla abhi baaki hai.",
+        "prev_bridge": "Rahat ke baad naya sankat.",
+        "pulse_lines": [
+          "Kuch purane raaz samne aate hain.",
+          "Dushman ki chaal samajh aati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 37,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a299538edade38dbddeb44e9cc2ac5b0e6e6bf172e47fae5e3e4add192f1b2b9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto aur uski team apne naye lakshya ki taraf kadam badhate hain, aur har chunouti ka samna karne ke liye taiyar hote hain.",
+            "epRef": "Ep 38",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 38",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Steeled for battle"
+          }
+        ],
+        "hook_title": "Aakhri Taiyari",
+        "is_major_twist": false,
+        "next_up_hook": "Yuddh ka agla adhyay shuru hone wala hai.",
+        "prev_bridge": "Tayariyon ka silsila jari hai.",
+        "pulse_lines": [
+          "Sabhi apni takat ko majboot karte hain.",
+          "Aane wale yuddh ke liye tayari."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 38,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "91b400cc4de40c8fade83d2e65846df1983c3834dbbed62cbc850997b6db5aa2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur uski team ek naye raste par nikalte hain, tab unko ek kathin chunauti ka samna karna padta hai.",
+            "epRef": "Ep 39",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 39",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ready for action"
+          }
+        ],
+        "hook_title": "Nayi Chunauti",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga?",
+        "prev_bridge": "Pichle yuddh ke baad sabhi nayi taiyari mein hain.",
+        "pulse_lines": [
+          "Team ke andar nayi halchal shuru hoti hai.",
+          "Sabhi apni mission ki taraf kadam badhate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 39,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "aef98b456025829ff6cc4fbfae62150fe792fdccd89fdce08d6f8f2b22660833",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Is dauran dushman ki nayi yojana ka khulasa hota hai, jisse sabhi chintit ho jate hain aur apni ranneeti badalte hain.",
+            "epRef": "Ep 40",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "dushman"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 40",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Support",
+            "statusLine": "Focused"
+          }
+        ],
+        "hook_title": "Khabar",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam khatarnak hai.",
+        "prev_bridge": "Nayi chunauti ka samna karte hue.",
+        "pulse_lines": [
+          "Dushman ki chaal ka pata chalta hai.",
+          "Har koi apni takat ko parakh raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 40,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f4849013c1b21d68dfa6e46480aa182d97df5aeed543d51e76806c9ec83071cb",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Maidan mein bhayankar yuddh chhid jata hai, jahan har ek yoddha apni jaan ki bazi laga kar ladta hai.",
+            "epRef": "Ep 41",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "yuddh"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 41",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "In Combat"
+          }
+        ],
+        "hook_title": "Sangharsh",
+        "is_major_twist": false,
+        "next_up_hook": "Jit kiski hogi?",
+        "prev_bridge": "Dushman ki yojana ke khilaf.",
+        "pulse_lines": [
+          "Aamne-samne ki takkar shuru hoti hai.",
+          "Har pal ek nayi pariksha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 41,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5ac0d984f293ec81df024a70198fc8f276e6936c11859c24326b4fa0aef99880",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab sach samne aata hai, tab sabhi ke hosh ud jate hain aur unko samajh aata hai ki yeh sab ek badi sajish thi.",
+            "epRef": "Ep 42",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "sajish"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 42",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Support",
+            "statusLine": "Determined"
+          }
+        ],
+        "hook_title": "Rahasya",
+        "is_major_twist": true,
+        "next_up_hook": "Antarim yuddh ki tayari.",
+        "prev_bridge": "Bhayankar yuddh ke baad.",
+        "pulse_lines": [
+          "Ek purana rahasya bahar aata hai.",
+          "Sathiyon ke beech vishwas ki pariksha hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 42,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9a96dc3163423c49fed01d568595acaeb8a82d443cf76bfde5a2b0a8faf3d403",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Apni poori shakti ke sath, yoddha apne lakshya ki aur badhte hain taki apne dharohar aur dosto ki raksha kar sakein.",
+            "epRef": "Ep 43",
+            "highlights": [
+              {
+                "category": "POWER",
+                "text": "shakti"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 43",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Powered up"
+          }
+        ],
+        "hook_title": "Antim Prahar",
+        "is_major_twist": false,
+        "next_up_hook": "Agla adhyay jald shuru hoga.",
+        "prev_bridge": "Rahasya khulne ke baad.",
+        "pulse_lines": [
+          "Naya sankalp liya jata hai.",
+          "Sabhi milkar agle khatre ka samna karte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 43,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cb89f9f9358df8e4492ae80112722fa11b91dd1ebad51ecab56bf125ac0a4c43",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto aur Sakura ko ek naya mission milta hai jahan unhe naye sathi ke sath aage badhna padta hai, aur purane rahasya samne aane lagte hain.",
+            "epRef": "Ep 44",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sakura"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 44",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission par taiyar"
+          }
+        ],
+        "hook_title": "Naya Safar Shuru",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam aur bhi mushkil hone wala hai.",
+        "prev_bridge": "Purane safar ke baad naya mod aata hai.",
+        "pulse_lines": [
+          "Team mein naye chehre aate hain.",
+          "Khatra har taraf mandrata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 44,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "10f1f531b7f93ff5c84a2a4439209dd6f966263a56a76e186528100c968362ff",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi log dushman ka pata lagane ke liye nikalte hain, lekin raste mein unhe chunotiyon ka samna karna padta hai jo unki takat ki pariksha leti hain.",
+            "epRef": "Ep 45",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "dushman"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 45",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Support",
+            "statusLine": "Chunauti ka samna"
+          }
+        ],
+        "hook_title": "Andhere Ka Saaya",
+        "is_major_twist": false,
+        "next_up_hook": "Khatra abhi khatam nahi hua hai.",
+        "prev_bridge": "Pichli chinta abhi bhi bani hui hai.",
+        "pulse_lines": [
+          "Dushman ki chaal tez hoti hai.",
+          "Team ke andar tanaav badhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 45,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "320d25a11e1082d917b375478023bac6e4b46c06def183396b5970ab5cede4f8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek anjaan jagah par achanak hamla ho jata hai, jisse sabhi ko apni poori takat ka istemal karke dushman ko rofna padta hai.",
+            "epRef": "Ep 46",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "hamla"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 46",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Fighter",
+            "statusLine": "Ladne ke liye taiyar"
+          }
+        ],
+        "hook_title": "Achanak Hamla",
+        "is_major_twist": false,
+        "next_up_hook": "Asli sachai abhi samne aani baaki hai.",
+        "prev_bridge": "Mahol mein tanaav lagatar badh raha hai.",
+        "pulse_lines": [
+          "Achanak takrav shuru hota hai.",
+          "Har koi apni jaan bachane ki koshish karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 46,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c3e4ec2175e9bf306c6e68935a2369211e854963d5dc39ee2c4ae0e3c59359f0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Pata chalta hai ki sab kuch waisa nahi hai jaisa dikhta tha, aur ek naya rahasya sabhi ke samne ek badi chunauti khadi kar deta hai.",
+            "epRef": "Ep 47",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "rahasya"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 47",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Hero",
+            "statusLine": "Sachai ki talash mein"
+          }
+        ],
+        "hook_title": "Chhupa Hua Sach",
+        "is_major_twist": true,
+        "next_up_hook": "Aakhri ladai ka waqt kareeb aa raha hai.",
+        "prev_bridge": "Har mod par ek naya rahasya hai.",
+        "pulse_lines": [
+          "Ek purana rahasya khulne lagta hai.",
+          "Vishwas aur dhokhaआमne samne hote hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 47,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0028804d0e48e0187542d645a3e5460a541a9d04cba9ba96cadfc573c2336248",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi musibaton ka samna karte hue team ek naye sankalp ke sath aage badhti hai, aur apne lakshya ki taraf ek aur kadam badhati hai.",
+            "epRef": "Ep 48",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "sankalp"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 48",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Ninja",
+            "statusLine": "Dridh sankalp"
+          }
+        ],
+        "hook_title": "Aakhri Faisla",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bhi rochak hoga.",
+        "prev_bridge": "Musibaton ko peeche chhodkar naya rasta chunna hai.",
+        "pulse_lines": [
+          "Takat ka poora istemal hota hai.",
+          "Naya adhyay shuru hone ko hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 48,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cf6e91413c941e4e006826a1ef9dd2f2c64c1f44f42e55c0814d7933c66ad2ed",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto aur uski team ek naye mission par nikalte hain, jahan unhe chupchap aage badhkar dushman ke chalte kadmo ka pata lagana padta hai.",
+            "epRef": "Ep 49",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 49",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission par tayaar"
+          }
+        ],
+        "hook_title": "Naye Mission Ki Shuruat",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam aur bhi mushkil hoga.",
+        "prev_bridge": "Pichle padav se aage badhte hue.",
+        "pulse_lines": [
+          "Team ki nayi yatra shuru hoti hai.",
+          "Khatre ki ghanti bajti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 49,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "57043b3bb287eadb7b2bbb3223c4ed597a2215e04b9ccd11b55cfd4546f00d01",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team ko ek purane raaz ke baare mein pata chalta hai, jo unke mission ko aur bhi zyada uljha deta hai aur darr badh jata hai.",
+            "epRef": "Ep 50",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Team"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 50",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Support",
+            "statusLine": "Sajag aur chokas"
+          }
+        ],
+        "hook_title": "Chhipa Hua Raaz",
+        "is_major_twist": false,
+        "next_up_hook": "Dushman kareeb aa raha hai.",
+        "prev_bridge": "Raaz khulne ki shuruat.",
+        "pulse_lines": [
+          "Andhere mein chhipa sach samne aata hai.",
+          "Takat ka naya roop."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 50,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "418081fc14b173d2e824af5653d1ecf204ad8f6a6a0a5ce4794d744623b1142a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek bhayankar ladai shuru hoti hai jahan sabhi ko apni poori takat lagani padti hai taki woh is sankat se bach sakein.",
+            "epRef": "Ep 51",
+            "highlights": [],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 51",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ladai mein vyast"
+          }
+        ],
+        "hook_title": "Achanak Hamla",
+        "is_major_twist": true,
+        "next_up_hook": "Antarim khatra abhi baaki hai.",
+        "prev_bridge": "Hamle ke baad sthiti tanaavpurna.",
+        "pulse_lines": [
+          "Achanak dushman samne aa jata hai.",
+          "Yuddh ka mahol ban jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 51,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "31071497e3ae7a3914605e23b9771f91c2ca943756e1cf141c160dbee8e8f495",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ladai ke baad sabhi log naye halaat ka samna karte hain aur samajhte hain ki asli safar toh abhi shuru hua hai.",
+            "epRef": "Ep 52",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 52",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Support",
+            "statusLine": "Halaat ka samna karte hue"
+          }
+        ],
+        "hook_title": "Naya Mod",
+        "is_major_twist": false,
+        "next_up_hook": "Agla adhyay aur bhi rochak hoga.",
+        "prev_bridge": "Naye mod par pahunch kar.",
+        "pulse_lines": [
+          "Khatra abhi tala nahi hai.",
+          "Nayi chunautiyan intezaar kar rahi hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 52,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "505c42e1a40617f12ea30ffac7adfe51a926c715303bf408eb02540bf33adb95",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur uski team naye mission par chalte hain, tab unhein aane wale sankat ka ahsas hota hai aur Shikamaru apni nayi yojana banata hai.",
+            "epRef": "Ep 53",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Shikamaru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 53",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission par taiyar"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Shikamaru",
+            "roleBadge": "Strategist",
+            "statusLine": "Yojana banate hue"
+          }
+        ],
+        "hook_title": "Naye Safar Ki Shuruaat",
+        "is_major_twist": false,
+        "next_up_hook": "Agla episode laayega naya khulaasa.",
+        "prev_bridge": "Pichli kadi se judte hue naye halaat saamne aate hain.",
+        "pulse_lines": [
+          "Team 10 aur naye sadasya mission par nikalte hain.",
+          "Khatre ki ghanti baj chuki hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 53,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a74e68fe617420c28226172655841d0e90ba860873e4982741476a848bf2641f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Achanak se halaat badalte hain aur dushman ki asli taakat ka pata chalta hai, jisse sabhi chintit ho jaate hain aur apni ranniti badalte hain.",
+            "epRef": "Ep 54",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "dushman"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 54",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Sangharsh mein"
+          }
+        ],
+        "hook_title": "Chhupi Huyi Taakatein",
+        "is_major_twist": false,
+        "next_up_hook": "Mukabla aur bhi bhayanak hone wala hai.",
+        "prev_bridge": "Pichli ghatnao ke baad ab naye sanket milte hain.",
+        "pulse_lines": [
+          "Andhere mein dushman apni chaal chal raha hai.",
+          "Team ke beech vichar-vimars shuru hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 54,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cb80ede44e6214a02459677da06cbbcf6b8f1e2ed0d58cc35018c96f47412d58",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Bhayanak ladai shuru hoti hai jahan har ek yoddha apni jaan ki baazi laga deta hai aur apni chakra shakti ka pura istemal karta hai.",
+            "epRef": "Ep 55",
+            "highlights": [
+              {
+                "category": "POWER",
+                "text": "chakra"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 55",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Yuddh mein vyast"
+          }
+        ],
+        "hook_title": "Ghamasan Yuddh Ka Aagaz",
+        "is_major_twist": false,
+        "next_up_hook": "Kya jeet hogi ya haar?",
+        "prev_bridge": "Yuddh ke maidan mein halchal badh chuki hai.",
+        "pulse_lines": [
+          "Talwarein khanak uthi hain.",
+          "Kismat ka faisla hone wala hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 55,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3653e67d0e2658957daba8b43d6f99568da8936c48cb8c8b07a859148800e496",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab dushman apni nayi taknik ka prayog karta hai, tab sabhi ke hausle ki pariksha hoti hai aur purani yaadein taaza ho jaati hain.",
+            "epRef": "Ep 56",
+            "highlights": [
+              {
+                "category": "POWER",
+                "text": "taknik"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 56",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Medic",
+            "statusLine": "Chintit aur saavdhan"
+          }
+        ],
+        "hook_title": "Andhere Ka Saaya",
+        "is_major_twist": false,
+        "next_up_hook": "Antim padaav ki ore kadam.",
+        "prev_bridge": "Musibatein abhi bhi peecha nahi chhod rahi hain.",
+        "pulse_lines": [
+          "Sankat aur gehra hota ja raha hai.",
+          "Apno ko bachane ki zidd."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 56,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6bbbbb9bcaba08b2ae042c2728f7c7b95b304dd198beead85500bbb5690b5f0e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ladai ke ant mein ek bada khulaasa hota hai jo sabhi ko hairan kar deta hai aur kahani ek naye aur rochak mod par aa jati hai.",
+            "epRef": "Ep 57",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "khulaasa"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 57",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Sthiti ko samajhte hue"
+          }
+        ],
+        "hook_title": "Ek Naya Mod",
+        "is_major_twist": true,
+        "next_up_hook": "Agla adhyay aur bhi romanchak hoga.",
+        "prev_bridge": "Sare rahasya dheere-dheere samne aa rahe hain.",
+        "pulse_lines": [
+          "Rahasya se parda uthne ka samay aa gaya hai.",
+          "Nayi chunauti samne hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 57,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "23841bc1f049a45519a3980da2cb51b33434a15c75af8b39468121740a2e8e1b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur uski team ko naye khatre ka pata chalta hai, tab sabhi log apni ranniti banane lagte hain.",
+            "epRef": "Ep 58",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 58",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission par taiyar"
+          }
+        ],
+        "hook_title": "Yudh Ka Naya Sanket",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam aur bhi kathin hoga.",
+        "prev_bridge": "Pichli sthiti se aage badhte hue.",
+        "pulse_lines": [
+          "Akatsuki ki chaal aur tez ho gayi hai.",
+          "Konoha ke shinobi apni taiyari mein jute hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 58,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6b094a1b4db805dc73e554a6e55d8862d1cddc1c9582ef734b8bccee75cb213a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuddh ke maidan mein naye rahasya khulte hain aur sabhi shinobi apne dushman ka samna karne ke liye aage badhte hain.",
+            "epRef": "Ep 59",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 59",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Kakashi",
+            "roleBadge": "Mentor",
+            "statusLine": "Nigrani banaye hue"
+          }
+        ],
+        "hook_title": "Khatre Ki Ghanti",
+        "is_major_twist": false,
+        "next_up_hook": "Mukabla ab shuru hone wala hai.",
+        "prev_bridge": "Khatre ki aahat tez ho gayi hai.",
+        "pulse_lines": [
+          "Dushman kareeb aa raha hai.",
+          "Sabhi ko apni takat ka andaza ho raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 59,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ebd13209fb31a80435af707ccc0f42006709ef6fd2bbc8bcec3511472df65faa",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Bhaari takkar ke dauran sabhi apani kshamta ka pura istemal karke dushman ko rokhane ki koshish karte hain.",
+            "epRef": "Ep 60",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 60",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Sakura",
+            "roleBadge": "Medic",
+            "statusLine": "Medical support ke sath"
+          }
+        ],
+        "hook_title": "Sangharsh Ki Shuruwat",
+        "is_major_twist": false,
+        "next_up_hook": "Ladai abhi khatam nahi hui.",
+        "prev_bridge": "Yuddh ka maidan garma chuka hai.",
+        "pulse_lines": [
+          "Chakra ka naya prayog dekha jata hai.",
+          "Team ke beech taalmel zaroori hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 60,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0eab5813a12ce48f1562277f8fa01baaea4f890e1cc92492bca268f32619dcff",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab sab kuch theek lagta hai, tabhi ek naya sankat samne aata hai jo sabhi ko hairan kar deta hai.",
+            "epRef": "Ep 61",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "sankat"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 61",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Yamato",
+            "roleBadge": "Captain",
+            "statusLine": "Sthiti ko sambhalte hue"
+          }
+        ],
+        "hook_title": "Achanak Mod",
+        "is_major_twist": true,
+        "next_up_hook": "Aage ka rasta aur bhi andhkaramay hai.",
+        "prev_bridge": "Sthiti tanaavpurna ho chuki hai.",
+        "pulse_lines": [
+          "Halat tezi se badal rahe hain.",
+          "Koyi bhi anhooni ho sakti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 61,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f16b1a9fe8b10c34ecb4df0bc6a993360b8c135857f6b526b9a8ff47cf2c8176",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi log apne lakshya ke prati aur dradh ho jate hain aur naye raste par chalne ka faisla karte hain.",
+            "epRef": "Ep 62",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "lakshya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 62",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Naye sankalp ke sath"
+          }
+        ],
+        "hook_title": "Naya Sankalp",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bhi rochak hoga.",
+        "prev_bridge": "Naye sankalp ne sabhi mein jaan phunk di hai.",
+        "pulse_lines": [
+          "Har mushkil ka samna karne ka waqt hai.",
+          "Umeed ki kiran abhi bhi baki hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 62,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3b1cbea65ea5f12b443332cf53ccc057b1e56f1d46c91d46fd1db2cd1e4018b3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur uski team naye safar par nikalte hain, tab unhein apni taakat ka naya ehsas hota hai aur Sai ke sath unka mel-jol aur mushkil ho jata hai.",
+            "epRef": "Ep 63",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sai"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Naye Safar Ka Aagaz"
+          }
+        ],
+        "display_label": "EPISODE 63",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apni nayi taknik par dhyan dete hue",
+              "Team ko aage badhane ki koshish karte hue"
+            ],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission ke liye taiyar"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Team ke sath talmel baithane ki koshish",
+              "Apne asli iradon ko chupate hue"
+            ],
+            "name": "Sai",
+            "roleBadge": "Supporting",
+            "statusLine": "Rahasya se bhara hua"
+          }
+        ],
+        "hook_title": "Naye Mission Ki Shuruat",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale samay mein rahasya aur gehre hote jayenge.",
+        "prev_bridge": "Pichle padav ke baad ab naye sankat ka samna hai.",
+        "pulse_lines": [
+          "Team ke andar naye judne wale sadasya apni apni chaal chal rahe hain.",
+          "Halat aur zyada gambhir hoti ja rahi hai jab naye dushman saamne aate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 63,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c4bd5896f4628f24df12dfc504afe43d8fab4eb64c545df8bf06eb9de7ce0665",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Andhere mein chal rahi saazish ka pardafash hone lagta hai jab Danzo ki asli yojana thodi-thodi karke samne aane lagti hai aur sabhi chintit ho jate hain.",
+            "epRef": "Ep 64",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Danzo"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Saazish Ka Pardafash"
+          }
+        ],
+        "display_label": "EPISODE 64",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Chhup kar apni chaal chal raha hai",
+              "Konoha par apna niyantran chahta hai"
+            ],
+            "name": "Danzo",
+            "roleBadge": "Antagonist",
+            "statusLine": "Apni yojana banate hue"
+          }
+        ],
+        "hook_title": "Chhupi Huyi Saazish",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam sabhi ke liye khatarnak sabit hoga.",
+        "prev_bridge": "Pichli ghatnaon ne sabko satark kar diya hai.",
+        "pulse_lines": [
+          "Andhere mein kuch aisa pak raha hai jo sabko hila kar rakh dega.",
+          "Danzo ki chaal se sabhi chintit hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 64,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c67be61f640c6d129548c744a6300bfa5d3efd66886c28714c7fcdcbc9710cb3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jabardast takraav ke dauran jab dushman apni poori takakat se hamla karta hai, tab Naruto apni hadon ko tod kar aage badhta hai aur sabko hairan kar deta hai.",
+            "epRef": "Ep 65",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Bhayanak Sangharsh"
+          }
+        ],
+        "display_label": "EPISODE 65",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Dushman ka dat kar mukabla karte hue",
+              "Apni nayi takat ka pradarshan"
+            ],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ladai ke maidan mein"
+          }
+        ],
+        "hook_title": "Takraav Ki Ghadi",
+        "is_major_twist": false,
+        "next_up_hook": "Yuddh ka agla padaav aur bhi bhayanak hoga.",
+        "prev_bridge": "Tanaav apne charam par pahunch chuka hai.",
+        "pulse_lines": [
+          "Aamne-samne ki ladai mein ab faisla hoga ki kiska palra bhari hai.",
+          "Har ek yoddha apni jaan ki baazi lagane ko taiyar hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 65,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4bed68143882648a8f7b99fae7a82b638333b08d72995dcafa645d0b7e7868af",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Purane dinon ki yaadein taza hoti hain jab Sasuke ke sath bitaye gaye lamhe samne aate hain aur Naruto ke dil mein fir se umeed jag uthti hai.",
+            "epRef": "Ep 66",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sasuke"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Bite Hue Lamhe"
+          }
+        ],
+        "display_label": "EPISODE 66",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Purane doston ke zehan mein",
+              "Apne alag raste par chalta hua"
+            ],
+            "name": "Sasuke",
+            "roleBadge": "Key Figure",
+            "statusLine": "Yadon mein zinda"
+          }
+        ],
+        "hook_title": "Yadoon Ke Jharokhe Se",
+        "is_major_twist": false,
+        "next_up_hook": "Sachai ka samna karne ka waqt aa gaya hai.",
+        "prev_bridge": "Bhavuk palon ne sabhi ko vichar karne par majboor kiya.",
+        "pulse_lines": [
+          "Purane din yaad aate hain jab sab kuch itna uljha hua nahi tha.",
+          "Rishton ki dor ko bachane ki aakhiri koshish jari hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 66,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "df61cadfb1257b6d8f19fa137aa5863903aee10c031b8a672193f6ace56fca66",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab sabhi ko lagta hai ki halat kabu mein hain, tab ek achanak hua khulasa sabke hosh uda deta hai aur naya sankat samne khada ho jata hai.",
+            "epRef": "Ep 67",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "khulasa"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Achanak Badlaav"
+          }
+        ],
+        "display_label": "EPISODE 67",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Team ko sambhalne ki koshish",
+              "Naye khatre ki aahat ko pehchante hue"
+            ],
+            "name": "Yamato",
+            "roleBadge": "Supporting",
+            "statusLine": "Sthiti par nazar banaye hue"
+          }
+        ],
+        "hook_title": "Naya Mor",
+        "is_major_twist": true,
+        "next_up_hook": "Agla adhyay aur bhi bade rahasyon se parda uthayega.",
+        "prev_bridge": "Sthiti tezi se badal rahi hai.",
+        "pulse_lines": [
+          "Kahani ek aise mod par aa gayi hai jahan se wapsi nahi hai.",
+          "Aane wala khatra ab darwaze par dastak de raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 67,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d72e29c3296947a6d5799ab3537a65ee129b517e97b4420946efb3d534ec4c52",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto aur uski team apne naye mission ke liye taiyar hoti hai, jabki chhupe hue dushman apni chaalo ko anjaam dene lagte hain.",
+            "epRef": "Ep 68",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 68",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Mission par taiyar"
+          }
+        ],
+        "hook_title": "Shuruat ki halchal",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga?",
+        "prev_bridge": "Pichhla adhyay yahi chhod ke gaya tha.",
+        "pulse_lines": [
+          "Konoha ke and andar naye khatre mandra rahe hain.",
+          "Team ke naye faisle sabhi ki kismat tay karenge."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 68,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ffbb2640cc275e8e9dc84a1f239211f83c34a722c0df87d4a727ab705f0af79e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Purani baatein aur naye rahasya aapas mein judne lagte hain, jisse sabhi ke samne ek bada sankat khada ho jata hai.",
+            "epRef": "Ep 69",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 69",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Yamato",
+            "roleBadge": "Captain",
+            "statusLine": "Sthiti par nazar"
+          }
+        ],
+        "hook_title": "Rahasya ka daayra",
+        "is_major_twist": false,
+        "next_up_hook": "Sankat aur gehra hoga.",
+        "prev_bridge": "Halat abhi bhi tanaavpurna bani hui hai.",
+        "pulse_lines": [
+          "Chhupe hue rahasya dheere-dheere samne aa rahe hain.",
+          "Har kadam par ek naya imtihaan hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 69,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7e0c1383b593888f03e388c1c1da6f9c623da4a9f10ddb36a3cf3d7038f06747",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Maidan mein takraar shuru ho chuki hai aur har koi apni taakat ka pradarshan karke jeetne ki koshish kar raha hai.",
+            "epRef": "Ep 70",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 70",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Sai",
+            "roleBadge": "Shinobi",
+            "statusLine": "Apni yojana mein"
+          }
+        ],
+        "hook_title": "Tanaav aur takraar",
+        "is_major_twist": false,
+        "next_up_hook": "Ladai ka agla padaav aur bhi bhayanak hoga.",
+        "prev_bridge": "Takraar ka aaghaz ho chuka hai.",
+        "pulse_lines": [
+          "Aamne-samne ki sthiti mein faisle lene pad rahe hain.",
+          "Dosti aur farz ke beech ki doori mit rahi hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 70,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "47fe64cc6039c2d32c10afc60b850044f4ba53080d5ab78c82384915193754a8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Achanak aaye ek badlaav ne sabhi ko hairaan kar diya hai, jisse yeh ladai ek alag hi disha mein mud gayi hai.",
+            "epRef": "Ep 71",
+            "highlights": [],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 71",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Danzo",
+            "roleBadge": "Mastermind",
+            "statusLine": "Chhupe raaste par"
+          }
+        ],
+        "hook_title": "Anokha mod",
+        "is_major_twist": true,
+        "next_up_hook": "Sachai abhi bhi parde ke peeche hai.",
+        "prev_bridge": "Sthiti tezi se badal rahi hai.",
+        "pulse_lines": [
+          "Ek aisa mod jahan se piche mudna namumkin hai.",
+          "Sachi shakti ki parakh ab ho rahi hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 71,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d922277bd4ad6a3c2afbd76aff5320d8a3c118809d55fb920403144ac43e988d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi paatra apne antim faisle ki taraf badh rahe hain, aur purane rishte ek nayi pariksha se guzar rahe hain.",
+            "epRef": "Ep 72",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 72",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Sasuke",
+            "roleBadge": "Target",
+            "statusLine": "Yadon mein"
+          }
+        ],
+        "hook_title": "Antim parinam ki ore",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ka safar aur bhi kathin hoga.",
+        "prev_bridge": "Faisle ka waqt aa chuka hai.",
+        "pulse_lines": [
+          "Is adhyay ka ant ek naye safar ki shuruat banega.",
+          "Sabhi sawaalon ke jawab ab milne hi wale hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 72,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2392875aa30031e9dadbe03c27e4c4dcd40906ba38d5567c6cd3a737899a9a88",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yamato ne Naruto ko ek naya rasengan training method sikhane ka faisla kiya hai jisse chakra nature change ka istemal kiya ja sake.",
+            "epRef": "Ep 73",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yamato"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 73",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Yamato",
+            "roleBadge": "Captain",
+            "statusLine": "Training guide"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Training"
+          }
+        ],
+        "hook_title": "Yamato Ki Nayi Yukti",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga iska pata chalta hai.",
+        "prev_bridge": "Pichle adhyay se aage badhte hue.",
+        "pulse_lines": [
+          "Naruto ko naya training plan milta hai.",
+          "Team ke andar naye rahasya khulte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 73,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "79cbba230b2ab74508265cdc90f4d29e2c6fa559dc6ac8287c7bbb81fe211696",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Apni kathin mehnat aur kage bunshin ki madad se, Naruto ne wind nature chakra ko samajhna shuru kar diya hai aur naye power ke kareeb pahunch gaya hai.",
+            "epRef": "Ep 74",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "POWER",
+                "text": "wind nature"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 74",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Progressing"
+          }
+        ],
+        "hook_title": "Chakra Ka Naya Roop",
+        "is_major_twist": false,
+        "next_up_hook": "Nayi shakti ka asli imtihaan abhi baki hai.",
+        "prev_bridge": "Training ka agla charan shuru ho chuka hai.",
+        "pulse_lines": [
+          "Naruto apni kshamtaon ko naye star par le jata hai.",
+          "Mehnat rang laane lagti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 74,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9b88275b2639177656c764de77859823ea5a1b33dcc9d491acdd3d25218dd6d9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki ke do khunkhar sadasya, Hidan aur Kakuzu, apne mission par nikal chuke hain aur unka agla nishana ek bada shinobi hai.",
+            "epRef": "Ep 75",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hidan"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kakuzu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 75",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Villain",
+            "statusLine": "On the move"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kakuzu",
+            "roleBadge": "Villain",
+            "statusLine": "On the move"
+          }
+        ],
+        "hook_title": "Akatsuki Ka Kadam",
+        "is_major_twist": false,
+        "next_up_hook": "Muqabla behad bhayanak hone wala hai.",
+        "prev_bridge": "Andhere mein naye khatre ubhar rahe hain.",
+        "pulse_lines": [
+          "Dushman saaye ki tarah kareeb aa rahe hain.",
+          "Hidan aur Kakuzu ka khauf."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 75,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "90f5e5a0b52080334856e2699103626d458c7f622a1ea838b73567d042b7dad6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asuma Sarutobi apni squad ke sath Akatsuki ke in khatarnak dushmano ka samna karne ke liye maidan mein utar padta hai.",
+            "epRef": "Ep 76",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asuma Sarutobi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 76",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Asuma Sarutobi",
+            "roleBadge": "Captain",
+            "statusLine": "In battle"
+          }
+        ],
+        "hook_title": "Asaani Se Na Haar Manne Wala",
+        "is_major_twist": false,
+        "next_up_hook": "Asli takkar ka samay aa gaya hai.",
+        "prev_bridge": "Team Asuma dushman ki talash mein hai.",
+        "pulse_lines": [
+          "Asuma ki team taiyar hoti hai.",
+          "Jang ka maidan sajne laga hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 76,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "85b06719ceb29d3bc8494cddf105baf26cd6106419e6d52050d1a1ea72941901",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hidan aur Asuma ke beech bhayankar yuddh shuru hota hai, jahan Hidan ki ajeebotareeb powers aur immortality ka pehla sanket milta hai.",
+            "epRef": "Ep 77",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hidan"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Asuma"
+              },
+              {
+                "category": "TWIST",
+                "text": "immortality"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 77",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Villain",
+            "statusLine": "Fighting"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Asuma",
+            "roleBadge": "Leader",
+            "statusLine": "Engaged in combat"
+          }
+        ],
+        "hook_title": "Khatarnak Takrav",
+        "is_major_twist": true,
+        "next_up_hook": "Is yuddh ka parinam sabhi ko hila kar rakh dega.",
+        "prev_bridge": "Yuddh ka aagaz ho chuka hai.",
+        "pulse_lines": [
+          "Hidan ki amar shakti ka bhed.",
+          "Asuma ke samne sabse badi chunouti."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 77,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "90d629d9bba49b50b05c3896cfa48d44ab57582d0001e1b8cb1c87004cfe2883",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asuma Sarutobi aur Hidan ke beech yuddh apne charam par pahunch jata hai, jahan Asuma ko Hidan ki amar shakti ka samna karna padta hai.",
+            "epRef": "Ep 78",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asuma Sarutobi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hidan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 78",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Asuma Sarutobi",
+            "roleBadge": "Combatant",
+            "statusLine": "In fierce combat"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Antagonist",
+            "statusLine": "Immortal fighter"
+          }
+        ],
+        "hook_title": "Asuma ki Antim Ladai",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Asuma apni jaan bacha payega?",
+        "prev_bridge": "Asuma aur Hidan ki ladai jari hai.",
+        "pulse_lines": [
+          "Asuma aur Hidan ki bhayanak takkar.",
+          "Team 10 ki madad ke liye naya plan."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 78,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "33955cde946f3acaa22b9a604e357355be0d8e714e788f98c5ac1d84adba5a18",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shikamaru apni tezz buddhi se Hidan ki shrap wali taknik ka bhed pa leta hai aur apni team ko bachane ki koshish karta hai.",
+            "epRef": "Ep 79",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shikamaru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 79",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Shikamaru",
+            "roleBadge": "Strategist",
+            "statusLine": "Analyzing battle"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Antagonist",
+            "statusLine": "Engaged"
+          }
+        ],
+        "hook_title": "Shikamaru ki Chal",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga is yuddh mein?",
+        "prev_bridge": "Shikamaru ne sthiti ko samajhna shuru kiya.",
+        "pulse_lines": [
+          "Shikamaru apni buddhi ka prayog karta hai.",
+          "Hidan ki shakti ka rahasya khulne lagta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 79,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a19825d99ea272cea66e1cdc7eed982c55aa4306092a16a4cf74d54a791689ed",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Asuma Sarutobi veer gati ko prapt ho jata hai, jisse Shikamaru aur baki sabhi sathi gehri chinta aur dukh mein doob jate hain.",
+            "epRef": "Ep 80",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Asuma Sarutobi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Shikamaru"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 80",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Asuma Sarutobi",
+            "roleBadge": "Mentor",
+            "statusLine": "Deceased"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Shikamaru",
+            "roleBadge": "Protagonist",
+            "statusLine": "Grieving"
+          }
+        ],
+        "hook_title": "Ek Mahan Shikshak ki Vida",
+        "is_major_twist": true,
+        "next_up_hook": "Badle ki aag ab bhadkegi.",
+        "prev_bridge": "Asuma ki haar se sabhi hil gaye.",
+        "pulse_lines": [
+          "Asuma ka antim samay nazir aata hai.",
+          "Konoha ke sabhi shinobi shok mein doob jate hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 80,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2404287d049df41777d5a8a221eb919a0c4d1c85a228ce765ba0bd00f11c6e82",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team 10 apne guru ki maut ka badla lene ke liye Akatsuki ke khilaf naya abhiyan shuru karti hai aur Kakashi unka neta banta hai.",
+            "epRef": "Ep 81",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakashi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 81",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Kakashi",
+            "roleBadge": "Leader",
+            "statusLine": "Leading team"
+          },
+          {
+            "entityType": "Group",
+            "episodeRoleSummary": [],
+            "name": "Team 10",
+            "roleBadge": "Combatants",
+            "statusLine": "Seeking revenge"
+          }
+        ],
+        "hook_title": "Badle ki Taiyari",
+        "is_major_twist": false,
+        "next_up_hook": "Yuddh ka agla adhyay shuru hone wala hai.",
+        "prev_bridge": "Asuma ke jane ke baad naya sankalp liya gaya.",
+        "pulse_lines": [
+          "Team 10 badla dene ki kasam khati hai.",
+          "Kakashi naye plan ke sath samne aata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 81,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f3adfcc04bfd75d613585307a77319433498991ae14a01dcc1d740cb91d52340",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto apne naye jutsu ko poora karne ke liye kadi training karta hai jabki baki team Akatsuki ke khilaf rrawana hoti hai.",
+            "epRef": "Ep 82",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 82",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Training hard"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "name": "Yamato",
+            "roleBadge": "Guide",
+            "statusLine": "Supporting training"
+          }
+        ],
+        "hook_title": "Naya Lakshya aur Shakti",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Naruto apna naya jutsu seekh payega?",
+        "prev_bridge": "Badle ki taiyari ke sath training bhi jari hai.",
+        "pulse_lines": [
+          "Naruto apne naye rasenshuriken par mehnat karta hai.",
+          "Yamato team ki sahayata karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 82,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ef168f849f7fded6dfbd313226f970babfe14c1edf0d55578e6dba61df788122",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shikamaru ne apni strategy banayi hai taaki woh Hidan aur Kakuzu ko rok sake, aur Team 10 apne sensei Asuma ki maut ka badla lene ke liye puri tarah tayyar hokar nikal padti hai.",
+            "epRef": "Ep 83",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shikamaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hidan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 83",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Shikamaru",
+            "roleBadge": "Strategist",
+            "statusLine": "Leading Team 10"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Villain",
+            "statusLine": "Active Akatsuki"
+          }
+        ],
+        "hook_title": "Target Lock On Hidan",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Shikamaru ki chal kaam karegi?",
+        "prev_bridge": "Asuma ki chita jal chuki hai aur badle ki aag bhadak chuki hai.",
+        "pulse_lines": [
+          "Shikamaru apni team ke sath badla lene ke liye nikalta hai.",
+          "Asuma ki maut ka ghamand aur gussa sabke andar hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 83,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "eace1358e2d6cc857d744ba721957e4183ff0ee05f6578fb162dbcd8119af5d7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shikamaru aur Team 10 ka mukabla Hidan aur Kakuzu ke sath shuru ho jata hai, jahan unhe pata chalta hai ki dushman ki shakti unki soch se kahin zyada bhayanak aur khatarnak hai.",
+            "epRef": "Ep 84",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kakuzu"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Team 10"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 84",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kakuzu",
+            "roleBadge": "Villain",
+            "statusLine": "Active Akatsuki"
+          },
+          {
+            "entityType": "Group",
+            "episodeRoleSummary": [],
+            "name": "Team 10",
+            "roleBadge": "Heroes",
+            "statusLine": "In Combat"
+          }
+        ],
+        "hook_title": "A Dark Encounter",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Team 10 is chunauti ka samna kar payegi?",
+        "prev_bridge": "Mukabla shuru ho chuka hai aur dushman samne khada hai.",
+        "pulse_lines": [
+          "Team 10 ka samna Akatsuki ke khunkhar sadasyon se hota hai.",
+          "Kakuzu ki taakat ka andaza lagana mushkil ho raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 84,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d0fe55cf4815bde245c1c110fb149db0759c4533934a13433b30abb284234dbe",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shikamaru apni tez buddhi ka istemal karke Hidan ki immortal powers ke piche chupe rahasya ko samajhne ki koshish karta hai, jabki baaki sathi jaan hatheli par lekar lad rahe hain.",
+            "epRef": "Ep 85",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hidan"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Shikamaru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 85",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Hidan",
+            "roleBadge": "Villain",
+            "statusLine": "Immortal"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Shikamaru",
+            "roleBadge": "Strategist",
+            "statusLine": "Planning"
+          }
+        ],
+        "hook_title": "The Secret of Immortality",
+        "is_major_twist": false,
+        "next_up_hook": "Kya rahasya khulne ke baad jeet mil payegi?",
+        "prev_bridge": "Ladai ke dauran dushman ki asli takat ka pata chal raha hai.",
+        "pulse_lines": [
+          "Hidan ki amar shakti ka rahasya dheere-dheere samne aata hai.",
+          "Shikamaru apni dimaagi taakat se ek nayi chaal chalta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 85,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6fc7f748be256c8ab2dbe09876236bd4b0ed45bcb97a18ddd08bc92033ad4754",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab halat behad nazuk ho jate hain, tab Naruto apni nayi technique ke sath wahan pahunchta hai, jisse yuddh ka pura rukh badalne ki ummeed jagti hai aur dushman par dabav banta hai.",
+            "epRef": "Ep 86",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 86",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Hero",
+            "statusLine": "Arrived with Jutsu"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kakashi",
+            "roleBadge": "Mentor",
+            "statusLine": "Supporting Team"
+          }
+        ],
+        "hook_title": "Reinforcements Arrive",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Naruto ka naya jutsu dushman ko hara dega?",
+        "prev_bridge": "Madad pahunch chuki hai aur yuddh ab naye padav par hai.",
+        "pulse_lines": [
+          "Naruto aur Kakashi ki team mauke par pahunchti hai.",
+          "Nayi shakti ke sath yuddh ka rukh badalta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 86,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1687d03f89afa57810f1cfde359fa586a09fa3ddd40a272cfb5e3bdbf2125fae",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto apne naye aur khatarnak Wind Style Rasenshuriken ka pehli baar poori taakat se istemal karta hai, jisse enemy ke chhakkhe chhoot jate hain aur ek bada badlav aata hai.",
+            "epRef": "Ep 87",
+            "highlights": [
+              {
+                "category": "POWER",
+                "text": "Rasenshuriken"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 87",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Hero",
+            "statusLine": "Using Rasenshuriken"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kakuzu",
+            "roleBadge": "Villain",
+            "statusLine": "Under Attack"
+          }
+        ],
+        "hook_title": "The Wind Style Rasenshuriken",
+        "is_major_twist": true,
+        "next_up_hook": "Kya is hamle ke baad Akatsuki ka ant hoga?",
+        "prev_bridge": "Naruto ne maidan mein kadam rakh diya hai aur hamla shuru hai.",
+        "pulse_lines": [
+          "Naruto apne naye Rasenshuriken ka pehla istemal karta hai.",
+          "Ek bada dhamaka dushman ko hairan kar deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 87,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b76712f7e563b14ad0f00670342593b0805cd92cf0a8156bbd25f97d21778679",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto ke naye Rasenshuriken ne Kakuzu par hamla karke uske sare chakra hearts ko tabaah kar diya, jisse woh buri tarah ghayal ho gaya.",
+            "epRef": "Ep 88",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kakuzu"
+              },
+              {
+                "category": "POWER",
+                "text": "Rasenshuriken"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Kakuzu ka Ant"
+          }
+        ],
+        "display_label": "EPISODE 88",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Heroic Shinobi",
+            "statusLine": "Victorious"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kakuzu",
+            "roleBadge": "Akatsuki Member",
+            "statusLine": "Defeated"
+          }
+        ],
+        "hook_title": "Rasenshuriken ka Asar",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Team 10 aur Naruto ab apne gaon wapas ja payenge?",
+        "prev_bridge": "Pichle yudh ka ant ek naye khatre ke sath hota hai.",
+        "pulse_lines": [
+          "Naruto ke naye jutsu ka khatarnak asar.",
+          "Kakashi aur baaki sabki hairani."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 88,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1b58287b9fd7da063e76a446e927e86774d332f9f5e937c0c38f3875dc157e45",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Rasenshuriken ke use karne se Naruto ke apnay haath ki nasein buri tarah damage ho jati hain, jisse Tsunade use yeh jutsu dobara use karne se rokti hai.",
+            "epRef": "Ep 89",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Tsunade"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Chot Ka Dard"
+          }
+        ],
+        "display_label": "EPISODE 89",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Ninja",
+            "statusLine": "Injured"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Tsunade",
+            "roleBadge": "Hokage",
+            "statusLine": "Concerned"
+          }
+        ],
+        "hook_title": "Nayi Takat Ki Keemat",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Naruto apni chot ke bawajood naya rasta dhund payega?",
+        "prev_bridge": "Jeet ke baad ab chot aur dard ka samay hai.",
+        "pulse_lines": [
+          "Naruto ke haath par chot ka asar.",
+          "Tsunade ki chinta badh jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 89,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7dba5186d451e3912bcd9f60033a5dd0e21f0ac18be821b1863fd2bae986066a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Orochimaru ka sharir ab kamzor padne lagta hai, aur woh Sasuke ko pane ke liye Kabuto ke sath apne naye prayog shuru karta hai.",
+            "epRef": "Ep 90",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Orochimaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kabuto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Orochimaru ki Kamzori"
+          }
+        ],
+        "display_label": "EPISODE 90",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Orochimaru",
+            "roleBadge": "Villain",
+            "statusLine": "Weakening"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Kabuto",
+            "roleBadge": "Doctor",
+            "statusLine": "Assisting"
+          }
+        ],
+        "hook_title": "Orochimaru Ka Naya Prayog",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Orochimaru ka plan safal hoga?",
+        "prev_bridge": "Andhere mein naye sanyantra rache ja rahe hain.",
+        "pulse_lines": [
+          "Kabuto aur Orochimaru ki nayi chaal.",
+          "Sharir badalne ki tayari."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 90,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3dbc3a38fd84843b28f923dd92e9f1a1380fc3abd0b94b50850af41a8dce5c1d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Akatsuki ke do sadasya Deidara aur Tobi ek naye tailed beast yaani Sanbi ko pakadne ke liye nikalte hain aur apni takat dikhate hain.",
+            "epRef": "Ep 91",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Deidara"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Tobi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Deidara aur Tobi"
+          }
+        ],
+        "display_label": "EPISODE 91",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Deidara",
+            "roleBadge": "Akatsuki",
+            "statusLine": "On Mission"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Tobi",
+            "roleBadge": "Akatsuki",
+            "statusLine": "Acting Foolish"
+          }
+        ],
+        "hook_title": "Sanbi Ka Rahasya",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Deidara aur Tobi Sanbi ko qabu kar payenge?",
+        "prev_bridge": "Akatsuki ki naye shikar ki talash shuru hoti hai.",
+        "pulse_lines": [
+          "Akatsuki ka naya shikar.",
+          "Bina jism ka beast."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 91,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8215f9b7c97d5752165f9d715392288d05ddb19a2a92ddd1f2ec3b90d73c646f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Deidara aur Tobi milkar Sanbi par hamla karte hain, jahan Tobi ki harkatein Deidara ko pareshan karti hain par ant mein woh beast ko gira dete hain.",
+            "epRef": "Ep 92",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Deidara"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Tobi"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": "Sanbi ki Haar"
+          }
+        ],
+        "display_label": "EPISODE 92",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Deidara",
+            "roleBadge": "Bomber",
+            "statusLine": "Fighting"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "name": "Tobi",
+            "roleBadge": "Comedian/Akatsuki",
+            "statusLine": "Contributing"
+          }
+        ],
+        "hook_title": "Sanbi Ko Pakadna",
+        "is_major_twist": true,
+        "next_up_hook": "Aage ki yatra mein kya naye khatre samne ayenge?",
+        "prev_bridge": "Sanbi ke samne Akatsuki ki jodi khadi hai.",
+        "pulse_lines": [
+          "Tobi aur Deidara ka mukabla.",
+          "Beast ki dahad."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 92,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5a41eafaeb14ff5445b3146c1d0cdccd35f269998a854547cf5f373ca2824903",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur Jiraiya village se bahar nikalte hain, tab unhe kuch naye khatron ka samna karna padta hai aur unka naya safar shuru hota hai.",
+            "epRef": "Ep 93",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jiraiya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 93",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Traveling"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Jiraiya",
+            "roleBadge": "Mentor",
+            "statusLine": "Guiding"
+          }
+        ],
+        "hook_title": "Tsunami Ka Sankat",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga?",
+        "prev_bridge": "Pichle safar ke baad.",
+        "pulse_lines": [
+          "Naruto aur Jiraiya ka naya safar shuru hota hai.",
+          "Tsunade ko ek naya sandesh milta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 93,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "aa968216b1a67457d242b5b719abd7b6bc0818aa4e44c807a87a84b06cf562b0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto apni training mein lag jata hai aur Jiraiya ki dekhrekh mein apni naye techniques ko seekhne ki kadi koshish karta hai.",
+            "epRef": "Ep 94",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 94",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Training"
+          }
+        ],
+        "hook_title": "Rasengan Ki Taiyari",
+        "is_major_twist": false,
+        "next_up_hook": "Training mein kya safalta milegi?",
+        "prev_bridge": "Safar ke dauran.",
+        "pulse_lines": [
+          "Training ka naya daur shuru hota hai.",
+          "Naruto apni takat badhane ki koshish karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 94,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "849e600f9c0026c146c0416fedfd9c1b3030c7264ec440124754b468ebf4f425",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Tsunade village ki halat ko dekhte hue ek bada faisla leti hain, jisse sabhi shinobi par lamba asar padta hai aur chinta badh jati hai.",
+            "epRef": "Ep 95",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Tsunade"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 95",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Tsunade",
+            "roleBadge": "Leader",
+            "statusLine": "Active"
+          }
+        ],
+        "hook_title": "Tsunade Ka Faisla",
+        "is_major_twist": false,
+        "next_up_hook": "Faisle ke kya parinam honge?",
+        "prev_bridge": "Village ki sthiti par.",
+        "pulse_lines": [
+          "Konoha mein halchal machi hai.",
+          "Tsunade ek mahatvapurna nirnay leti hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 95,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1d72909b9effff886aad5ca3a5bb489205d9ec38f6cc4f19517b68b2340d9dfc",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Orochimaru aur Kabuto apni nayi chaal chalte hain, tab unka asli maqsad dheere-dheere samne aane lagta hai aur sabhi chintit ho jate hain.",
+            "epRef": "Ep 96",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Orochimaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kabuto"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 96",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Orochimaru",
+            "roleBadge": "Antagonist",
+            "statusLine": "Plotting"
+          },
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Kabuto",
+            "roleBadge": "Antagonist",
+            "statusLine": "Assisting"
+          }
+        ],
+        "hook_title": "Orochimaru Ki Chaal",
+        "is_major_twist": true,
+        "next_up_hook": "Saazish ka anjam kya hoga?",
+        "prev_bridge": "Andhere ki chaalon se.",
+        "pulse_lines": [
+          "Andhere mein nayi saazish rachi ja rahi hai.",
+          "Kabuto apni yojana ko aage badhata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 96,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2f6944587bf2d090ae14d9239396bea084cfa85a88cdd9b61d9a8cf6c669c1ce",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuddh ka vatavaran banne lagta hai jab sabhi paksh apne apne maqsad ke liye maidan mein utarte hain aur takrao ki shuruwat hoti hai.",
+            "epRef": "Ep 97",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 97",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ready"
+          }
+        ],
+        "hook_title": "Sangharsh Ka Aaghaz",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ka yuddh kaisa hoga?",
+        "prev_bridge": "Takrao ke pehle.",
+        "pulse_lines": [
+          "Aamne-samne ka takrao ab kareeb hai.",
+          "Har koi apne lakshya ki ore badh raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 97,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "62e1c5074546d70a590bdefb9b5a94d804f29954b52e9dcac89dbc23a1802d3b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Naruto aur uske sathi apne naye mission par nikalte hain, jahan unhe chupchap chal rahi Akatsuki ki chaalon ka samna karna padta hai.",
+            "epRef": "Ep 98",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "Akatsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Naya Safar"
+          }
+        ],
+        "display_label": "EPISODE 98",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Active"
+          }
+        ],
+        "hook_title": "Sapne aur Sankalp",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya mod ayega?",
+        "prev_bridge": "Pichle safar ke baad.",
+        "pulse_lines": [
+          "Naye khatron ke beech shuru hota hai naya safar.",
+          "Har kisi ka apna maksad aur apni chunauti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 98,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "be78021592a3e3440916d81c08db83977ee7cb1c25cbed8b3124d8cea086c0a1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Purane rahasya samne aate hain aur team ke andar naye vichar paida hote hain jo halaat ko aur bhi jyada gambhir bana dete hain.",
+            "epRef": "Ep 99",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "rahasya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Rahasya"
+          }
+        ],
+        "display_label": "EPISODE 99",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Ready"
+          }
+        ],
+        "hook_title": "Ankahee Baatein",
+        "is_major_twist": false,
+        "next_up_hook": "Mukabla aur tez hoga.",
+        "prev_bridge": "Mission ki shuruat mein.",
+        "pulse_lines": [
+          "Jang ke maidan mein naye rahasya khulte hain.",
+          "Dosti aur dushmani ki pariksha hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 99,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0d37b9480fd90464d4bc89b9ed55305df969557d520dc8debb4c8b7977f775b9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dushman ke sath khunkhaar ladai shuru hoti hai jahan har ek ninja ko apni jaan ki baazi lagakar apno ko bachana padta hai.",
+            "epRef": "Ep 100",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "ladai"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Sangharsh"
+          }
+        ],
+        "display_label": "EPISODE 100",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Fighting"
+          }
+        ],
+        "hook_title": "Takrao ki Ghadi",
+        "is_major_twist": false,
+        "next_up_hook": "Jeet kiski hogi?",
+        "prev_bridge": "Yuddh bhumi mein.",
+        "pulse_lines": [
+          "Aamne-samne ka sangharsh ab aur bhi bhayankar ho gaya hai.",
+          "Apni taqat dikhane ka waqt aa gaya hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 100,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3a2fcb591ff451fe7fefaec1e776e0108cd589c506f7bbaf1e81dbf2a98a2e11",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek anjaan chehre ka nakab utarta hai jo sabhi ke liye ek bada jhatka sabit hota hai aur halaat bilkul badal jate hain.",
+            "epRef": "Ep 101",
+            "highlights": [
+              {
+                "category": "TWIST",
+                "text": "nakab"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Bada Jhatka"
+          }
+        ],
+        "display_label": "EPISODE 101",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Shocked"
+          }
+        ],
+        "hook_title": "Chhupa Hua Chehra",
+        "is_major_twist": true,
+        "next_up_hook": "Khatra abhi tala nahi hai.",
+        "prev_bridge": "Chhupi hui sachai ke baad.",
+        "pulse_lines": [
+          "Ek naya khulaasa sabko hairaan kar deta hai.",
+          "Sachai samne aane par naye sawaal khade hote hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 101,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4500c70c1f60ee26d761f280432b2add0cde9a25ba347bf90156320bb498fd19",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabhi log apne gham ko bhulakar ek naye sankalp ke sath aage badhte hain taaki apne lakshya ko hasil kar sakein.",
+            "epRef": "Ep 102",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "sankalp"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Nayi Ummeed"
+          }
+        ],
+        "display_label": "EPISODE 102",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Determined"
+          }
+        ],
+        "hook_title": "Naya Sankalp",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale din aur bhi kathin honge.",
+        "prev_bridge": "Musibat ke samay.",
+        "pulse_lines": [
+          "Mushkil waqt mein bhi ummeed ki kiran baki hai.",
+          "Sabhi milkar agle kadam ki taiyari karte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 102,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f6b7437de4410c108be0f54409bd4d993bf05eaa7aab92fae6f169a0881c06a5",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Naruto aur uski team mission par aage badhti hai, tab unhe Sanbi ki talash mein naye khatron ka samna karna padta hai aur sabhi alert ho jate hain.",
+            "epRef": "Ep 103",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Naruto"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Mission Ki Shuruwat"
+          }
+        ],
+        "display_label": "EPISODE 103",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Team ke sath mission par hai."
+            ],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Active in mission"
+          }
+        ],
+        "hook_title": "Sanbi Ki Talaash",
+        "is_major_twist": false,
+        "next_up_hook": "Agle episode mein rahasya aur gehra hoga.",
+        "prev_bridge": "Pichle halat ko samajhte hue team aage badhti hai.",
+        "pulse_lines": [
+          "Team 8 aur Kakashi mission par nikalte hain.",
+          "Naya threat samne aane lagta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 103,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d49bafc84f17df5f0a705b1d5923cb4ad580ef3cf1b17a39606e4b1cbc386e70",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jadugari aur tactics ka istemal karke dushman team ko chakma dene ki koshish karta hai, jisse sabhi ko apni strategy badalni padti hai.",
+            "epRef": "Ep 104",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Ranniti Ka Istermal"
+          }
+        ],
+        "display_label": "EPISODE 104",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Team ko guide kar raha hai."
+            ],
+            "name": "Kakashi",
+            "roleBadge": "Captain",
+            "statusLine": "Leading"
+          }
+        ],
+        "hook_title": "Khatarnak Chal",
+        "is_major_twist": false,
+        "next_up_hook": "Mukabla aur rochak hone wala hai.",
+        "prev_bridge": "Pichli chal se sabaq seekhkar naya kadam uthaya jata hai.",
+        "pulse_lines": [
+          "Dushman apni chaal chalne lagta hai.",
+          "Team ko savdhaan rehna padta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 104,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8f44d17724ef39683c82af85e1cf5632fd63b777d84b0cdbf786f85776ff2671",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab dono paksh aamne samne aate hain, tab zabardast takkar hoti hai aur har koi apni puri taqat laga deta hai jeet ke liye.",
+            "epRef": "Ep 105",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Bhadakti Jung"
+          }
+        ],
+        "display_label": "EPISODE 105",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Dushman se mukabla kar raha hai."
+            ],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Fighting"
+          }
+        ],
+        "hook_title": "Aamne Samne",
+        "is_major_twist": false,
+        "next_up_hook": "Aage ka rasta aur bhi kathin hai.",
+        "prev_bridge": "Aamne samne ki sthiti ban chuki hai.",
+        "pulse_lines": [
+          "Fight sequence shuru ho jata hai.",
+          "Power ka pradarshan hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 105,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "80e21747caee2e11fe65c2add9cace89a46f392f5f9d712369b70873c4b5673f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab sthiti hath se nikalne lagti hai, tab sabhi milkar ek dusre ka sath dete hain aur sankat ka samna karne ke liye taiyar hote hain.",
+            "epRef": "Ep 106",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Ekta Ki Takat"
+          }
+        ],
+        "display_label": "EPISODE 106",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Apni team ki madad kar rahi hai."
+            ],
+            "name": "Hinata",
+            "roleBadge": "Ally",
+            "statusLine": "Supporting"
+          }
+        ],
+        "hook_title": "Sankat Ke Badal",
+        "is_major_twist": false,
+        "next_up_hook": "Antim padaav ki taraf badhte hue.",
+        "prev_bridge": "Sankat ke samay sabhi ek sath hain.",
+        "pulse_lines": [
+          "Mushkil waqt mein faisle lene padte hain.",
+          "Team ke beech ekta dikhai deti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 106,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7a0f24ab20ee1c4d94393d23ef43fe69ab3e035888f28914031f02db3c986d39",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab sab kuch thik lagne lagta hai, tab achanak ek naya twist aata hai jo sabhi ko hairan kar deta hai aur halat badal deta hai.",
+            "epRef": "Ep 107",
+            "highlights": [],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Hairankarn Mod"
+          }
+        ],
+        "display_label": "EPISODE 107",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Naye mod par sthiti ko samajh raha hai."
+            ],
+            "name": "Naruto",
+            "roleBadge": "Protagonist",
+            "statusLine": "Surprised"
+          }
+        ],
+        "hook_title": "Naya Mod",
+        "is_major_twist": true,
+        "next_up_hook": "Agle adhyay mein raaz khulenge.",
+        "prev_bridge": "Naye mod par pahunch kar kahani badalti hai.",
+        "pulse_lines": [
+          "Ek bada rahasya samne aata hai.",
+          "Kahani naya mod leti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 107,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s01",
+  "work_key": "anilist:1735"
+}

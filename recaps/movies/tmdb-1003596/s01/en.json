@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "content_hash": "7f0e508b46d5f240e21b2cbf61f05273609b32860618de68446c10b52e115498",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Beloved heroes from three distinct universes face an unprecedented existential threat as reality fractures around them, setting the stage for a massive collision.",
+            "epRef": "Act 1",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Universal Fracture"
+          }
+        ],
+        "display_label": "ACT 1",
+        "entities": [
+          {
+            "entityType": "Team",
+            "episodeRoleSummary": [],
+            "name": "Avengers",
+            "roleBadge": "Protagonists",
+            "statusLine": "Active across realities"
+          }
+        ],
+        "hook_title": "Collision Course",
+        "is_major_twist": false,
+        "next_up_hook": "The collision intensifies as dark forces gather.",
+        "prev_bridge": "The journey begins with colliding realities.",
+        "pulse_lines": [
+          "Universes begin to bleed together in a catastrophic reality crisis.",
+          "Heroes from separate dimensions awaken to the looming existential threat."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "tmdb:1003596"
+}
