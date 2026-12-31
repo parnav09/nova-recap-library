@@ -1,0 +1,301 @@
+{
+  "pages": [
+    {
+      "content_hash": "0a39fac66e9e28efd0b0fbc76dbf341fbf909620794692521e7fbf1f1b4f3af4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong steps back into high-risk dungeons to test his growing shadow army, while Hunter Association Chairman Geon-Hui Go monitors escalating magic anomalies.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Geon-Hui Go"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Commands Igris"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Tests expanding shadow abilities in private dungeons."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Anomaly",
+            "standout": "Commanding shadow soldiers flawlessly.",
+            "statusAfter": "Active and leveling up.",
+            "statusLine": "Shadow Monarch ascending"
+          },
+          {
+            "archetype": "Leader",
+            "connections": [
+              "Monitors Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Tracks strange magical surges across high-rank gates."
+            ],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Head",
+            "standout": "Recognizing the shifts in gate threat levels.",
+            "statusAfter": "Investigating gate surges.",
+            "statusLine": "Association Chairman on high alert"
+          }
+        ],
+        "hook_title": "Shadows Awaken",
+        "is_major_twist": false,
+        "next_up_hook": "Jin-U enters a lethal Red Gate challenge.",
+        "prev_bridge": "After obtaining the Shadow Monarch power in Jeju Island setup, Jin-U prepares for high-tier raiding.",
+        "pulse_lines": [
+          "Jin-U Seong descends deeper into dangerous dungeons as his shadow army expands.",
+          "The Hunter Association prepares for unprecedented threat escalations across high-rank gates."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a1ccb7d9998d561903ff6473ee446d292bc629263211e97dbabf789249928138",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Trapped inside a frozen Red Gate, Jin-U Seong unleashes Igris to clear waves of monsters while protecting junior hunters.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Red Gate"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Igris"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Commands Igris"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Protects low-rank hunters while slaying dungeon beasts."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Shadow Commander",
+            "standout": "Effortlessly overpowering ice monsters.",
+            "statusAfter": "Securing the Red Gate perimeter.",
+            "statusLine": "Dominating the Red Gate"
+          },
+          {
+            "archetype": "Servant",
+            "connections": [
+              "Serves Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Carves through enemy swarms on command."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow Knight",
+            "standout": "Executing flawless sword strikes.",
+            "statusAfter": "Standing guard over Jin-U.",
+            "statusLine": "Loyal Knight Shadow"
+          }
+        ],
+        "hook_title": "Red Gate Trial",
+        "is_major_twist": false,
+        "next_up_hook": "A deeper dungeon key opens access to Demon Castle secrets.",
+        "prev_bridge": "The Red Gate isolates Jin-U and his party from outside rescue.",
+        "pulse_lines": [
+          "Trapped in an isolated icy realm, Jin-U faces deadly magical beasts.",
+          "Hae-In Cha investigates sudden irregular energy spikes near the raid perimeter."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "abbb24741213b5aa385f362a9fb0ace2e0ac12a468e69962f12ef724f7d8a4b6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong scales the infernal floors of the Demon Castle and encounters Esil Radiru, securing vital clues for his mother's cure.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Demon Castle"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Esil Radiru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Interrogates Esil Radiru"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Fights through demon floors to gather rare crafting items."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Monarch",
+            "standout": "Subduing demon noble forces single-handedly.",
+            "statusAfter": "Advancing toward the top floor.",
+            "statusLine": "Seeking the Elixir ingredient"
+          },
+          {
+            "archetype": "Ally / Foil",
+            "connections": [
+              "Yields to Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Provides guidance through the upper levels of the Demon Castle."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Esil Radiru",
+            "roleBadge": "Demon Guide",
+            "standout": "Surrendering her floor key to save her clan.",
+            "statusAfter": "Guiding Jin-U upward.",
+            "statusLine": "Demon Noble of Radiru Clan"
+          }
+        ],
+        "hook_title": "Demon Castle Descent",
+        "is_major_twist": false,
+        "next_up_hook": "The final ingredient awaits at the summit boss chamber.",
+        "prev_bridge": "Jin-U secures access to the Demon Castle to heal his mother.",
+        "pulse_lines": [
+          "Jin-U enters the multi-floor Demon Castle to find materials for the Elixir of Life.",
+          "Demon nobility Esil Radiru challenges the uninvited Monarch intruder."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "267e6db04c7f432acbf3b20130a1347c19aa17b0f8b31446dc4626500e46f345",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong battles Demon King Baran in a fierce confrontation, successfully obtaining the Divine Water of Life ingredient to save his mother.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "TWIST",
+                "text": "Baran"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "Divine Water of Life"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Defeats Baran",
+              "Saves Jin-A Seong's mother"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Defeats the Monarch-level demon boss and crafts the cure."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "standout": "Overcoming Baran's lightning barrage.",
+            "statusAfter": "Crafting the elixir for his mother.",
+            "statusLine": "Conqueror of the Demon Castle"
+          },
+          {
+            "archetype": "Watcher",
+            "connections": [
+              "Senses Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Tracks Jin-U's movements while questioning his mysterious power."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Swordmaster",
+            "standout": "Sensing immense mana lingering around Jin-U.",
+            "statusAfter": "Determined to observe Jin-U closely.",
+            "statusLine": "S-Rank Hunter searching for truth"
+          }
+        ],
+        "hook_title": "Crown of Flames",
+        "is_major_twist": true,
+        "next_up_hook": "The Jeju Island re-conquest raid mobilizes S-rank hunters.",
+        "prev_bridge": "",
+        "pulse_lines": [
+          "The Demon King Baran descends with absolute destructive lightning power.",
+          "Jin-U risks everything to claim the final cure ingredient."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s02",
+  "work_key": "anilist:176496"
+}
