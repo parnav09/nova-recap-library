@@ -1,0 +1,782 @@
+{
+  "pages": [
+    {
+      "content_hash": "1b512837e4b4c97d099b8c858f27fb2c3a018f65cf9d08d1f888becb1962b87b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Known as the Weakest Hunter of All Human Kind, Sung Jinwoo struggles through low-tier dungeons just to survive and cover medical expenses.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sung Jinwoo"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Underdog Hunter",
+            "connections": [
+              "Ju-Hui Lee"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Enters a low-rank dungeon to earn money for his family.",
+              "Faces overwhelming danger inside the mysterious double dungeon."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Survives despite being known as the weakest hunter.",
+            "statusAfter": "Trapped inside the double dungeon.",
+            "statusLine": "E-Rank Hunter struggling against basic threats."
+          },
+          {
+            "archetype": "Compassionate Healer",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Heals Jinwoo after he sustains severe injuries during the raid."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Ju-Hui Lee",
+            "roleBadge": "Healer",
+            "standout": "Constantly worries for Jinwoo's safety.",
+            "statusAfter": "Accompanying the raid team inside the temple.",
+            "statusLine": "B-Rank Healer aiding lower-rank raid parties."
+          }
+        ],
+        "hook_title": "The Weakest Hunter",
+        "is_major_twist": false,
+        "next_up_hook": "A hidden chamber presents deadly rules that must be deciphered to survive.",
+        "prev_bridge": "The journey begins in a world filled with dangerous dimensional gates.",
+        "pulse_lines": [
+          "In a world of deadly dungeons, E-Rank hunter Sung Jinwoo risks everything to support his family.",
+          "A routine raid in a D-Rank gate devolves into a terrifying fight for survival inside a hidden temple."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "34dcdcdff4b457230c09f884633c6dcf669f3b242af3b26cf5ec6727503582c7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Faced with colossal stone statues inside the Cartenon Temple, Jinwoo deduces the rules of the temple to keep his remaining party members alive.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jinwoo"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Cartenon Temple"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Tactical Underdog",
+            "connections": [
+              "Ju-Hui Lee"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Deciphers the commandments of Cartenon Temple to protect others."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Tactician",
+            "standout": "Uses intellect when strength fails.",
+            "statusAfter": "Facing the final altar test alone.",
+            "statusLine": "Analyzing temple rules under intense pressure."
+          }
+        ],
+        "hook_title": "If I Had One More Chance",
+        "is_major_twist": false,
+        "next_up_hook": "A mysterious game-like System offers a life-changing quest notification.",
+        "prev_bridge": "The raid party enters a lethal hidden chamber with colossal guardians.",
+        "pulse_lines": [
+          "Trapped in the Cartenon Temple, the surviving hunters face terrifying giant statues.",
+          "Jinwoo analyzes the mysterious commandments while facing an inescapable threat."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3fe4adb18da96364797ffb6ea40de1b3c4f84c20201c026bd287f2ad6dc134f0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jinwoo discovers a personalized game interface called the System, requiring daily physical training to gain stats and avoid lethal punishment daily.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jinwoo"
+              },
+              {
+                "category": "POWER",
+                "text": "System"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Sole Player",
+            "connections": [
+              "Jin-A Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Discovers the daily training quests assigned by the System.",
+              "Commits to physical leveling to strengthen his body."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player",
+            "standout": "Only individual capable of leveling up.",
+            "statusAfter": "Gaining physical strength and stat points.",
+            "statusLine": "Player bound to the System's daily quests."
+          },
+          {
+            "archetype": "Devoted Sister",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Visits Jinwoo during his hospital recovery."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Jin-A Seong",
+            "roleBadge": "Family",
+            "standout": "Encourages Jinwoo to focus on his health.",
+            "statusAfter": "Attending school while Jinwoo trains.",
+            "statusLine": "Concerned younger sister supporting Jinwoo."
+          }
+        ],
+        "hook_title": "It's Like a Game",
+        "is_major_twist": false,
+        "next_up_hook": "An instant dungeon key test Jinwoo's newly gained powers in combat.",
+        "prev_bridge": "Jinwoo survives against all odds and awakens with an unprecedented ability.",
+        "pulse_lines": [
+          "Awakening in a hospital, Jinwoo notices a unique floating quest interface.",
+          "Daily physical training unlocks unexpected growth in a system only he can perceive."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1d0431df3b37e094769108eb06f785c609a6468b737a1a624008b8396c218a86",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Entering an Instant Dungeon via a strange key, Jinwoo fights bloodthirsty magical beasts to test his growing attributes and acquire better combat gear.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jinwoo"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Instant Dungeon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Uses an Instant Dungeon key to enter an isolated combat zone.",
+              "Defeats magical beasts to earn experience points and items."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Combats vicious dungeon monsters single-handedly.",
+            "statusAfter": "Pushing deeper into the Instant Dungeon.",
+            "statusLine": "Solo combatant scaling the Instant Dungeon."
+          }
+        ],
+        "hook_title": "I've Gotta Get Stronger",
+        "is_major_twist": false,
+        "next_up_hook": "Deeper levels inside the dungeon hold stronger beasts demanding greater focus.",
+        "prev_bridge": "Equipped with the System, Jinwoo steps into a solitary battleground.",
+        "pulse_lines": [
+          "Jinwoo enters a private Instant Dungeon inside a subway station portal.",
+          "Battling lethal monsters alone pushes his refined attributes and instincts to new peaks."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "14f252394b064efbf2d2940136e70232f1a200b50b89792a74ca81fcb1d4c69c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U joins a C-Rank dungeon raid party alongside Jin-Ho Yu, navigating strict hunter regulations and team dynamics under dangerous subterranean conditions.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-Ho Yu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "The C-Rank Raid"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Fills the final party slot for a C-Rank dungeon run.",
+              "Observes the raid team's behavior while keeping his System status hidden."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Evaluates squad dynamics with heightened situational awareness.",
+            "statusAfter": "Exploring the subterranean cavern with the strike team.",
+            "statusLine": "E-Rank Hunter testing his augmented capabilities in team raids."
+          },
+          {
+            "archetype": "Wealthy Novice",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Enters his first major C-Rank dungeon raid.",
+              "Relies on Jin-U's advice during the descent."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Recruit",
+            "standout": "Carries expensive armor while seeking dungeon raid experience.",
+            "statusAfter": "Proceeding deep inside the dungeon alongside Jin-U.",
+            "statusLine": "D-Rank Hunter equipped with high-end gear."
+          }
+        ],
+        "hook_title": "A Dangerous Proposition",
+        "is_major_twist": false,
+        "next_up_hook": "Deep inside the subterranean cavern, unexpected circumstances alter the mission.",
+        "prev_bridge": "Jin-U emerges significantly stronger after clearing the Instant Dungeon.",
+        "pulse_lines": [
+          "A C-Rank strike squad forms under unusual conditions.",
+          "Jin-U joins a new raid party alongside an eager wealthy recruit."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "483629b871a9d4c6c1dc785bfa527d0366c345e09e5b24efd21eb2eebb4411f1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Trapped inside the cavern chamber, Jin-U must rely on his heightened System attributes to protect himself and adapt to high-stakes subterranean combat.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U"
+              },
+              {
+                "category": "POWER",
+                "text": "System"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Solitary Survival"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Engages powerful dungeon beasts inside the isolated boss room.",
+              "Demonstrates growing combat efficiency and strategic awareness."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Handles high-threat cavern monsters using enhanced agility.",
+            "statusAfter": "Successfully concluding the C-Rank dungeon operation.",
+            "statusLine": "Combatant forced into extreme self-reliance inside the gate."
+          },
+          {
+            "archetype": "Awe-Struck Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Observes Jin-U's combat prowess firsthand in the boss room.",
+              "Formulates a new prospective alliance with Jin-U."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Recruit",
+            "standout": "Recognizes the immense gap between Jin-U's official rank and true skill.",
+            "statusAfter": "Exiting the gate alongside Jin-U with mutual trust established.",
+            "statusLine": "D-Rank Hunter witnessing Jin-U's true capabilities."
+          }
+        ],
+        "hook_title": "Trial in the Cavern",
+        "is_major_twist": false,
+        "next_up_hook": "Jin-U's anomaly status begins attracting subtle curiosity from high-level Hunter authorities.",
+        "prev_bridge": "The raid team ventures deep into the silent core of the C-Rank dungeon.",
+        "pulse_lines": [
+          "Subterranean chambers present unexpected survival tests.",
+          "Unspoken party dynamics push Jin-U to act independently."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5937aa625c6fb9cbe11ff137bd1d0d6d3d399dc169fa8eff4d9a1fd78c33ab85",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong considers a lucrative proposal for private raid clears, balancing secret personal growth with suspicious corporate motives amidst shifting dungeon threats.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Shadowed Contracts"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Evaluates lucrative yet suspicious raid opportunities.",
+              "Continues mastering unique growth mechanics in secret."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Balances rapid progress with extreme tactical caution.",
+            "statusAfter": "Prepared for upcoming high-stakes dungeon raids.",
+            "statusLine": "Navigating complex corporate hunter proposals."
+          },
+          {
+            "archetype": "Wealthy Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Proposes exclusive dungeon clear operations alongside Jin-U.",
+              "Secures essential gear and logistics for their secret raids."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "Raid Partner",
+            "standout": "Provides critical financial backing for isolated runs.",
+            "statusAfter": "Fully committed to their private raid contract.",
+            "statusLine": "Partnering on private raid operations."
+          }
+        ],
+        "hook_title": "A Dangerous Proposition",
+        "is_major_twist": false,
+        "next_up_hook": "Dangerous dungeons require absolute focus as external forces draw near.",
+        "prev_bridge": "Subterranean survival tests leave Jin-U adapting quickly to isolated threats.",
+        "pulse_lines": [
+          "Jin-U faces rising stakes inside mysterious private raid operations.",
+          "High-ranking observers begin sensing unexplainable shifts in power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5c75c514ca05f324103e90142acd58f0e281cee20bda7d55a6799e16d1e710de",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Descending into perilous gate environments, Jin-U Seong confronts aggressive beast swarms, testing new combat tactics while keeping his true capabilities hidden from observers.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Subterranean Trials"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dispatches high-threat cavern monsters with lethal precision.",
+              "Maintains total secrecy surrounding his rapid stat increases."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Demonstrates relentless efficiency against overwhelming enemy waves.",
+            "statusAfter": "Steadily advancing through successive dungeon levels.",
+            "statusLine": "Testing advanced combat techniques deep underground."
+          },
+          {
+            "archetype": "Guild Inspector",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Tracks reports of unusual dungeon anomaly patterns.",
+              "Observes high-level gate movements from afar."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Jin-Cheol U",
+            "roleBadge": "Surveillance Officer",
+            "standout": "Maintains sharp vigilance over unexplained Hunter anomalies.",
+            "statusAfter": "Investigating potential irregularities in recent gate raids.",
+            "statusLine": "Monitoring unusual gate energy readings."
+          }
+        ],
+        "hook_title": "Into the Unknown Caverns",
+        "is_major_twist": false,
+        "next_up_hook": "A special class advancement opportunity presents an unprecedented trial.",
+        "prev_bridge": "Private contracts launch Jin-U into deeper, unmapped gate territories.",
+        "pulse_lines": [
+          "Unsanctioned dungeons push Jin-U's combat efficiency to new levels.",
+          "Guild leaders scrutinize anomalies emerging within local gate activity."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3f80e425026ae9f0c25f1ec14824fff8b4a9f561dcd1d5eb4a83854295de3cfd",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As high-ranking Guild leaders debate shifting power balances, Jin-U Seong enters a unique solo instance designed to push his physical limits beyond normal boundaries.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Solitary Threshold"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for an intense personal quest without party backing.",
+              "Refines strategic preparation for relentless enemy assaults."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Enters high-risk single-player instances with absolute focus.",
+            "statusAfter": "Engaged in a solitary quest chamber.",
+            "statusLine": "Entering isolated quest zones alone."
+          },
+          {
+            "archetype": "Veteran Leader",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Evaluates global gate trends and elite hunter deployments.",
+              "Notes subtle power dynamics changing within regional guilds."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Chairman",
+            "standout": "Exudes commanding presence across official administrative channels.",
+            "statusAfter": "Keeping watchful oversight on national security threats.",
+            "statusLine": "Overseeing national Hunter Association affairs."
+          }
+        ],
+        "hook_title": "Crossroads of Authority",
+        "is_major_twist": false,
+        "next_up_hook": "The throne room awaits where a formidable crimson knight stands guard.",
+        "prev_bridge": "Growing scrutiny from top officials forces Jin-U deeper into personal quests.",
+        "pulse_lines": [
+          "Hunter Association officials take keen interest in recent gate clears.",
+          "Jin-U prepares for high-risk trials isolated from all human support."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e8ea170d122df48d15659baa8c80c811214eb3d9e4049c6881edf178bde92212",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Deep within the quest chamber, Jin-U Seong faces the formidable red-armored knight Igris in a grueling battle of speed, martial skill, and sheer stamina.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Igris"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Clash of Steel"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Matches martial blows against a swift heavy-armored commander.",
+              "Adapts reflex combat under severe physical strain."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Demonstrates astounding resilience against superior martial force.",
+            "statusAfter": "Pushed to physical limits in the throne hall duel.",
+            "statusLine": "Locked in an intense duel against a legendary knight."
+          },
+          {
+            "archetype": "Chivalric Boss",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Monster",
+            "episodeRoleSummary": [
+              "Commands the grand hall with immense blade mastery.",
+              "Engages Jin-U in relentless high-speed melee combat."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Igris",
+            "roleBadge": "Throne Guardian",
+            "standout": "Displays overwhelming sword skill and imposing armor presence.",
+            "statusAfter": "Actively battling Jin-U in the quest chamber.",
+            "statusLine": "Guarding the central throne chamber."
+          }
+        ],
+        "hook_title": "The Crimson Sentinel",
+        "is_major_twist": false,
+        "next_up_hook": "The outcome of the job change quest hinges on final endurance.",
+        "prev_bridge": "Solitary quest chambers lock Jin-U in direct conflict with elite defenders.",
+        "pulse_lines": [
+          "An imposing knightly defender tests Jin-U's peak combat instincts.",
+          "Desperate endurance is required to survive unrelenting armor strikes."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b30acd1f40dd0ebdb8e69ecbe017df154c357f20f7173714da2096bf819e2c70",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Inside the solemn trial chamber, Jin-U Seong braves a punishing onslaught of shadowy specters, testing the absolute limits of his newly acquired speed and tactical martial mastery.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Evolving Hunter",
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Endures wave after wave of spectral knights within the trial grounds."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Solo Player",
+            "standout": "Maintains razor-sharp focus under relentless pressure.",
+            "statusAfter": "Standing firm amidst the trial's intense atmosphere.",
+            "statusLine": "Braving the unrelenting martial trials of the systemic arena."
+          }
+        ],
+        "hook_title": "The Crucible of Shadows",
+        "is_major_twist": false,
+        "next_up_hook": "The true test of command begins in the final hour of the trial.",
+        "prev_bridge": "Following his duel against the armored commander, Jin-U pushes into the trial's next phase.",
+        "pulse_lines": [
+          "A lone hunter faces an endless wave inside the systemic arena.",
+          "Tactical adaptability becomes the ultimate key to survival."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "adfa7bb546e3873a92bd37c1553543339fd33ab1767b6ff1e49b0b632fccea08",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong completes his grueling job change quest, unlocking an unprecedented class path that commands spectral armies and reshape his standing in the hunter hierarchy forever.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Shadow Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Concludes the job change quest and steps into a higher realm of power."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Necromancer",
+            "standout": "Commands spectral forces for the very first time.",
+            "statusAfter": "Ready to face high-ranking dungeons with new authority.",
+            "statusLine": "Unlocking the rare Monarch class after completing the trial."
+          },
+          {
+            "archetype": "Shadow Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Stands aligned with Jin-U following the completion of the trial."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Loyal Shadow",
+            "standout": "Exudes immense martial presence under Jin-U's command.",
+            "statusAfter": "Serving as a core pillar of Jin-U's shadow legion.",
+            "statusLine": "Bound as a loyal spectral knight to the newly risen leader."
+          }
+        ],
+        "hook_title": "Arise from the Depths",
+        "is_major_twist": false,
+        "next_up_hook": "Season 1 concludes as vast new threats loom on the horizon.",
+        "prev_bridge": "With the endless waves cleared, the system prepares to deliver its final judgment.",
+        "pulse_lines": [
+          "The culmination of the job change quest demands total focus.",
+          "A new path opens as shadows answer the monarch's call."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en_sf",
+  "unit_key": "s01",
+  "work_key": "anilist:151807"
+}

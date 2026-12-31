@@ -1,0 +1,207 @@
+{
+  "pages": [
+    {
+      "content_hash": "9a276ba66575817a4d2da2c508e9bb1cd4e8d4c55eb9109072e1d21fad205997",
+      "episode_page_json": {
+        "acts": [
+          {
+            "content": "As ominous structural fractures ripple across realities, heroes from distinct worlds begin noticing cosmic anomalies that threaten their individual realities.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "structural fractures"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup: Gathering Storm"
+          },
+          {
+            "content": "Desperate efforts to stabilize the multiverse fail, forcing separate superhero factions to cross paths as the mysterious architect behind the crisis emerges.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "multiverse"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point: Collision"
+          },
+          {
+            "content": "The displaced champions unite against a formidable tyrant whose mastery over cosmic forces threatens total destruction of all remaining dimensions.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "tyrant"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax: The Final Stand"
+          },
+          {
+            "content": "A harrowing resolution reshapes the cosmic landscape, leaving surviving forces scattered while foreshadowing an even greater war across the multiverse.",
+            "epRef": "Ending",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "multiverse"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Ending & Sequel Hook: Fractured New Dawn"
+          }
+        ],
+        "beats": [
+          {
+            "content": "As ominous structural fractures ripple across realities, heroes from distinct worlds begin noticing cosmic anomalies that threaten their individual realities.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "structural fractures"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup: Gathering Storm"
+          },
+          {
+            "content": "Desperate efforts to stabilize the multiverse fail, forcing separate superhero factions to cross paths as the mysterious architect behind the crisis emerges.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "multiverse"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point: Collision"
+          },
+          {
+            "content": "The displaced champions unite against a formidable tyrant whose mastery over cosmic forces threatens total destruction of all remaining dimensions.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "tyrant"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax: The Final Stand"
+          },
+          {
+            "content": "A harrowing resolution reshapes the cosmic landscape, leaving surviving forces scattered while foreshadowing an even greater war across the multiverse.",
+            "epRef": "Ending",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "multiverse"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Ending & Sequel Hook: Fractured New Dawn"
+          }
+        ],
+        "display_label": "ACT I - III & BEYOND",
+        "entities": [
+          {
+            "actTags": [
+              "Act 1",
+              "Act 2",
+              "Act 3"
+            ],
+            "archetype": "Mastermind Tyrant",
+            "connections": [
+              "Reed Richards",
+              "Multiverse"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Orchestrates a grand cosmic shift across dimensions.",
+              "Challenges the combined forces of disparate superhero factions."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Victor von Doom",
+            "roleBadge": "Primary Antagonist",
+            "standout": "Casts a massive shadow over the multiversal landscape.",
+            "statusAfter": "Active and dangerous",
+            "statusLine": "Imposing cosmic threat lurking in the shadows"
+          },
+          {
+            "actTags": [
+              "Act 1",
+              "Act 2",
+              "Act 3"
+            ],
+            "archetype": "Genius Leader",
+            "connections": [
+              "Sue Storm",
+              "Ben Grimm",
+              "Victor von Doom"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Analyzes systemic failures occurring across the multiverse.",
+              "Leads his team into unknown territorial alliances."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Reed Richards / Mr. Fantastic",
+            "roleBadge": "Multiversal Strategist",
+            "standout": "Attempts to mathematically solve an existential cosmic crisis.",
+            "statusAfter": "Rallied for battle",
+            "statusLine": "Brilliant strategist seeking dimensional stability"
+          },
+          {
+            "actTags": [
+              "Act 1",
+              "Act 2",
+              "Act 3"
+            ],
+            "archetype": "Inspirational Commander",
+            "connections": [
+              "Scott Lang",
+              "Yelena Belova"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Rallies frontline defenders as global threats escalate.",
+              "Coordinates defense measures across converging realities."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Sam Wilson / Captain America",
+            "roleBadge": "Avenger Leader",
+            "standout": "Holds the line when multiversal forces collide.",
+            "statusAfter": "Standing strong",
+            "statusLine": "Relentless moral leader uniting earthbound heroes"
+          }
+        ],
+        "hook_title": "Multiversal Collision Course",
+        "is_major_twist": false,
+        "next_up_hook": "Prepare for the impending multiversal fallout.",
+        "prev_bridge": "The multiverse stands fragile as existential threats loom.",
+        "pulse_lines": [
+          "Three distinct realities stand on the brink of total structural collapse.",
+          "A sinister cosmic threat forces fractured alliances across disparate worlds."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:1003596"
+}

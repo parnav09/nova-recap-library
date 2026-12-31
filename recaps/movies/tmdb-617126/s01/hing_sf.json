@@ -1,0 +1,215 @@
+{
+  "pages": [
+    {
+      "content_hash": "8a75239a3dfdda38f404c7d1596dd7f54b49152f0e333736487218d9893f1d32",
+      "episode_page_json": {
+        "acts": [
+          {
+            "content": "1960s ke ek vibrant retro-futuristic world mein, Reed Richards aur unki team apni cosmic powers ke saath hero aur parivaar ke roop mein balance banane ki koshish karti hai.",
+            "epRef": "Act I",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Reed Richards"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup"
+          },
+          {
+            "content": "Jab ek cosmic threat dharti ki taraf badhta hai, tab Sue Storm aur Johnny Storm poori team ko ek saath laakar dangerous mission ki tayyari shuru karte hain.",
+            "epRef": "Act II",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sue Storm"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Johnny Storm"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point"
+          },
+          {
+            "content": "Ben Grimm aur baki heroes apni taakat aur bond ka istemaal karke space se aane wale devastating threat se Earth ko bachane ke liye ultimate stand lete hain.",
+            "epRef": "Act III",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ben Grimm"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Earth"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax"
+          }
+        ],
+        "beats": [
+          {
+            "content": "1960s ke ek vibrant retro-futuristic world mein, Reed Richards aur unki team apni cosmic powers ke saath hero aur parivaar ke roop mein balance banane ki koshish karti hai.",
+            "epRef": "Act I",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Reed Richards"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup"
+          },
+          {
+            "content": "Jab ek cosmic threat dharti ki taraf badhta hai, tab Sue Storm aur Johnny Storm poori team ko ek saath laakar dangerous mission ki tayyari shuru karte hain.",
+            "epRef": "Act II",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sue Storm"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Johnny Storm"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point"
+          },
+          {
+            "content": "Ben Grimm aur baki heroes apni taakat aur bond ka istemaal karke space se aane wale devastating threat se Earth ko bachane ke liye ultimate stand lete hain.",
+            "epRef": "Act III",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ben Grimm"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Earth"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax"
+          }
+        ],
+        "display_label": "FULL MOVIE",
+        "entities": [
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Leader / Genius",
+            "connections": [
+              "Sue Storm",
+              "Ben Grimm",
+              "Johnny Storm"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Team ko guide karta hai aur cosmic threat se bachne ke liye scientific solutions dhundhta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Reed Richards / Mister Fantastic",
+            "roleBadge": "Leader",
+            "standout": "Sci-fi intelligence aur leadership",
+            "statusAfter": "Earth ki suraksha ke liye tayyar",
+            "statusLine": "Team ka brilliant leader aur scientist"
+          },
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Protector",
+            "connections": [
+              "Reed Richards",
+              "Johnny Storm"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Family bond ko tight rakhti hai aur defense strategist banti hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Sue Storm / Invisible Woman",
+            "roleBadge": "Hero",
+            "standout": "Defensive strength",
+            "statusAfter": "Mission ke liye fully committed",
+            "statusLine": "Powerful force field user aur team ki backbone"
+          },
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Brawler",
+            "connections": [
+              "Reed Richards"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Heavy combat mein front line par ladta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Ben Grimm / The Thing",
+            "roleBadge": "Powerhouse",
+            "standout": "Unbreakable willpower",
+            "statusAfter": "Battle ke liye ready",
+            "statusLine": "Rock-solid muscle power aur wafaadaar dost"
+          },
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Hothead",
+            "connections": [
+              "Sue Storm"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Aerial recon aur offensive firepower provide karta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Johnny Storm / Human Torch",
+            "roleBadge": "Blazer",
+            "standout": "High-flying action",
+            "statusAfter": "Sky combat mein active",
+            "statusLine": "Fiery speedster aur energetic hero"
+          }
+        ],
+        "hook_title": "Ek Retro-Futuristic Duniya Aur Cosmic Khatra",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Marvel ki First Family cosmic forces ke saamne apne planet ko bacha paaye-gi?",
+        "prev_bridge": "Ek naye MCU era ki shuruaat hoti hai jahan 1960s retro vibe aur cosmic action milte hain.",
+        "pulse_lines": [
+          "1960s ke vibrant retro world mein Marvel ki First Family ka naya safar shuru hota hai.",
+          "Duniya ko bachane ki chunauti ke saath parivaar ka ekta test hoti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:617126"
+}

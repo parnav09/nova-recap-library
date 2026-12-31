@@ -1,0 +1,441 @@
+{
+  "pages": [
+    {
+      "content_hash": "25da05a78a6537e9d4e788119a47feb90bf5eb3d0aa0accaddff1289f0effa6b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apni nayi shaktiyon ko samajhne ke liye ek nayi mission par nikalta hai, jahan uske samne naye aur mushkil chunautiyan aati hain.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "POWER",
+                "text": "shaktiyon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Shuruat"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni shaktiyon ka istemal karke mission pura karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Apni taqat se sabko prabhavit karta hai.",
+            "statusAfter": "Active aur taiyar",
+            "statusLine": "Apni nayi shaktiyon ka abhyas karte hue"
+          },
+          {
+            "archetype": "Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ka sath deta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "Support",
+            "standout": "Wafadari nibhata hai.",
+            "statusAfter": "Saath mein",
+            "statusLine": "Jin-U ke sath judkar kaam karte hue"
+          }
+        ],
+        "hook_title": "Shadows Rise Anew",
+        "is_major_twist": false,
+        "next_up_hook": "Agla kadam aur bhi khatarnak hone wala hai.",
+        "prev_bridge": "Pichle season ke baad, Jin-U ab ek naye safar par nikal pada hai.",
+        "pulse_lines": [
+          "Jin-U apne naye powers ko aur polish karta hai.",
+          "Duniya mein naye khatre dheere-dheere samne aa rahe hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7c28d4fc1f83326af9fa011a7df1b7204fcc54db350ad566374fcc14146c8b12",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ek khatarnak dungeon ke andar enter karta hai, jahan use purane rahasya aur naye dushmanon ka samna karna padta hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "LOCATION",
+                "text": "dungeon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Dungeon ka Safar"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon ke rahasya suljhata hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Tez buddhi aur shakti.",
+            "statusAfter": "Dungeon mein",
+            "statusLine": "Dungeon ke andar exploration karte hue"
+          },
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Halat par nazar rakhti hai."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "Guild Member",
+            "standout": "Tez talwarbazi.",
+            "statusAfter": "Alert",
+            "statusLine": "Apne guild ke sath sthiti par nazar rakhte hue"
+          }
+        ],
+        "hook_title": "Dungeon ki Gehraiyan",
+        "is_major_twist": false,
+        "next_up_hook": "Mukabla aur bhi romanchak hone wala hai.",
+        "prev_bridge": "Pichle episode ki safalta ke baad naya dungeon samne hai.",
+        "pulse_lines": [
+          "Ek naye dungeon mein khatra badhta ja raha hai.",
+          "Jin-U apni team ke sath aage badhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f1a3366d328af8b1170f5aee109eafc4093375ee8eed32ad0f974391715f7144",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong aur uski team ko ek powerful monster ka samna karna padta hai, jahan unhe apni saari kshamata ka prayog karna padta hai.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "TWIST",
+                "text": "monster"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Aakhiri Takkar"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Monster ko harane mein safal hota hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Shandar ladai.",
+            "statusAfter": "Vijayee",
+            "statusLine": "Monster ke khilaf ladte hue"
+          },
+          {
+            "archetype": "Guild Master",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Halaat ka jayza leta hai."
+            ],
+            "importance": "KEY",
+            "name": "Yun-Ho Baek",
+            "roleBadge": "Leader",
+            "standout": "Behtareen nirdesh.",
+            "statusAfter": "Safe",
+            "statusLine": "Situation ko monitor karte hue"
+          }
+        ],
+        "hook_title": "Chunauti ka Samna",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bhi bade rahasya kholega.",
+        "prev_bridge": "Dungeon ke andar ladai apne charam par pahunch chuki hai.",
+        "pulse_lines": [
+          "Boss monster ke sath takkar hone wali hai.",
+          "Jin-U apni poori takqat dikhata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "33ad9665def1bc1dc8de9b90a1769780f7b008fc67ca553fd42750be55b97261",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne naye missions ki taraf badhta hai, jahan use aur bhi shaktishali monsters ka samna karne ki tayari karni padti hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Chunauti"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Shadow Monarch",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni nayi takat ko parakhne ke liye naye dungeon mein pravesh karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Tanaav ke beech shant dimaag se faisle leta hai.",
+            "statusAfter": "Aage badhta hua",
+            "statusLine": "Naye dungeon mission ki tayari mein"
+          },
+          {
+            "archetype": "Guild Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Raid ki tayariyon mein Jin-U ka sath deta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "Ally",
+            "standout": "Wafadari dikhata hai.",
+            "statusAfter": "Saath mein",
+            "statusLine": "Jin-U ki madad ke liye tayar"
+          },
+          {
+            "archetype": "S-Rank Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Aas-paas ke khatron ko mehsoos karti hai."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Gahan sooch-booch.",
+            "statusAfter": "Satark",
+            "statusLine": "Dungeon ki गतिविधियों par nazar rakhte hue"
+          }
+        ],
+        "hook_title": "Dungeon Ka Naya Tanaav",
+        "is_major_twist": false,
+        "next_up_hook": "Kya agla dungeon Jin-U ki shaktiyon ko aakhri seema tak le jayega?",
+        "prev_bridge": "Purane boss ko harane ke baad Jin-U aage ki tayari shuru karta hai.",
+        "pulse_lines": [
+          "Jin-U Seong naye khatron ke beech apni takat ka aaklan karta hai.",
+          "Dungeon ke andar ki hulchul ek bade sankat ka ishara deti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5c869f3d755af3d74195ec35668b5ea6f1e65e09cfbb9718c998c120ce1c343b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong aur uske shadows dushmano ke samne dat kar khade hote hain, jahan har ek kadam par naya tanaav banta hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Gahan Yuddh"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Shadow Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni shadows ke saath ladai ki agwai karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Tez ranniti aur shandar dabdaba.",
+            "statusAfter": "Raid mein aage",
+            "statusLine": "Dushmano ke khilaf ladte hue"
+          },
+          {
+            "archetype": "Shadow Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Shadow",
+            "episodeRoleSummary": [
+              "Frontline par ladai mein Jin-U ka sath deta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Igris",
+            "roleBadge": "Shadow Soldier",
+            "standout": "Samarpit ran-koushal.",
+            "statusAfter": "Tainat",
+            "statusLine": "Jin-U ki aagya ka palan karte hue"
+          },
+          {
+            "archetype": "Association Chairman",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Hunters ki halchal aur dungeon gates par dhyan rakhta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Geon-Hui Go",
+            "roleBadge": "Leader",
+            "standout": "Gambhir drishtikon.",
+            "statusAfter": "Prashasan mein",
+            "statusLine": "Association headquarters se sthiti ko dekhte hue"
+          }
+        ],
+        "hook_title": "Khatre Ki Parchhayi",
+        "is_major_twist": false,
+        "next_up_hook": "Kya agle padaav par koi bada rahasya samne aayega?",
+        "prev_bridge": "Jin-U apne shadows ke sath naye dungeon mein pravesh karta hai.",
+        "pulse_lines": [
+          "Monsters ke hamle aur teez hote hain.",
+          "Jin-U apne shadows ke sath naye ilake mein kadam rakhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ee96b2b1a9c3bd6a69287a7e0d2383e254f0515b1f8087b4b6f2c46908921ae3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon ke andar gehre rahasya aur naye dushmano ki aahat milti hai, jisse Jin-U Seong ko naye tarike se sochna padta hai.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Gundh Rahasya"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Shadow Monarch",
+            "connections": [
+              "Yun-Ho Baek"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon ke gehre hisse ko explore karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Aparimik dhairya.",
+            "statusAfter": "Tayar",
+            "statusLine": "Rahasya ko samajhne ki koshish mein"
+          },
+          {
+            "archetype": "S-Rank Guild Leader",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke prabhav ko mehsus karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Yun-Ho Baek",
+            "roleBadge": "Guild Master",
+            "standout": "Teesri aankh se aaklan.",
+            "statusAfter": "Sachet",
+            "statusLine": "Hunters ki gatividhiyon par dhyan dete hue"
+          },
+          {
+            "archetype": "S-Rank Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Khatre ki disha ko samajhne ki koshish karti hai."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Teekhi indriyan.",
+            "statusAfter": "Tayar",
+            "statusLine": "Naye sthar ke khatre se waqif"
+          }
+        ],
+        "hook_title": "Seema Ke Paar",
+        "is_major_twist": false,
+        "next_up_hook": "Agla padaav aur bhi bade aayamo ko kholega.",
+        "prev_bridge": "Ladai ke dauran naye tathya samne aane lagte hain.",
+        "pulse_lines": [
+          "Raid apne sabse katheen mod par pahunchti hai.",
+          "Jin-U apni aatam-visheshtha se sabhi ko prabhavit karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s02",
+  "work_key": "anilist:176496"
+}

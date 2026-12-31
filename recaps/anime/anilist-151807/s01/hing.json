@@ -1,0 +1,592 @@
+{
+  "pages": [
+    {
+      "content_hash": "8367b4f69f54f19609f639b957d650a8621c6f06c66f3b99a1d90feb35a64475",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sabse weak hunter Jin-U Seong ek dangerous double dungeon ke andar enter karta hai, jahan ek hidden trap usko aur uski team ko maut ke mooh mein dhakel deta hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Double Dungeon Ki Shuruat"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Underdog Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon mein weak hunter ke roop mein enter karta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "E-rank hunter ki pehchan.",
+            "statusAfter": "Khatre mein.",
+            "statusLine": "Double dungeon ke andruni hisse mein trap mein phansa hua hai."
+          }
+        ],
+        "hook_title": "Double Dungeon Ka Khel",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Jin-U is deadly trap se bach payega?",
+        "prev_bridge": "E-rank hunters ki life ka andhera sach.",
+        "pulse_lines": [
+          "Jin-U Seong sabse weak hunter maana jata hai.",
+          "Ek double dungeon mein phans kar sabki jaan khatre mein pad jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "333de6a36675edb1619afa3a0204837c20bc102f3c46ad0290e84868ab5c33ad",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Maut ke mooh se bachne ke baad, Jin-U ko ek mysterious System milta hai jo sirf use hi dikhta hai aur use level up karne ki powers deta hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "POWER",
+                "text": "System"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": "The Awakening"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Awakening Player",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Pehla daily quest complete karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "System interface milna.",
+            "statusAfter": "Stronger hone ki shuruat.",
+            "statusLine": "System ke zariye level up hone laga hai."
+          }
+        ],
+        "hook_title": "System Ka Awakening",
+        "is_major_twist": true,
+        "next_up_hook": "Nayi powers ke sath Jin-U ka pehla solo mission.",
+        "prev_bridge": "Double dungeon ke khaufnak halat.",
+        "pulse_lines": [
+          "Maut ke kareeb pahunchne par Jin-U ko ek ajeeb screen dikhti hai.",
+          "System usko daily quests complete karne ka task deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "06d90336f2c65473f07e81a2931f2b4059139bc560046425ec29566aaa114b9e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Apne naye quests ke tahat, Jin-U ek instant dungeon mein monsters se fight karta hai aur apni nayi abilities ko dhyan se samajhta hai.",
+            "epRef": "Ep 3",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Instant Dungeon Ka Safar"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Leveling Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Monsters ko defeat karke stats badhata hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Combat practice.",
+            "statusAfter": "Level up jari hai.",
+            "statusLine": "Instant dungeon mein training kar raha hai."
+          }
+        ],
+        "hook_title": "Pehla Solo Quest",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale dinon mein aur bade challenges ka samna.",
+        "prev_bridge": "System ka pehla introduction.",
+        "pulse_lines": [
+          "Jin-U apni nayi taakat ko test karne ke liye dungeon mein utarta hai.",
+          "Woh apne quests poore karke dheere-dheere strong ban raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7ed71e6ecae769df5ea12626bebbd33cced14f4a9a88b664c71662a5f99527f3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apni daily training routine ko follow karke apne stats ko continuously upgrade karta hai aur ek naya hidden quest unlock karta hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Daily Training"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni stats badhata hai aur naye quests solve karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Quest completion",
+            "statusAfter": "Ready for action",
+            "statusLine": "Emergency quest ke liye prepare ho raha hai."
+          }
+        ],
+        "hook_title": "System Ka Naya Quest",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Jin-U naye khatarnak dungeon se bach payega?",
+        "prev_bridge": "Jin-U apni nayi taakat ke sath aage badhta hai.",
+        "pulse_lines": [
+          "Jin-U apne daily quests poore karke aur strong banne ki koshish karta hai.",
+          "Use ek naya emergency quest milta hai jo uski jaan khatre mein daal deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "837d1fae957aa31373986f991417b007031beacaf75bc35d00582a18a615ba30",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ek naye instant dungeon mein ghusta hai jahan use powerful foes aur ek darravni boss fight ka samna karna padta hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": "Dungeon Boss"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Monster boss ko defeat karke apne level ko aur high karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Epic combat victory",
+            "statusAfter": "Level increased significantly",
+            "statusLine": "Boss fight mein victorious hota hai."
+          }
+        ],
+        "hook_title": "Dungeon Ka Asli Khatra",
+        "is_major_twist": true,
+        "next_up_hook": "Aane wale dinon mein naye hunters se mulaqat hogi.",
+        "prev_bridge": "Jin-U ne emergency quest ko accept kar liya hai.",
+        "pulse_lines": [
+          "Jin-U ek naye dangerous instant dungeon mein enter karta hai.",
+          "Wahan use powerful monsters aur ek bade boss ka samna karna padta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e2192818b0befa30ef3d6169ed4af29781b71d4897947338d1da2bb918d075e3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne naye companions ke sath ek aur risky dungeon raid mein participate karta hai, jahan sabhi ko hidden dangers ka samna karna padta hai.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Dungeon Entry"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Team ke sath mission par jata hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Leadership and strength",
+            "statusAfter": "Exploring dungeon",
+            "statusLine": "Dungeon ke andar naye khatron ka samna karta hai."
+          }
+        ],
+        "hook_title": "The Shadow's Call",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga is dangerous dungeon ke andar?",
+        "prev_bridge": "Jin-U apne pichhle level-up ke baad aur bhi confident ho gaya hai.",
+        "pulse_lines": [
+          "Jin-U naye dungeon mission ke liye taiyar hota hai.",
+          "Team ke sath ek naya dangerous safar shuru hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2fc30e8563e58d7b71b6019e9b6a1f7b71e6c88529adf043a9436d6544f48101",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon ke andar ek unexpected trap activate ho jata hai, jisse Jin-U Seong ko apni saari abilities ka use karke mushkil situation ko handle karna padta hai.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "The Deadly Trap"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Critical situation mein decisions leta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Quick reflexes",
+            "statusAfter": "Trapped but fighting",
+            "statusLine": "Trap se bachne ke liye plan banata hai."
+          }
+        ],
+        "hook_title": "Inside the Trap",
+        "is_major_twist": false,
+        "next_up_hook": "Kya sabhi is deadly trap se bach payenge?",
+        "prev_bridge": "Dungeon ke andar halat tezi se bigad rahe hain.",
+        "pulse_lines": [
+          "Sabhi hunters ek chaalak trap mein fas jaate hain.",
+          "Jin-U apni quick thinking se sabko bachane ki koshish karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d10c5e26b496581530287944d15ccc3dd7621fe238776106aa63e627ca730b9f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek bhayankar boss monster ke khilaf fight ke dauran, Jin-U Seong apni hidden strength ko unlock karta hai aur ek naya level prapt karke sabko hairan kar deta hai.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": "Boss Showdown"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Boss fight mein victorious hota hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Massive power-up",
+            "statusAfter": "Stronger than ever",
+            "statusLine": "Boss ko defeat karke naya power unlock karta hai."
+          }
+        ],
+        "hook_title": "Awakening Power",
+        "is_major_twist": true,
+        "next_up_hook": "Is naye power ke sath Jin-U ka agla kadam kya hoga?",
+        "prev_bridge": "Trap se nikalne ke baad ab direct boss ka samna hai.",
+        "pulse_lines": [
+          "Jin-U ek naye powerful enemy ke samne khada hota hai.",
+          "Uska system use ek naya power unlock karne ka mauka deta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e609c920f6f09477f471e0b01349a412937f9c168afdae2c07648749c732fb20",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Jin-U Seong dungeon ke andar apne naye powers ko test karta hai, toh uska confidence aur strength dono badh jate hain.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Nayi Taakat"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Confident hunter",
+            "statusLine": "Apni nayi abilities ke sath aage badhta hai."
+          }
+        ],
+        "hook_title": "Shadows Awakening",
+        "is_major_twist": false,
+        "next_up_hook": "Kya agle mod par koi bada khatra wait kar raha hai?",
+        "prev_bridge": "Pichle danger ke baad Jin-U ek naye level par pahunch chuka hai.",
+        "pulse_lines": [
+          "Jin-U apni nayi shaktiyon ke sath dungeon mein utarta hai.",
+          "Team ke andar naye rahasya khulte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "47b6fdcdb0977ce79ce5d9cf3c02aa32cf564551d6d9a39914ec47bcc904c4b4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Geon-Hui Go aur Yun-Ho Baek dono milkar naye dungeons ki sthiti par charcha karte hain, jabki Jin-U chupchap apne level grind mein laga rehta hai.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Geon-Hui Go"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Association Ki Chinta"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Chairman",
+            "statusAfter": "Watchful",
+            "statusLine": "Hunters par nazar rakhta hai."
+          }
+        ],
+        "hook_title": "Hidden Motives",
+        "is_major_twist": false,
+        "next_up_hook": "Ek aur unche darje ka dungeon samne aane wala hai.",
+        "prev_bridge": "Guilds aur association dono Jin-U ki badhti taakat par dhyan de rahe hain.",
+        "pulse_lines": [
+          "Hunter association ke andar nayi halchal shuru hoti hai.",
+          "Jin-U ka agla mission aur bhi khatarnak sabit hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6c8ca2dbb5bb33cbbe152f36d04a450055742d0014480010db8bf1cee1bacd80",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Achanak se ek Red Gate samne aata hai jisme Jin-U aur uski team fass jate hain, aur wahan ke halat turant khatarnak ho jate hain.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Red Gate"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Red Gate Ka Rahasya"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "Ally",
+            "statusAfter": "Trapped",
+            "statusLine": "Red Gate ke andar fass jata hai."
+          }
+        ],
+        "hook_title": "The Red Gate",
+        "is_major_twist": true,
+        "next_up_hook": "Red Gate ke andar chhupi chunautiyon se kaise niptega Jin-U?",
+        "prev_bridge": "Normal dungeon raids ke beech ek unexpected khatra prakat hota hai.",
+        "pulse_lines": [
+          "Ek achanak Red Gate khulne se sabhi ke hosh ud jate hain.",
+          "Jin-U is naye sankat ka samna karne ke liye taiyar hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "45ba2bafc0f7576bffe7b7a5026c4dde80fe80ac3109df33e6a99b9d870636f0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Red Gate ke andar fass jaane par Jin-U Seong apni behad takatwar abilities ka pradarshan karta hai aur sabhi ko hairan kar deta hai.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Red Gate"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Nayi Takat Ka Ehsaas"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Awakened Hunter",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Red Gate ke khatron ka samna karta hai.",
+              "Apni nayi shaktiyon ka upyog karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Adbhut takat ka pradarshan",
+            "statusAfter": "Vijayee aur shaktishali",
+            "statusLine": "Apni nayi takat se sabhi ko chakit karta hai."
+          },
+          {
+            "archetype": "Loyal Partner",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ka sath deta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "Ally",
+            "standout": "Sath nibhana",
+            "statusAfter": "Surakshit",
+            "statusLine": "Jin-U ke sath surakshit rehta hai."
+          },
+          {
+            "archetype": "Leader",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Hunters Association mein halchal dekhta hai."
+            ],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Chairman",
+            "standout": "Gambhiraai",
+            "statusAfter": "Chintit",
+            "statusLine": "Association se sthiti par nazar rakhta hai."
+          }
+        ],
+        "hook_title": "Antim Prahar",
+        "is_major_twist": true,
+        "next_up_hook": "Aage kya naye rahasya khulenge?",
+        "prev_bridge": "Red Gate ke andar sankat badhta ja raha hai.",
+        "pulse_lines": [
+          "Jin-U apni nayi takat ke sath maidan mein utarta hai.",
+          "Red Gate ka rahasya khulne ke kareeb aata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s01",
+  "work_key": "anilist:151807"
+}

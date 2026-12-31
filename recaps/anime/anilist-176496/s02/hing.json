@@ -1,0 +1,751 @@
+{
+  "pages": [
+    {
+      "content_hash": "aa8d307441677fcfafd341505fba77b8dc27b100e4333c74d8e1c7ef5d82f66d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ne apne shadows ko command karte hue ek naye dungeon mein entry li, jahan usne apni power ka display karke sabko hairan kar diya.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "LOCATION",
+                "text": "dungeon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Nayi Taqat Ka Ehsaas"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon mein monsters ko defeat karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Supreme control over shadow soldiers",
+            "statusAfter": "Ready for next gate",
+            "statusLine": "Active and growing stronger"
+          }
+        ],
+        "hook_title": "Shadow Ki Nayi Shuruwat",
+        "is_major_twist": false,
+        "next_up_hook": "Dekhte hain agle gate par kya khatra wait kar raha hai.",
+        "prev_bridge": "Pichle season ke ant ke baad, Jin-U ab ek naye level par pahunch chuka hai.",
+        "pulse_lines": [
+          "Jin-U apne naye powers ko test karta hai aur dungeons mein utarta hai.",
+          "Shadow army ke sath uski takat pehle se kai guna badh chuki hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2e942e6351be4411a0b79ef97f34c4b83ff822d0197a601491bfd1296627115b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Igris ne front lines par lead karte hue dushmano ko cheer diya, jabki Jin-U ne peeche rehkar apni army ko tactical orders diye.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Igris"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Battle Field Ka Asli Raja"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Shadow",
+            "episodeRoleSummary": [
+              "Frontline battle mein enemies ko destroy karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow General",
+            "standout": "Impeccable swordsmanship",
+            "statusAfter": "Standing guard",
+            "statusLine": "Loyal shadow knight"
+          }
+        ],
+        "hook_title": "Shadows Ki Fauj",
+        "is_major_twist": false,
+        "next_up_hook": "Agle episode mein guild ki politics aur naye threats samne aayenge.",
+        "prev_bridge": "Jin-U ne apni pehli fight mein hi apni supremacy establish kar li thi.",
+        "pulse_lines": [
+          "Monsters ke khilaf fierce battle shuru hoti hai.",
+          "Igris aur baki shadows ka combat skill nikal kar aata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "01ba4232f53cdd7bbab0a17869e0c13425465dbdeefe7b7ee36b10417b05cc81",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha ne mysterious hunter ke bare mein pata lagane ki koshish ki, kyunki sabhi hunters ki nazar ab Jin-U ki astonishing growth par thi.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Sabki Nazar Mein"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Swordsman",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke activities ko notice karti hai."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "Guild Hunter",
+            "standout": "Sharp instincts",
+            "statusAfter": "Searching for answers",
+            "statusLine": "Investigating mystery"
+          }
+        ],
+        "hook_title": "Guilds Ki Nazar",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wale samay mein aur bhi bade dushman samne aane wale hain.",
+        "prev_bridge": "Guilds ko ab andaza hone laga tha ki ek naya power player market mein aa chuka hai.",
+        "pulse_lines": [
+          "Bade guilds ko Jin-U ki badhti taqat ki khabar milne lagti hai.",
+          "Hae-In Cha bhi is naye hunter ke bare mein curious ho jati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7efe4863b743ac0d3b3cf3d2c28f84bfe98330646dfd202c0696a636a31961e9",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne naye shadow soldiers ke sath ek dangerous dungeon mein utarta hai aur enemies ko asaani se crush kar deta hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "POWER",
+                "text": "shadow soldiers"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon mein monsters ko defeat karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Supreme shadow control",
+            "statusAfter": "Ready for next challenge",
+            "statusLine": "Growing in power"
+          },
+          {
+            "archetype": "Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Shadow",
+            "episodeRoleSummary": [
+              "Jin-U ki protect karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow General",
+            "standout": "Unmatched loyalty",
+            "statusAfter": "Ready for battle",
+            "statusLine": "Active loyal knight"
+          }
+        ],
+        "hook_title": "Shadows ki Nayi Taaqat",
+        "is_major_twist": false,
+        "next_up_hook": "Hae-In Cha ko Jin-U ke bare mein aur pata chalta hai.",
+        "prev_bridge": "Jin-U ki taqat tezi se badh rahi hai.",
+        "pulse_lines": [
+          "Jin-U apni nayi powers ke sath gate mein enter karta hai.",
+          "Monsters ko defeat karke wo apni army ko aur bada banata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "27d1227876dd78b1ec6ee676b43bd278cb605ef53d9c28226f90d6f6508f39c4",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha ne jab Jin-U Seong ki powers ke bare mein suna, tab uske andar is mysterious hunter se milne ki curiosity aur badh gayi.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Hunter",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ki activities ko notice karti hai."
+            ],
+            "importance": "MAIN",
+            "name": "Hae-In Cha",
+            "roleBadge": "Hunter",
+            "standout": "Sharp senses",
+            "statusAfter": "Investigating further",
+            "statusLine": "Curious about Jin-U"
+          }
+        ],
+        "hook_title": "Guilds Ki Nazar",
+        "is_major_twist": false,
+        "next_up_hook": "Ek naya aur khatarnak dushman samne aane wala hai.",
+        "prev_bridge": "Guilds mein Jin-U ki charcha shuru ho chuki hai.",
+        "pulse_lines": [
+          "Bade guilds is naye hunter ki talash mein lag jate hain.",
+          "Hae-In Cha khud Jin-U se milne ka sochti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e6409f9937345f68f7ce802dc0b1626f512afa0d495935e4b4b2adedd78ac4c8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ne apne shadow soldiers ki madad se ek powerful monster ko hara diya, jisse sabhi guilds ke hosh ud gaye.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "POWER",
+                "text": "shadow soldiers"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Powerful monster ko defeat karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Overwhelming strength",
+            "statusAfter": "Undefeated",
+            "statusLine": "Dominating the battlefield"
+          }
+        ],
+        "hook_title": "Shadow Monarch Ka Rujhan",
+        "is_major_twist": true,
+        "next_up_hook": "Aane wale dino mein aur bhi bade gates khulne wale hain.",
+        "prev_bridge": "Hae-In Cha aur guilds ki nazrein Jin-U par hain.",
+        "pulse_lines": [
+          "Dungeon ke andar ek naya khatra chup kar baitha hai.",
+          "Jin-U apni team ke sath mukabla karne ke liye taiyar hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5d8b18f43e8dc17ff01222e511e0ffffea47e0a0be99c6150876cde1aef7e74f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ne danger ko face karte hue apni nayi shadow powers ka use kiya aur dushman ko hara diya.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "POWER",
+                "text": "shadow powers"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Shadows ka Uday"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Confident and ready for more battles",
+            "statusLine": "Leading the shadows with unmatched power"
+          },
+          {
+            "entityType": "Shadow",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow General",
+            "statusAfter": "Active",
+            "statusLine": "Standing loyal beside the master"
+          }
+        ],
+        "hook_title": "Shadows ki Nayi Taaqat",
+        "is_major_twist": false,
+        "next_up_hook": "Agla episode laya hai ek naya bada dushman.",
+        "prev_bridge": "Pichle events ke baad Jin-U aur strong ho gaya hai.",
+        "pulse_lines": [
+          "Jin-U ne apne naye shadow soldier ko awake kiya.",
+          "Dungeon ke andar khatra aur bhi zyada badhta ja raha hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d4b4ad1bc3dd82208d67f70882a4370d8ab32a32550ee8ba46a80da5fc30996e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha ne maidan mein aakar apni taaqat dikhayi aur sabhi kohairat mein daal diya.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Hae-In ki Entry"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "Hunter",
+            "statusAfter": "Alert",
+            "statusLine": "Investigating the dangerous gates"
+          }
+        ],
+        "hook_title": "Achanak Hamla",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Jin-U aur Hae-In ka samna hoga?",
+        "prev_bridge": "Dungeon gates par halat kharab ho rahe hain.",
+        "pulse_lines": [
+          "Hae-In Cha ne bhi situation ka andaza lagaya.",
+          "Guilds ke beech tension lagatar badhti ja rahi hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8e8af83e5f53dc799f1dc0ddd9191504c3d58d748c3cd605ac723e03afa1ff4d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ko pata chalta hai ki ye gates sirf shuruat hain aur asli khatra abhi aana baaki hai.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "TWIST",
+                "text": "asli khatra"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Lore",
+            "title": "Bada Khulasa"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Determined",
+            "statusLine": "Uncovering dark secrets"
+          }
+        ],
+        "hook_title": "Andhere ka Raaz",
+        "is_major_twist": true,
+        "next_up_hook": "Aane wale episodes mein hoga sabse bada yuddh.",
+        "prev_bridge": "Raaz gehre hote ja rahe hain.",
+        "pulse_lines": [
+          "Ek naya raaz samne aaya jo sabhi ko chintit kar raha hai.",
+          "Jin-U ne akelapan tod kar naye raste par kadam rakha."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2b2da97cc820cea135a9d2f7418ddd57ccc2f75fef536a5d414b3f60edd515d8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ne danger zone mein ghuskar apni shadow army ko aur bhi zyada shaktishali bana liya hai, aur sabhi dushman uske samne ghutne tekne lage hain.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Shadows Ki Shuruwat"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Commanded shadow soldiers in battle.",
+              "Defeated powerful monsters easily."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Absolute dominance in combat.",
+            "statusAfter": "Victorious",
+            "statusLine": "Leading the shadow army"
+          },
+          {
+            "archetype": "Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Shadow",
+            "episodeRoleSummary": [
+              "Protected Jin-U from enemy attacks."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow General",
+            "standout": "Unwavering loyalty.",
+            "statusAfter": "Active",
+            "statusLine": "Serving the shadow monarch"
+          }
+        ],
+        "hook_title": "Shadows Rise in the Dark",
+        "is_major_twist": false,
+        "next_up_hook": "Aage kya hoga jab naya khatra samne aayega?",
+        "prev_bridge": "Pichle episodes ki takraar ke baad ab halaat badal rahe hain.",
+        "pulse_lines": [
+          "Jin-U ne apni nayi takat ka istemal karte hue naye dungeons ko conquer kiya hai.",
+          "Sabhi hunters uske badhte hue prabhav ko dekh kar hairan hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6a8da68d434b23a4744aef4bc62fdd088de96443d0967f084ede1e66832fce72",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha ne danger ko bhampte hue apni team ke sath tayari shuru kar di hai, jabki baki hunters bhi Jin-U ki taqat ke bare mein chinta kar rahe hain.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Guilds Ki Halchal"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Swordmaster",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Noticed unusual mana fluctuations near the gates."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "Hunter",
+            "standout": "Sharp senses.",
+            "statusAfter": "Alert",
+            "statusLine": "Investigating anomaly"
+          }
+        ],
+        "hook_title": "The Hunter Association Moves",
+        "is_major_twist": false,
+        "next_up_hook": "Kya sabhi hunters mil kar naye sankat ka samna kar payenge?",
+        "prev_bridge": "Jin-U ki jeet ke baad guild leaders ke beech charcha tez ho gayi hai.",
+        "pulse_lines": [
+          "Hae-In Cha ne gate ke andar kuch ajeeb energy mehsoos ki hai.",
+          "Guilds ke beech tana-tani aur bhi zyada badhti ja rahi hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a40f97f31a1015bd19c8580b10bbf519821340244fb252fd429f24e90ca514c6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ko ek naye raaz ka pata chalta hai jo uske aage ke safar ko puri tarah badal dega aur dushman saaye mein chup kar waar karne ki taiyari kar rahe hain.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "TWIST",
+                "text": "raaz"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Aakhri Taiyari"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Igris",
+              "Hae-In Cha"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Uncovered a major secret regarding the system.",
+              "Prepared for the upcoming war."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Unshakable resolve.",
+            "statusAfter": "Ready for Battle",
+            "statusLine": "Facing the ultimate truth"
+          }
+        ],
+        "hook_title": "Before the Storm",
+        "is_major_twist": true,
+        "next_up_hook": "Ab shuru hoga aakhri aur sabse bhayanak yuddh.",
+        "prev_bridge": "Halaat tezi se badal rahe hain aur dushman nazdeek aa raha hai.",
+        "pulse_lines": [
+          "Aane wale khatre ki aahat se sabhi hunters alert ho gaye hain.",
+          "Jin-U ne apne agle maqsad ke liye tayari mukammal kar li hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9aa32c68f433a2d9b175a2b4ea164cd1ec2338439df5cffcfcdc5821ebb40f44",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Jin-U Seong apni behad khatarnak shaktiyon ka istemal karta hai, tab Hae-In Cha ko uski asli taakat par bada shaq hone lagta hai.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Asliyat ka Samna"
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "archetype": "Monarch",
+            "connections": [
+              "Hae-In Cha",
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Showcased extraordinary shadow powers.",
+              "Left Hae-In Cha questioning his true hunter rank."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Absolute terrifying strength",
+            "statusAfter": "Standing tall",
+            "statusLine": "Proving his overwhelming dominance"
+          },
+          {
+            "archetype": "Swordmaster",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Noticed Jin-U's unique and overwhelming scent.",
+              "Confronted reality about his power."
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "Hunter",
+            "standout": "Sharp instincts",
+            "statusAfter": "Suspicious and intrigued",
+            "statusLine": "Sensing unusual aura"
+          },
+          {
+            "archetype": "Knight",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Shadow",
+            "episodeRoleSummary": [
+              "Stood loyally beside Jin-U during the crucial moment."
+            ],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow General",
+            "standout": "Unmatched loyalty",
+            "statusAfter": "Ready to strike",
+            "statusLine": "Guarding the master"
+          }
+        ],
+        "hook_title": "You Aren't E-Rank, Are You?",
+        "is_major_twist": true,
+        "next_up_hook": "Aage kya hoga jab sabko pata chal jayega?",
+        "prev_bridge": "Pichle yuddh ke baad sabhi alert hain.",
+        "pulse_lines": [
+          "Jin-U ki asli takat ka khulasa ab sabke samne aane laga hai.",
+          "Hae-In Cha ke man mein ab sawal uthne lage hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing",
+  "unit_key": "s02",
+  "work_key": "anilist:176496"
+}

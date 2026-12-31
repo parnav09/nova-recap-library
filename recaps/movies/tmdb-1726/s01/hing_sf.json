@@ -1,0 +1,106 @@
+{
+  "pages": [
+    {
+      "content_hash": "a6dabe937237d5307ba8a708bd34c304761777ca786a1466aae4e785a9db1fce",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Billionaire genius Tony Stark apni company ke naye missile ko showcase karne Afghanistan jata hai, par wahan uske upar terrorist attack ho jata hai aur woh serious condition mein kidnap ho kar ek dark cave mein pahunch jata hai.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Tony Stark"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Afghanistan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Kidnapping In The Desert"
+          }
+        ],
+        "display_label": "ACT I",
+        "entities": [
+          {
+            "actTags": [
+              "Act 1"
+            ],
+            "archetype": "Genius Billionaire",
+            "connections": [
+              "Yinsen",
+              "Obadiah Stane"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Weapons demonstration ke baad kidnap ho gaya hai.",
+              "Cave mein apni jaan bachane ke liye ek naya invention sochta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Tony Stark",
+            "roleBadge": "Protagonist",
+            "standout": "Brilliant engineering mind under extreme pressure",
+            "statusAfter": "Imprisoned",
+            "statusLine": "Captured by terrorists in a dark cave"
+          },
+          {
+            "actTags": [
+              "Act 1"
+            ],
+            "archetype": "Mentor",
+            "connections": [
+              "Tony Stark"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Tony ki jaan bachata hai aur cave mein uska sahara banta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Yinsen",
+            "roleBadge": "Supporting",
+            "standout": "Saves Tony's life with makeshift surgery",
+            "statusAfter": "In the cave",
+            "statusLine": "A captive doctor helping Tony in the cave"
+          },
+          {
+            "actTags": [
+              "Act 1"
+            ],
+            "archetype": "Business Partner",
+            "connections": [
+              "Tony Stark",
+              "Pepper Potts"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Tony ki absence mein company ko sambhalne ki koshish karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Obadiah Stane",
+            "roleBadge": "Ally",
+            "standout": "Running the board meetings",
+            "statusAfter": "At Stark Industries",
+            "statusLine": "Managing Stark Industries back home"
+          }
+        ],
+        "hook_title": "Tony Stark Ka Safar Shuru",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Tony is dark cave se zinda nikal payega?",
+        "prev_bridge": "A new chapter of survival begins in the dust.",
+        "pulse_lines": [
+          "Tony Stark apne luxurious lifestyle mein mast hai aur weapons ka business karta hai.",
+          "Afghan desert mein ek weapons demonstration ke baad uske upar attack ho jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:1726"
+}

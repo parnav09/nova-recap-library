@@ -1,0 +1,350 @@
+{
+  "pages": [
+    {
+      "content_hash": "2bb091a2f5695b4e770dd7bab8c50a44dd74ac3893101e4380e0e70b2229d612",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jab Loki Tesseract lekar chala jata hai, tab TVA agents use pakad kar apne mysterious headquarters le aate hain jahan time ka alag hi kanoon chalta hai.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Loki"
+              },
+              {
+                "category": "LOCATION",
+                "text": "TVA"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "TVA Arrival"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "God of Mischief",
+            "connections": [
+              "Mobius",
+              "Judge Renslayer"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Tesseract churane ke baad TVA dwara pakad liya jata hai",
+              "Apni life choices aur real purpose par sawaal karta hai"
+            ],
+            "importance": "MAIN",
+            "name": "Loki",
+            "roleBadge": "Protagonist",
+            "standout": "TVA ke samne apna royal attitude dikhata hai",
+            "statusAfter": "Mobius ke saath investigation ke liye tayar",
+            "statusLine": "TVA ki custody mein"
+          },
+          {
+            "archetype": "Investigator",
+            "connections": [
+              "Loki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki ke past aur future ko analyze karta hai",
+              "Use ek dangerous variant ko pakadne ke liye recruit karta hai"
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Mobius",
+            "roleBadge": "Agent",
+            "standout": "Loki ko uske actions ka reality check deta hai",
+            "statusAfter": "Loki ke saath partnership shuru karta hai",
+            "statusLine": "Case handle kar raha hai"
+          },
+          {
+            "archetype": "Authority Figure",
+            "connections": [
+              "Mobius"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki ke case par sunwai karti hai",
+              "Mobius ko Loki ka istemal karne ki permission deti hai"
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Judge Renslayer",
+            "roleBadge": "Judge",
+            "standout": "Strict rules follow karke judgment deti hai",
+            "statusAfter": "Apne office mein duty par",
+            "statusLine": "Courtroom ki judge"
+          }
+        ],
+        "hook_title": "Glorious Purpose ke Saath TVA Mein Entry",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Mobius aur Loki milkar uss khatarnak variant ko dhoond paenge?",
+        "prev_bridge": "Endgame ke baad shuru hota hai naya safar.",
+        "pulse_lines": [
+          "Loki ko Avengers: Endgame ke baad Time Variance Authority ne arrest kar liya.",
+          "Wahan use apni reality aur powers ki limit ka pehli baar bada ehsaas hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0cb8651420e8745773d4c5c5b1e88f88fb8cebd01a702e580bcd978866325871",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Mobius ne Loki ko ek dangerous variant ko pakadne ke liye field mission par bheja, jahan Hunter B-15 aur doosre agents ko is God of Mischief par bilkul bharosa nahi tha.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Loki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Mobius"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Field Mission"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "God of Mischief",
+            "connections": [
+              "Mobius",
+              "Hunter B-15"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Mobius ke sath investigation mein madad karta hai",
+              "TVA ke system ko samajhne ki koshish karta hai"
+            ],
+            "importance": "MAIN",
+            "name": "Loki",
+            "roleBadge": "Protagonist",
+            "standout": "Apni chaal se sabko hairan karta hai",
+            "statusAfter": "Investigation jari rakhta hai",
+            "statusLine": "Field mission par hai"
+          },
+          {
+            "archetype": "TVA Agent",
+            "connections": [
+              "Loki",
+              "Judge Renslayer"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki par bharosa karke use field mein utarta hai",
+              "Variant ki khoj mein naya angle nikalta hai"
+            ],
+            "importance": "MAIN",
+            "name": "Mobius",
+            "roleBadge": "Investigator",
+            "standout": "Loki ko sambhalne ki koshish karta hai",
+            "statusAfter": "Case mein aage badhta hai",
+            "statusLine": "Loki ko supervise kar raha hai"
+          },
+          {
+            "archetype": "TVA Hunter",
+            "connections": [
+              "Mobius",
+              "Loki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki ki presence par apna gussa dikhati hai",
+              "Mission ke dauran security tight rakhti hai"
+            ],
+            "importance": "KEY",
+            "name": "Hunter B-15",
+            "roleBadge": "Enforcer",
+            "standout": "Loki par sakht nazar rakhti hai",
+            "statusAfter": "TVA mein duty nibhati hai",
+            "statusLine": "Duty par tennat hai"
+          }
+        ],
+        "hook_title": "The Variant",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Lamentis mein Loki ko apne naye maksad mein kamyabi milegi?",
+        "prev_bridge": "Mobius ne Loki ko ek naye mission par bhej diya hai.",
+        "pulse_lines": [
+          "Mobius ne Loki ko field work par lagaya.",
+          "TVA ke andar shaq aur tension badhne lagi."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "84681c252dff7885fd39262938a6855c236a87bbbc9a7f9f06bb7f9c53e7190f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Loki ne us variant ke plans ka pata lagaya, lekin uske apne kuch alag irade the jo dono ki kismat ko hamesha ke liye badalne wale the.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Loki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Destiny Alters"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "God of Mischief",
+            "connections": [
+              "The Variant"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Variant ke plans ko samajhta hai",
+              "Apni alag chaal chalta hai"
+            ],
+            "importance": "MAIN",
+            "name": "Loki",
+            "roleBadge": "Protagonist",
+            "standout": "Apni chalaki ka istemal karta hai",
+            "statusAfter": "Safar mein aage badhta hai",
+            "statusLine": "Naye safar par hai"
+          },
+          {
+            "archetype": "Mysterious Figure",
+            "connections": [
+              "Loki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki ke samne apne motive rakhti hai",
+              "TVA ke khilaf apna kadam uthati hai"
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "The Variant",
+            "roleBadge": "Challenger",
+            "standout": "Apni aalag raah chunti hai",
+            "statusAfter": "Loki ke sath fas jati hai",
+            "statusLine": "Apne plan par kaam kar rahi hai"
+          }
+        ],
+        "hook_title": "Lamentis",
+        "is_major_twist": false,
+        "next_up_hook": "Kya TVA ke andar ki sachhai sabke samne aa payegi?",
+        "prev_bridge": "Loki ne variant ke plans ka pata laga liya hai.",
+        "pulse_lines": [
+          "Loki ka samna apne naye maksad se hota hai.",
+          "Dono ke beech ek naya safar shuru hota hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3c388bd38eae14fa16033af63be624d65f9d6ec230c25ef84e88b414f5831f07",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "TVA ke andar tension aur paranoia failne laga jab Mobius aur Hunter B-15 ne gumshuda Loki aur Sylvie ko dhoondne ke liye apni koshishein tej kar di.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Mobius"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hunter B-15"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Paranoia at TVA"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "TVA Agent",
+            "connections": [
+              "Hunter B-15",
+              "Judge Renslayer"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "TVA ke andar ke halaat ko sambhalta hai",
+              "Loki ki talash mein sanchalan karta hai"
+            ],
+            "importance": "MAIN",
+            "name": "Mobius",
+            "roleBadge": "Investigator",
+            "standout": "TVA ke rahasya ko kholne ki koshish karta hai",
+            "statusAfter": "Sach ke kareeb pahunchta hai",
+            "statusLine": "Investigation mein laga hai"
+          },
+          {
+            "archetype": "TVA Hunter",
+            "connections": [
+              "Mobius"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Loki aur Sylvie ki talash karti hai",
+              "TVA mein badalte mahaul ko dekhti hai"
+            ],
+            "importance": "KEY",
+            "name": "Hunter B-15",
+            "roleBadge": "Enforcer",
+            "standout": "Apni duty ko lekar sakht hai",
+            "statusAfter": "Mission mein active hai",
+            "statusLine": "Investigation mein shamil hai"
+          },
+          {
+            "archetype": "TVA Judge",
+            "connections": [
+              "Mobius"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "TVA ke niyam banaye rakhti hai",
+              "Mobius ki activities par nazar rakhti hai"
+            ],
+            "importance": "KEY",
+            "name": "Judge Renslayer",
+            "roleBadge": "Authority",
+            "standout": "Apna rohb banaye rakhti hai",
+            "statusAfter": "TVA ki kanoon vyavastha dekhti hai",
+            "statusLine": "Apne office se control kar rahi hai"
+          }
+        ],
+        "hook_title": "The Nexus Event",
+        "is_major_twist": false,
+        "next_up_hook": "Kya aage ki kashmakash mein TVA ka sach samne aayega?",
+        "prev_bridge": "TVA ke andar paranoia aur shak badhta ja raha hai.",
+        "pulse_lines": [
+          "TVA ke andar dar aur shak ka mahaul ban gaya.",
+          "Mobius aur Hunter B-15 ne talash tej kar di."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:84958"
+}

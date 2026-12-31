@@ -1,0 +1,18 @@
+{
+  "canonical_title": "Iron Man",
+  "folder_slug": "tmdb-1726",
+  "media_type": "movies",
+  "metadata": {
+    "canonical_title": "Iron Man",
+    "episode_offset": 0,
+    "folder_slug": "tmdb-1726",
+    "media_type": "movies",
+    "part_number": 0,
+    "provider": "tmdb",
+    "provider_work_id": "1726",
+    "season_number": 1
+  },
+  "provider": "tmdb",
+  "provider_work_id": "1726",
+  "work_key": "tmdb:1726"
+}

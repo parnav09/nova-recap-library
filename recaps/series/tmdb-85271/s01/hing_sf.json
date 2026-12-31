@@ -1,0 +1,98 @@
+{
+  "pages": [
+    {
+      "content_hash": "64dd6ee2617b884048c94c62f037c88d2f081c41ad078c5dd45cbea8ddd3b0f1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Wanda Maximoff aur Vision ek 1950s style ke charming sitcom world mein settle hote hain, jahan woh apni unusual abilities ko chupane ki koshish karte hain jab Vision ke boss, Mr. Hart, unke ghar dinner par aate hain.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wanda Maximoff"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Vision"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Welcome to Westview"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Vision",
+              "Agnes"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Sitcom style mein cooking aur ghar sambhalti hai.",
+              "Boss ke dinner ke liye apne powers ka use karke khana banati hai."
+            ],
+            "importance": "MAIN",
+            "name": "Wanda Maximoff",
+            "roleBadge": "Hero",
+            "standout": "Charming 50s aesthetic vibe",
+            "statusAfter": "Living happily in Westview",
+            "statusLine": "Suburban housewife managing magical abilities"
+          },
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Wanda Maximoff"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Computational workplace mein job karta hai.",
+              "Boss aur uski wife ko impress karne ki koshish karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Vision",
+            "roleBadge": "Hero",
+            "standout": "Trying hard to fit into human society",
+            "statusAfter": "Enjoying married life",
+            "statusLine": "Working husband hiding true identity"
+          },
+          {
+            "archetype": "Neighbor",
+            "connections": [
+              "Wanda Maximoff"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Wanda ki madad karne ke liye achanak entry leti hai.",
+              "Sitcom tropes ke hisab se humorous advice deti hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Agnes",
+            "roleBadge": "Support",
+            "standout": "Classic intrusive neighbor persona",
+            "statusAfter": "In the neighborhood",
+            "statusLine": "Nosy neighborhood neighbor"
+          }
+        ],
+        "hook_title": "A Perfectly Normal Sitcom Dinner",
+        "is_major_twist": false,
+        "next_up_hook": "Kya yeh khushnuma suburban world asli hai ya iske piche kuch aur hi chal raha hai?",
+        "prev_bridge": "Start of a mysterious sitcom journey in Westview.",
+        "pulse_lines": [
+          "Wanda aur Vision apni nayi married life ko ek quirky suburban neighborhood mein shuru karte hain.",
+          "Vision ke boss ke ghar par dinner ke dauran powers chupana unke liye ek bada task ban jata hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:85271"
+}

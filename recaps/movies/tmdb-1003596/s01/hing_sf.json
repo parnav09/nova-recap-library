@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "content_hash": "6d8a6117a6cb15b53dfe69cdd8d11a723ef13e43595034a4f55c61fb51ab5fcf",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Aagami khatre ke baare mein pata chalta hai, jahan alag universes ke heroes ek saath aane par majboor ho jaate hain aur shuruat hoti hai multiversal tanaav ki.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "heroes"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "ACT I",
+        "entities": [
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Antagonist",
+            "connections": [
+              "Multiverse"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Sabhi universes ke liye sabse bada mysterious threat ban kar samne aata hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Victor von Doom",
+            "roleBadge": "Threat",
+            "standout": "Maha-khatre ka chehra",
+            "statusAfter": "Satta aur taqat ikattha kar raha hai.",
+            "statusLine": "Naye khatre ka sabse bada kaaran"
+          },
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Hero",
+            "connections": [
+              "Fantastic Four"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Aane wale sankat ko samajhne aur bachav ka raasta dhoondhne mein laga hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Reed Richards / Mr. Fantastic",
+            "roleBadge": "Leader",
+            "standout": "Scientific dimaag",
+            "statusAfter": "Sabhi heroes ko ekjute karne ki koshish mein.",
+            "statusLine": "Multiverse ki taqdeer ko lekar chintit"
+          }
+        ],
+        "hook_title": "Multi-World Crisis Ki Shuruaat",
+        "is_major_twist": false,
+        "next_up_hook": "Dekhiye kaise teen alag brahmand ke soorveer ek deadly collision course par milte hain!",
+        "prev_bridge": "Kahani ki shuruaat ek naye multiversal sankat ke saath hoti hai.",
+        "pulse_lines": [
+          "Naye Multiversal khatre ne sabhi heroes ko alert par daal diya hai.",
+          "Maha-yuddh ki neev rakhi ja chuki hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:1003596"
+}

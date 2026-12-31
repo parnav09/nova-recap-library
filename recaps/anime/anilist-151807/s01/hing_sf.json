@@ -1,0 +1,773 @@
+{
+  "pages": [
+    {
+      "content_hash": "95fbcd310185d58d49450aae6da0232e0c99b3a23258b4afeece968784dd2966",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon ke andar jaakar weak hunter Seong Jin-U apni jaan bachane ki koshish karta hai, jabki wahan kaafi khatarnak monsters se samna hota hai.",
+            "epRef": "Ep 1",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Shuruaat Ki Chunauti"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon raid ke dauran apni team ke sath khatre mein padta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Weakest hunter",
+            "statusAfter": "Active in dungeon",
+            "statusLine": "Sabse weak hunter jo dungeon mein struggle karta hai."
+          }
+        ],
+        "hook_title": "Dungeon Ki Gahrayi Mein Chhupa Khatra",
+        "is_major_twist": false,
+        "next_up_hook": "Agli episode mein mission ka naya mod samne aayega.",
+        "prev_bridge": "Khatarnak dungeon ki shuruaat.",
+        "pulse_lines": [
+          "Hunter world ki harsh reality samne aati hai.",
+          "Jin-U Seong sabse weakest hunter ke roop mein dikhta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "fcf9b816fae9c2b47d3a325264a4d132b2b30c0bb99b4667e11be6f194b53a32",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Double dungeon ke bhitar chhupe hue rahasya aur purane rules dheere-dheere khulne lagte hain, jisse sabhi hunters ki jaan par ban aati hai.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Double dungeon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Double Dungeon Ka Rahasya"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Double dungeon ke naye rules ko samajhne ki koshish karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Facing unknown danger",
+            "statusAfter": "Trapped inside",
+            "statusLine": "Double dungeon ke andar fasa hua."
+          }
+        ],
+        "hook_title": "Anjaan Rahasya Aur Sankat",
+        "is_major_twist": false,
+        "next_up_hook": "Survival ki yeh ladai aur bhi kathin ho jayegi.",
+        "prev_bridge": "Dungeon ke andar fansne ki shuruaat.",
+        "pulse_lines": [
+          "Team ke samne ek naya aur bada khatra aata hai.",
+          "Halat dheere-dheere aur zyada critical hone lagte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d0b61f3616aa13a6345584fabd4e02e26a8b3ae031a81946b7803ab93b5d698c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Mushkil halat ke beech Jin-U ko ek mysterious interface milta hai, jo uski puri zindagi aur hunter status ko badalne ki shuruaat karta hai.",
+            "epRef": "Ep 3",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Naya System Interface"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apne samne aane wale mysterious system interface ko explore karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Protagonist",
+            "standout": "Awakening new interface",
+            "statusAfter": "Gaining system access",
+            "statusLine": "Naye system power ko paane ki shuruaat karta hai."
+          }
+        ],
+        "hook_title": "Badlav Ki Nayi Kiran",
+        "is_major_twist": false,
+        "next_up_hook": "Nayi powers ke sath Jin-U ka naya safar shuru hoga.",
+        "prev_bridge": "Dungeon ke sankat ke baad ka badlav.",
+        "pulse_lines": [
+          "Jin-U ki life mein ek achanak bada mod aata hai.",
+          "Use ek aisi cheez dikhti hai jo sirf wahi dekh sakta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9c5935ea821ff2b8643abe57789ca1febba7115fa986975b506dbd7748d935a0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne samne dikhne wale mysterious system window ke sath naye rules seekhta hai aur apni survival stamina ko aur zyada enhance karne ki koshish karta hai.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "connections": [
+              "Ju-Hui Lee"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Mysterious interface ke quests aur daily routines ko samajhta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "E-Rank Hunter",
+            "standout": "Determined adaptation",
+            "statusAfter": "Training with system",
+            "statusLine": "System ke sath naye rules ko explore kar raha hai."
+          },
+          {
+            "archetype": "Healer",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ki safety aur uske naye badlav ko lekar concerned rehti hai."
+            ],
+            "importance": "KEY",
+            "name": "Ju-Hui Lee",
+            "roleBadge": "B-Rank Healer",
+            "standout": "Caring presence",
+            "statusAfter": "Concerned friend",
+            "statusLine": "Jin-U ke baare mein chintit rehne wali healer."
+          }
+        ],
+        "hook_title": "Ek Naya Rasta",
+        "is_major_twist": false,
+        "next_up_hook": "Jin-U ek naye dungeon raid mein shamil hota hai.",
+        "prev_bridge": "Nayi system abilities milne ke baad Jin-U ka naya safar shuru hota hai.",
+        "pulse_lines": [
+          "Jin-U Seong apne mysterious system window ko samajhne ki koshish karta hai.",
+          "Dungeon ke naye khatre uska test lene ke liye tayar hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b255e6943a86735d658a99b0571d1cf718df8f4a539e8f406ee46a68a2f4ea02",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ek naye dungeon raid group mein shamil hota hai jahan uski mulaqat Jin-Ho Yu se hoti hai, jabki mysterious surroundings mein khatra mandra raha hai.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-Ho Yu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Raid team ke sath dungeon ke andar kadam rakhta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "E-Rank Hunter",
+            "standout": "Observant presence",
+            "statusAfter": "Inside dungeon",
+            "statusLine": "Naye dungeon raid group ko join karta hai."
+          },
+          {
+            "archetype": "Wealthy Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke sath raid team mein squad member ke roop mein judta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Hunter",
+            "standout": "Expensive equipment",
+            "statusAfter": "Raid partner",
+            "statusLine": "Rich family se talalluq rakhne wala D-Rank hunter."
+          }
+        ],
+        "hook_title": "Raid Ka Khatra",
+        "is_major_twist": false,
+        "next_up_hook": "Dungeon ke andar ke asli irade samne aane lagte hain.",
+        "prev_bridge": "Jin-U apne powers ko aur parkhne ke liye raid join karta hai.",
+        "pulse_lines": [
+          "Jin-Ho Yu aur Jin-U Seong ek unexpected strike team join karte hain.",
+          "Dungeon ki dark atmosphere mein tension badhne lagti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e3c65710936b64d8ce0f96569bc93016294d8b0c4173b88b2b916bf243ead106",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Dungeon ke mushkil haalaat mein Jin-U Seong apni nayi abilities par bharosa karte hue fight karta hai aur Jin-Ho Yu ke sath survival ki ranniti banata hai.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-Ho Yu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni nayi strength aur tactical mind se combats handle karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "E-Rank Hunter",
+            "standout": "Calm in crisis",
+            "statusAfter": "Battle tested",
+            "statusLine": "Dungeon ke khatron ka samna akele karta hai."
+          },
+          {
+            "archetype": "Wealthy Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke combat style aur strength ko closely observe karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Hunter",
+            "standout": "Loyal partner",
+            "statusAfter": "Awe-struck ally",
+            "statusLine": "Jin-U ki asli kshamta dekhkar hairan hota hai."
+          }
+        ],
+        "hook_title": "Andhera Aur Ummeed",
+        "is_major_twist": false,
+        "next_up_hook": "Jin-U ki leveling journey aage aur severe hone wali hai.",
+        "prev_bridge": "Raid team ke beech ka stress apne peak par pahunchta hai.",
+        "pulse_lines": [
+          "Dungeon ke andar halat tezi se badalney lagte hain.",
+          "Jin-U Seong ko apne faisle akele hi lene padte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e94282f778f7fcf58eb950e058c0178571073374ffeb1164feeb8e0dc0f8b02d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne stats aur system limits ko mazeed test karta hai, jabki outer world mein high-rank hunters dungeon anomalies par nazar rakhne lagte hain.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni nayi powers aur system mechanics ko aur achhi tarah samajhta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player Hunter",
+            "standout": "Tactical growth",
+            "statusAfter": "Training phase",
+            "statusLine": "System ke saath apni strength badha raha hai."
+          },
+          {
+            "archetype": "Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke sath raids organize karne ki tayyari karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Hunter",
+            "standout": "Loyal Partner",
+            "statusAfter": "Raid planning",
+            "statusLine": "Jin-U ke sath raids plan karta hai."
+          },
+          {
+            "archetype": "Official",
+            "connections": [
+              "Geon-Hui Go"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Unusual hunter activities par nazar rakhta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Jin-Cheol U",
+            "roleBadge": "A-Rank Hunter",
+            "standout": "Vigilant Eye",
+            "statusAfter": "Investigating",
+            "statusLine": "Hunter Association ka monitoring leader."
+          }
+        ],
+        "hook_title": "Strength Ka Naya Test",
+        "is_major_twist": false,
+        "next_up_hook": "Naye dungeons Jin-U ki combat survival ability ko aur push karenge.",
+        "prev_bridge": "Jin-U apne leveling system par control banate hue aage badhta hai.",
+        "pulse_lines": [
+          "Jin-U Seong system ke naye quests ko unlock karta hai.",
+          "Dungeon ki dark realities hunters ke saamne aati hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0543cda2e825614bc714d5cde7b192ab73e5b2e09e49bee88ea386a2949b7bf2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Ek nayi raid ke dauran Jin-U Seong ko stealth aur precision se monsters ka samna karna padta hai taaki baaki members ko uski true power ka pata na chale.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Party ke samne apni asal taqat ko chhupakar monsters ko defeat karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player Hunter",
+            "standout": "Silent Execution",
+            "statusAfter": "Covert victory",
+            "statusLine": "Apni abilities ko hidden rakhta hai."
+          },
+          {
+            "archetype": "Ally",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Raid logistics aur safety rules ko manage karne ki koshish karta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Hunter",
+            "standout": "Resourceful",
+            "statusAfter": "Alert",
+            "statusLine": "Raid coordination handle karta hai."
+          },
+          {
+            "archetype": "Healer",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Jin-U ke baare mein chinta karti hai aur raid environments se hesitant rehti hai."
+            ],
+            "importance": "KEY",
+            "name": "Ju-Hui Lee",
+            "roleBadge": "B-Rank Healer",
+            "standout": "Cautious Support",
+            "statusAfter": "Reflecting",
+            "statusLine": "Past trauma se recover hone ki koshish kar rahi hai."
+          }
+        ],
+        "hook_title": "Danger Zone Mein Entry",
+        "is_major_twist": false,
+        "next_up_hook": "Aane wali job change quest Jin-U ki destiny badal sakti hai.",
+        "prev_bridge": "Dungeons ka pressure aur Jin-U ki taqat dono ek sath badhte ja rahe hain.",
+        "pulse_lines": [
+          "C-Rank dungeons mein naye khatre samne aate hain.",
+          "Jin-U apni secrecy maintain karne ki koshish karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "20cf5559b8654b615dcac73f4ccaaf92ebf770df19dcb80d0488436ad6afec1d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong ek isolated instant dungeon mein enter karta hai jahan ruthless enemies uski physical stamina aur strategy ko extreme limits tak test karte hain.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "archetype": "Underdog",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Relentless enemy waves ke khilaf apni survivability aur skill tree push karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player Hunter",
+            "standout": "Unyielding Will",
+            "statusAfter": "In trial",
+            "statusLine": "Job Change Quest mein akela fight kar raha hai."
+          },
+          {
+            "archetype": "Leader",
+            "connections": [
+              "Jin-Cheol U"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Hunter ecosystem aur rising threats par strategic discussions karta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Geon-Hui Go",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Commanding Presence",
+            "statusAfter": "Observing",
+            "statusLine": "Hunter Association ke Chairman."
+          },
+          {
+            "archetype": "Elite Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Apni strict training aur high-level hunter duties focus mein rakhti hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Perceptive",
+            "statusAfter": "Active duty",
+            "statusLine": "High-rank hunter jo refined skill rakhti hai."
+          }
+        ],
+        "hook_title": "Shadows Ka Trial",
+        "is_major_twist": false,
+        "next_up_hook": "Trial final stage mein enter karega jahan Jin-U ko apna ultimate rank claim karna hoga.",
+        "prev_bridge": "Jin-U system ke sabse tough solo quest mein enter karta hai.",
+        "pulse_lines": [
+          "Job Change Quest ka challenge shuru hota hai.",
+          "Desperate combat Jin-U ki endurance check karti hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1459264948d6d980751d45ef4dc65b30ab739aa2cb60169b6b326f7298474c1f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong apne daily quests aur system notifications ke sath training carry on karta hai taaki upcoming challenges ke liye fully prepared ho sake.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Nayi Taakat Ka Imtihan"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Growth-type protagonist",
+            "connections": [
+              "Jin-Ho Yu"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon raids aur stats optimization par focus karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player Hunter",
+            "standout": "Focused Mindset",
+            "statusAfter": "Training active",
+            "statusLine": "System quests ke zariye level up kar raha hai."
+          },
+          {
+            "archetype": "Loyal Partner",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dungeon raid permits aur logistics ka dhyan rakhta hai."
+            ],
+            "importance": "KEY",
+            "name": "Jin-Ho Yu",
+            "roleBadge": "D-Rank Hunter",
+            "standout": "Supportive Ally",
+            "statusAfter": "Managing raids",
+            "statusLine": "Jin-U ke sath raids manage karta hai."
+          }
+        ],
+        "hook_title": "Aisi Taiyari Jo Taakat Badha De",
+        "is_major_twist": false,
+        "next_up_hook": "Job Change Quest ki taraf Jin-U ke step badhte hain.",
+        "prev_bridge": "Job Change Quest ke pehle Jin-U apni strength refine karta hai.",
+        "pulse_lines": [
+          "Jin-U Seong apni nayi abilities aur stats ko test karne ke liye dungeon exploration continue karta hai.",
+          "System ke strict prompts aur high-stakes trials Hunter ko limit tak push karte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3027fc0b267419c2a14cf25f1a9448e7df889c601de624745ad02d5b8336f590",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong Job Change Quest dungeon mein enter karta hai aur heavy armor waale knights ki fauj ke khilaf intense combat face karta hai.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Solo Quest Trial"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Determined Fighter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Knight waves ke khilaf apni endurance test karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Player Hunter",
+            "standout": "Combat Adaptability",
+            "statusAfter": "In deep trial",
+            "statusLine": "Job Change Quest dungeon mein akela battle kar raha hai."
+          }
+        ],
+        "hook_title": "Job Change Quest Ka Aagaz",
+        "is_major_twist": false,
+        "next_up_hook": "Throne room mein ek formidable opponent ka samna hone wala hai.",
+        "prev_bridge": "Jin-U special trial zone ke andar deep struggle face karta hai.",
+        "pulse_lines": [
+          "System Jin-U ko ek isolated special dungeon mein bhejta hai.",
+          "Khatarnak knights aur relentless waves uski endurance inspect karte hain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2e9347fe12134b51c2baa857a504a36055179b48aa43633a8b8338b5607a0619",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong Igris ke khilaf apni full agility aur strategic strikes use karke combat finale tak pahunchta hai aur nayi class abilities gain karta hai.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Igris"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Trial Ka Ultimate Conclusion"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Monarch Ascendant",
+            "connections": [
+              "Igris"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Trial boss Igris ke khilaf desperate combat strategy execute karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "Shadow Monarch",
+            "standout": "Unstoppable Evolution",
+            "statusAfter": "Class Unlocked",
+            "statusLine": "Job Change Quest complete karke nayi power level tak pahunchta hai."
+          },
+          {
+            "archetype": "Honorary Commander",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "Monster",
+            "episodeRoleSummary": [
+              "Jin-U ki sword combat skills aur endurance ko extreme end tak test karta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Igris",
+            "roleBadge": "Red Knight Commander",
+            "standout": "Absolute Martial Mastery",
+            "statusAfter": "Defeated in trial",
+            "statusLine": "Throne room ka red armor knight commander."
+          }
+        ],
+        "hook_title": "Shadows Ka Naya Daur",
+        "is_major_twist": false,
+        "next_up_hook": "Season ka climax nayi shadow powers ke sath agle chapter ki taraf ishara karta hai.",
+        "prev_bridge": "Throne room mein Igris ke khilaf intense showdown climax par pahunchta hai.",
+        "pulse_lines": [
+          "Red-knighted commander ke sath ultimate trial confrontation hoti hai.",
+          "Jin-U Seong apni limit cross karke nayi class aur power unlocked karta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "anilist:151807"
+}

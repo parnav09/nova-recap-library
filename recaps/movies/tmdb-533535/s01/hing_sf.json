@@ -1,0 +1,187 @@
+{
+  "pages": [
+    {
+      "content_hash": "b96bd313b143bce94bbc7ae16ce3a7a0c7303b01da3f43b8cfaf6dd939d441f8",
+      "episode_page_json": {
+        "acts": [
+          {
+            "content": "Wade Wilson apni mercenary life chhod kar ek normal civilian job kar raha hota hai jab TVA uske timeline ke liye ek bada danger samne lati hai.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wade Wilson"
+              },
+              {
+                "category": "LOCATION",
+                "text": "TVA"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act I: A Quiet Life Interrupted"
+          },
+          {
+            "content": "Apne universe ko destruction se bachane ke liye Deadpool alag multiversal variants ke beech se ek broken Logan ko dhoondh kar unwilling partnership banata hai.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Deadpool"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Logan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act II: Unlikely Partnership"
+          },
+          {
+            "content": "Void ke khatarnak waste mein dono heroes ko apne clashes bhool kar ek existential threat ke khilaf mil kar fight karna padta hai.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Void"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act III: Clash in the Void"
+          }
+        ],
+        "beats": [
+          {
+            "content": "Wade Wilson apni mercenary life chhod kar ek normal civilian job kar raha hota hai jab TVA uske timeline ke liye ek bada danger samne lati hai.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wade Wilson"
+              },
+              {
+                "category": "LOCATION",
+                "text": "TVA"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act I: A Quiet Life Interrupted"
+          },
+          {
+            "content": "Apne universe ko destruction se bachane ke liye Deadpool alag multiversal variants ke beech se ek broken Logan ko dhoondh kar unwilling partnership banata hai.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Deadpool"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Logan"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act II: Unlikely Partnership"
+          },
+          {
+            "content": "Void ke khatarnak waste mein dono heroes ko apne clashes bhool kar ek existential threat ke khilaf mil kar fight karna padta hai.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Void"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act III: Clash in the Void"
+          }
+        ],
+        "display_label": "ACT I",
+        "entities": [
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Anti-Hero",
+            "connections": [
+              "Logan ke saath uneasy alliance"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apne universe ko bachane ke liye Wolverine ko recruit karta hai."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Wade Wilson / Deadpool",
+            "roleBadge": "Mercenary Hero",
+            "standout": "Witty fourth-wall breaking banter",
+            "statusAfter": "Mission ke beech mein busy",
+            "statusLine": "Multiverse bachat mission par ek reluctant hero"
+          },
+          {
+            "actTags": [
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Grumpy Mutant",
+            "connections": [
+              "Deadpool ka unwilling partner"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Wade ke saath unwillingly team up karta hai multiverse threat ke khilaf."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Logan / Wolverine",
+            "roleBadge": "X-Man",
+            "standout": "Brutal claws aur intense attitude",
+            "statusAfter": "Deadpool ke saath fight mein focused",
+            "statusLine": "Ek reluctant aur battle-worn variant"
+          },
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Bureaucrat",
+            "connections": [
+              "Wade Wilson ko recruitment offer karta hai"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Wade ko uske universe ke danger ke baare mein warn karta hai."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Mr. Paradox",
+            "roleBadge": "TVA Agent",
+            "standout": "Calm authority",
+            "statusAfter": "TVA operations control mein",
+            "statusLine": "TVA official jo timeline manage karta hai"
+          }
+        ],
+        "hook_title": "Multiverse Ka Unlikely Alliance",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Deadpool aur Wolverine milkar apne universes ko collapsing danger se bacha paayenge?",
+        "prev_bridge": "Wade Wilson ki peaceful life tab badal jati hai jab TVA uske dwar par aati hai.",
+        "pulse_lines": [
+          "Wade Wilson ki civilian life ek sudden multiverse threat se interrupt ho jati hai.",
+          "Apne timeline ko bachane ke liye Wade ko ek reluctant Wolverine ke saath team up karna padta hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:533535"
+}

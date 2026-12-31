@@ -1,0 +1,18 @@
+{
+  "canonical_title": "WandaVision",
+  "folder_slug": "tmdb-85271",
+  "media_type": "series",
+  "metadata": {
+    "canonical_title": "WandaVision",
+    "episode_offset": 0,
+    "folder_slug": "tmdb-85271",
+    "media_type": "series",
+    "part_number": 0,
+    "provider": "tmdb",
+    "provider_work_id": "85271",
+    "season_number": 1
+  },
+  "provider": "tmdb",
+  "provider_work_id": "85271",
+  "work_key": "tmdb:85271"
+}

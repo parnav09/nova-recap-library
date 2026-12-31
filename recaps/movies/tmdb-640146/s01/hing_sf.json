@@ -1,0 +1,197 @@
+{
+  "pages": [
+    {
+      "content_hash": "54c7e8159a693887300538cf612d5e7bebef19d2f6150ca379b1397f4f457155",
+      "episode_page_json": {
+        "acts": [
+          {
+            "content": "Cassie Lang ek Quantum signal bhejti hai, jisse Scott Lang aur parivaar ek mysterious, hidden universe ke andar drop ho jaate hain.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Cassie Lang"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Scott Lang"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup"
+          },
+          {
+            "content": "Janet Van Dyne apna purana past secret yaad karti hai jab Scott aur Hope Quantum Realm ke alag factions se milte hain.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Janet Van Dyne"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hope"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point"
+          },
+          {
+            "content": "Ant-Man aur The Wasp ek saath milkar Quantum Realm ki azadi aur apne parivaar ko ghar wapas laane ke liye ladte hain.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ant-Man"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "The Wasp"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax"
+          }
+        ],
+        "beats": [
+          {
+            "content": "Cassie Lang ek Quantum signal bhejti hai, jisse Scott Lang aur parivaar ek mysterious, hidden universe ke andar drop ho jaate hain.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Cassie Lang"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Scott Lang"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Act 1 Setup"
+          },
+          {
+            "content": "Janet Van Dyne apna purana past secret yaad karti hai jab Scott aur Hope Quantum Realm ke alag factions se milte hain.",
+            "epRef": "Act 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Janet Van Dyne"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hope"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Act 2 Turning Point"
+          },
+          {
+            "content": "Ant-Man aur The Wasp ek saath milkar Quantum Realm ki azadi aur apne parivaar ko ghar wapas laane ke liye ladte hain.",
+            "epRef": "Act 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Ant-Man"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "The Wasp"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Act 3 Climax"
+          }
+        ],
+        "display_label": "ACT I",
+        "entities": [
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Reluctant Hero",
+            "connections": [
+              "Cassie Lang ki protection",
+              "Hope Van Dyne ke saath partnership"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Apni beti Cassie ko bachaane ke liye Quantum Realm ke khatron ka saamna karta hai."
+            ],
+            "importance": "MAIN",
+            "name": "Scott Lang / Ant-Man",
+            "roleBadge": "Hero",
+            "standout": "Parivaar ke liye kisi bhi hat tak jaane ko tayyar",
+            "statusAfter": "Quantum Realm ke baahar aane ki koshish mein active",
+            "statusLine": "Quantum Realm mein bachaav ki koshish kar raha hai"
+          },
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Strategic Partner",
+            "connections": [
+              "Scott Lang ki partner",
+              "Janet Van Dyne ki beti"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Scott ke saath milkar Quantum Realm ke dangerous terrain ko navigate karti hai."
+            ],
+            "importance": "MAIN",
+            "name": "Hope Van Dyne / The Wasp",
+            "roleBadge": "Co-Hero",
+            "standout": "Sharp fighting skills aur quick thinking",
+            "statusAfter": "Team ke saath battle mein aligned",
+            "statusLine": "Scott aur apne parivaar ka saath de rahi hai"
+          },
+          {
+            "actTags": [
+              "Act I",
+              "Act II",
+              "Act III"
+            ],
+            "archetype": "Young Activist",
+            "connections": [
+              "Scott Lang ki beti"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Quantum signal device banakar inadvertently sabhi ko Quantum Realm mein bhej deti hai."
+            ],
+            "importance": "KEY",
+            "name": "Cassie Lang",
+            "roleBadge": "Catalyst",
+            "standout": "Inquisitive nature aur strong moral compass",
+            "statusAfter": "Quantum environment mein survive kar rahi hai",
+            "statusLine": "Naye realm mein hero banne ki koshish mein"
+          }
+        ],
+        "hook_title": "Quantum Realm Ka Bulawa",
+        "is_major_twist": false,
+        "next_up_hook": "Kya Scott aur unki team Quantum Realm se safe wapas laut paayeinge?",
+        "prev_bridge": "Scott Lang ki normal zindagi mein Cassie ka naya experiment ek bada mod le aata hai.",
+        "pulse_lines": [
+          "Cassie ka ek naya device pure parivaar ko ek anjaane realm mein kheench leta hai.",
+          "Scott aur Hope ko ek naye micro-universe ki dangerous reality samajh aati hai."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "hing_sf",
+  "unit_key": "s01",
+  "work_key": "tmdb:640146"
+}
