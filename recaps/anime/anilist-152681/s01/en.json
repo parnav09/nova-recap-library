@@ -1,0 +1,145 @@
+{
+  "pages": [
+    {
+      "content_hash": "01ea0b2bb018e36bf62982e235e2500faf6f2ce647b33e8b2b6b2e89a6395781",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "When their parents remarry, Yuta Asamura and his new stepsister Saki Ayase find themselves sharing a living space, deciding to maintain a cautious, polite distance.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yuta Asamura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Saki Ayase"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Pragmatic Student",
+            "connections": [
+              "Saki Ayase"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Establishes initial boundaries with his new stepsister."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Yuta Asamura",
+            "roleBadge": "Protagonist",
+            "standout": "Maintains a calm and logical demeanor.",
+            "statusAfter": "Living under the same roof as Saki.",
+            "statusLine": "Sharing a new home with his stepsister"
+          },
+          {
+            "archetype": "Reserved Student",
+            "connections": [
+              "Yuta Asamura"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Agrees to set ground rules for their new living arrangement."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Saki Ayase",
+            "roleBadge": "Protagonist",
+            "standout": "Guarded against emotional vulnerability.",
+            "statusAfter": "Adapting to the new household.",
+            "statusLine": "Navigating a complicated family dynamic"
+          }
+        ],
+        "hook_title": "A Sudden Shared Roof",
+        "is_major_twist": false,
+        "next_up_hook": "A simple morning routine begins to blur the lines of their agreement.",
+        "prev_bridge": "The beginning of an unusual cohabitation.",
+        "pulse_lines": [
+          "Yuta and Saki adjust to living under the same roof.",
+          "They establish strict boundaries to keep their distance."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f840be66ca4cdc3fdcb4ca66d2eb0b189b9b5b0bbceba71c5815be38bb0d117a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuta and Saki negotiate a deal regarding household chores and cooking, sharing a quiet fried egg breakfast that slowly breaks down their emotional walls.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "fried egg"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Reserved Student",
+            "connections": [
+              "Yuta Asamura"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Makes a deal with Yuta regarding household tasks."
+            ],
+            "importance": "MAIN",
+            "name": "Saki Ayase",
+            "roleBadge": "Protagonist",
+            "standout": "Shows a hint of vulnerability during breakfast.",
+            "statusAfter": "Growing slightly more comfortable with Yuta.",
+            "statusLine": "Sharing domestic responsibilities"
+          },
+          {
+            "archetype": "Pragmatic Student",
+            "connections": [
+              "Saki Ayase"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Shares a quiet morning meal with Saki."
+            ],
+            "importance": "MAIN",
+            "name": "Yuta Asamura",
+            "roleBadge": "Protagonist",
+            "standout": "Navigates the unspoken tension smoothly.",
+            "statusAfter": "Establishing a stable routine.",
+            "statusLine": "Adjusting to domestic life"
+          }
+        ],
+        "hook_title": "Boundaries and Breakfast",
+        "is_major_twist": false,
+        "next_up_hook": "The fragile balance of their daily interactions continues to evolve.",
+        "prev_bridge": "A quiet breakfast shifts their dynamic.",
+        "pulse_lines": [
+          "A deal is struck over morning cooking.",
+          "Small domestic moments challenge their guarded rules."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:152681"
+}

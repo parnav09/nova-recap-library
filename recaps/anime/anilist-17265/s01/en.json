@@ -1,0 +1,474 @@
+{
+  "pages": [
+    {
+      "content_hash": "bf4c18e8841a12bef1bfd4aebfa2c069a36f273f631058852af85afa61105910",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "When the twelfth expansion pack launches, veteran player Shiroe and thousands of others are abruptly sucked into the virtual fantasy world of Elder Tale without any clear way to log out.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Elder Tale"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Trapped in the Game"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu",
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Wakes up in Akihabara",
+              "Meets up with Naotsugu"
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Shiroe",
+            "roleBadge": "Protagonist",
+            "standout": "Keeps a calm head amid panic.",
+            "statusAfter": "Active in Akihabara",
+            "statusLine": "Trapped in Elder Tale, analyzing the new reality."
+          },
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Finds Shiroe in the streets",
+              "Joins forces for survival"
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Naotsugu",
+            "roleBadge": "Ally",
+            "standout": "Brings comic relief and reliability.",
+            "statusAfter": "Party with Shiroe",
+            "statusLine": "Reunites with Shiroe in the virtual world."
+          }
+        ],
+        "hook_title": "The Apocalypse",
+        "is_major_twist": false,
+        "next_up_hook": "A dangerous battle awaits as players face aggressive monsters in the starting zones.",
+        "prev_bridge": "The apocalypse begins as the game becomes reality.",
+        "pulse_lines": [
+          "Thirty thousand gamers find themselves trapped inside Elder Tale.",
+          "Shiroe awakens in the game world and assesses the chaos."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b4851f0287d777814e1e416c6a32e965add54b51afaafa7d79dacd6714998617",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe, Naotsugu, and the assassin Akatsuki team up to rescue vulnerable players from hostile monsters, discovering the brutal physical consequences of combat in this new reality.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Akatsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "First Real Combat"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Rescues players in combat",
+              "Pledge loyalty to Shiroe"
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Akatsuki",
+            "roleBadge": "Main Ally",
+            "standout": "Lethal precision in battle.",
+            "statusAfter": "Joined Shiroe",
+            "statusLine": "Joins Shiroe's party as a stealth assassin."
+          }
+        ],
+        "hook_title": "The Battle of Loka",
+        "is_major_twist": false,
+        "next_up_hook": "The chaotic state of Akihabara demands a coordinated political structure.",
+        "prev_bridge": "The trio forms a cohesive fighting unit.",
+        "pulse_lines": [
+          "Players struggle to adapt to combat mechanics in the altered reality.",
+          "Shiroe and Naotsugu encounter lost adventurers in need of help."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b929b574d1ad47671f4e8e417c39c340e413bd15fb60fb4d63f4595428834f84",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe and Naotsugu travel to Palm to rescue trapped players, discovering deeper systemic changes in the environment and combat mechanics.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Naotsugu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Journey to Palm"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Travels to Palm",
+              "Analyzes combat systems"
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Protagonist",
+            "standout": "Calculates every tactical advantage.",
+            "statusAfter": "Active in Palm",
+            "statusLine": "Investigating mechanics in Palm."
+          },
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Engages monsters in combat"
+            ],
+            "importance": "MAIN",
+            "name": "Naotsugu",
+            "roleBadge": "Ally",
+            "standout": "Reliable front-line defense.",
+            "statusAfter": "Active in Palm",
+            "statusLine": "Protecting allies in the field."
+          },
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Scouts ahead for threats"
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Ally",
+            "standout": "Sworn to protect Shiroe.",
+            "statusAfter": "Active in Palm",
+            "statusLine": "Guiding the party through shadows."
+          }
+        ],
+        "hook_title": "The Depths of Palm",
+        "is_major_twist": false,
+        "next_up_hook": "An escape plan must be forged as dangers close in from all sides.",
+        "prev_bridge": "The party ventures outward to understand the extent of the cataclysm.",
+        "pulse_lines": [
+          "Shiroe and companions journey to the region of Palm.",
+          "They face the harsh realities of combat in the game world."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a4985455d7c078951e96ad9d0582df2eedfc43d03622c2820b107ed6095a06e7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe formulates a precise strategy to liberate cornered lower-level players from dangerous foes, securing a vital victory.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Tactical Escape"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu",
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Directs the rescue operation"
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Protagonist",
+            "standout": "Mastermind of the battlefield.",
+            "statusAfter": "Victorious in Palm",
+            "statusLine": "Executing a flawless rescue strategy."
+          },
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Tanks enemy damage"
+            ],
+            "importance": "MAIN",
+            "name": "Naotsugu",
+            "roleBadge": "Ally",
+            "standout": "Unyielding defense.",
+            "statusAfter": "Ready for the return",
+            "statusLine": "Holding the frontline during extraction."
+          },
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Strikes key enemies"
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Ally",
+            "standout": "Lethal precision.",
+            "statusAfter": "Ready for the return",
+            "statusLine": "Neutralizing targets swiftly."
+          }
+        ],
+        "hook_title": "Escape",
+        "is_major_twist": false,
+        "next_up_hook": "The road back to Akihabara holds unforeseen political turbulence.",
+        "prev_bridge": "Trapped players await salvation in hostile territory.",
+        "pulse_lines": [
+          "The group orchestrates a daring rescue operation.",
+          "Teamwork proves essential against overwhelming odds."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f018efd571b5786101d1df45342467aef5c464da757ee3fa2e90d54db71e6e6a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Returning to Akihabara, Shiroe confronts the oppressive rule of the Crescent Moon Alliance and rogue guilds exploiting vulnerable players.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Akihabara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "City in Turmoil"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu",
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Analyzes the city's power structure"
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Protagonist",
+            "standout": "Determined to bring order.",
+            "statusAfter": "Planning intervention",
+            "statusLine": "Observing the corruption in Akihabara."
+          },
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Supports Shiroe's assessment"
+            ],
+            "importance": "MAIN",
+            "name": "Naotsugu",
+            "roleBadge": "Ally",
+            "standout": "Ready for action.",
+            "statusAfter": "Supporting Shiroe",
+            "statusLine": "Witnessing the city's decay."
+          },
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Gathers intelligence"
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Ally",
+            "standout": "Vigilant protector.",
+            "statusAfter": "Supporting Shiroe",
+            "statusLine": "Patrolling the city streets."
+          }
+        ],
+        "hook_title": "Return to Akihabara",
+        "is_major_twist": false,
+        "next_up_hook": "A definitive resolve is forged to reclaim the city's future.",
+        "prev_bridge": "The successful rescue opens the path home.",
+        "pulse_lines": [
+          "The party heads back to the city.",
+          "Akihabara is suffering from guild exploitation."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a10c99ea17d2321ca03d63907e5ab676ef12114899ef566e8ce97af9705205f0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe resolves to take matters into his own hands, initiating a grand strategy to unite players and check the power of exploitative guilds.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Strategist's Resolve"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu",
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Initiates the grand plan"
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Protagonist",
+            "standout": "The birth of Log Horizon.",
+            "statusAfter": "Leading the new guild",
+            "statusLine": "Founding a new movement to save the city."
+          },
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Commits to Shiroe's plan"
+            ],
+            "importance": "MAIN",
+            "name": "Naotsugu",
+            "roleBadge": "Ally",
+            "standout": "Loyal companion.",
+            "statusAfter": "Member of the new guild",
+            "statusLine": "Joining Shiroe's new venture."
+          },
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Stands by Shiroe's side"
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Ally",
+            "standout": "Unyielding loyalty.",
+            "statusAfter": "Member of the new guild",
+            "statusLine": "Swearing allegiance to the new guild."
+          }
+        ],
+        "hook_title": "Resolve",
+        "is_major_twist": true,
+        "next_up_hook": "The newly formed alliance prepares for its first major political maneuver.",
+        "prev_bridge": "The chaotic state of Akihabara demands a coordinated political structure.",
+        "pulse_lines": [
+          "Shiroe lays the groundwork for a new guild.",
+          "Plans are set in motion to liberate Akihabara."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:17265"
+}

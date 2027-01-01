@@ -1,0 +1,655 @@
+{
+  "pages": [
+    {
+      "content_hash": "76fc44819d9cadbe8ab8224b05d044fc2b274b2e1099ad4ac3a0ae22d658ffdc",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Reeling from the devastation left behind in Shibuya, Yuuji Itadori bands together with Chousou to hunt down rogue curses while carrying the heavy burden of guilt.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yuuji Itadori"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Chousou"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Burden of Guilt"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Chousou",
+              "Sukuna"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Hunts rogue cursed spirits alongside Choso across the ruins."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "standout": "Carries the immense psychological weight of Shibuya.",
+            "statusAfter": "Active",
+            "statusLine": "Operating outside Jujutsu High"
+          },
+          {
+            "archetype": "Deuteragonist",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Assists Yuji in exorcising curses."
+            ],
+            "importance": "KEY",
+            "name": "Chousou",
+            "roleBadge": "Sorcerer",
+            "standout": "Provides critical combat support.",
+            "statusAfter": "Active",
+            "statusLine": "Loyal brotherly ally to Yuji"
+          }
+        ],
+        "hook_title": "Shadows of Shibuya",
+        "is_major_twist": false,
+        "next_up_hook": "The executioner prepares to step into the shadows.",
+        "prev_bridge": "Following the catastrophic events of Shibuya, the Jujutsu world plunges into chaotic anarchy.",
+        "pulse_lines": [
+          "Itadori and Choso face the fallout of the horrific Shibuya Incident.",
+          "Jujutsu Headquarters moves swiftly to enforce a harsh sentence."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "21f9bf7d6e050c10452246c43716124f4e5aa5e8447e2a399f320e400d70480e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jujutsu Headquarters revokes Yuuji Itadori's suspended death sentence, appointing the formidable special-grade sorcerer Yuuta Okkotsu as his primary executioner.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yuuta Okkotsu"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuuji Itadori"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Executioner Appointed"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Antagonist-Force",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Accepts the mandate from Headquarters to execute Yuji."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuta Okkotsu",
+            "roleBadge": "Special Grade",
+            "standout": "Exudes terrifying special-grade pressure.",
+            "statusAfter": "Active",
+            "statusLine": "Assigned as Yuji's executioner"
+          },
+          {
+            "archetype": "Ally",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Struggles against the political maneuvering of Jujutsu leadership."
+            ],
+            "importance": "KEY",
+            "name": "Megumi Fushiguro",
+            "roleBadge": "Sorcerer",
+            "standout": "Stands firm despite overwhelming odds.",
+            "statusAfter": "Active",
+            "statusLine": "Navigating impending threats"
+          }
+        ],
+        "hook_title": "The Special-Grade Executioner",
+        "is_major_twist": true,
+        "next_up_hook": "A deadly confrontation looms as the Culling Game draws closer.",
+        "prev_bridge": "As curses multiply unchecked, the higher-ups take extreme measures.",
+        "pulse_lines": [
+          "Yuuta Okkotsu returns to active duty with a lethal mandate.",
+          "Megumi Fushiguro and the remaining allies scramble for a way forward."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "33e7eddffe1e5289799fa6adb148cadb279aee315be81fd748245238d4783ba2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuuta Okkotsu confronts Yuuji Itadori with ruthless efficiency, forcing a high-stakes confrontation that tests the limits of both sorcerers in the ruined streets.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yuuta Okkotsu"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuuji Itadori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Colliding Fates"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Yuuta Okkotsu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Engages in a fierce battle against Yuuta."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "standout": "Resilient under pressure.",
+            "statusAfter": "Cornered",
+            "statusLine": "Surviving the lethal onslaught"
+          },
+          {
+            "archetype": "Executioner",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Carries out the assigned execution mandate."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuta Okkotsu",
+            "roleBadge": "Special Grade",
+            "standout": "Overwhelming cursed energy.",
+            "statusAfter": "Active",
+            "statusLine": "Executing orders with absolute precision"
+          }
+        ],
+        "hook_title": "The Shadow Execution",
+        "is_major_twist": false,
+        "next_up_hook": "The truth behind the execution begins to unravel.",
+        "prev_bridge": "The execution mandate takes immediate effect.",
+        "pulse_lines": [
+          "Tension builds as fate closes in on Yuji.",
+          "Old allies clash in a battle of deadly intent."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c809cda2b3f4b32a55fdbf7d1dbc099170624860f678830cf9affd4ee65a3bae",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Megumi Fushiguro and the team uncover crucial details regarding the upcoming Culling Game while dealing with the fallout of the recent skirmish.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Megumi Fushiguro"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Unveiling the Rules"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Gathers intelligence on the Culling Game."
+            ],
+            "importance": "MAIN",
+            "name": "Megumi Fushiguro",
+            "roleBadge": "Sorcerer",
+            "standout": "Analytical mindset.",
+            "statusAfter": "Determined",
+            "statusLine": "Planning the next tactical move"
+          }
+        ],
+        "hook_title": "Behind the Veil",
+        "is_major_twist": false,
+        "next_up_hook": "Preparations for the Culling Game reach a boiling point.",
+        "prev_bridge": "The immediate threat subsides into deeper planning.",
+        "pulse_lines": [
+          "Hidden motives come to light in the shadows.",
+          "Strategies shift as new threats emerge."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5da5a26013070d8122edd5f2458da13414bc3aace82ae11baa0f7acc96de4940",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "The rules of the Culling Game are fully established, forcing the sorcerers to enter the deadly colonies and face unpredictable adversaries head-on.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Culling Game"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Entering the Arena"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Megumi Fushiguro"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Enters the Culling Game colony."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "standout": "Steely resolve.",
+            "statusAfter": "Inside Colony",
+            "statusLine": "Stepping inside the colony boundaries"
+          }
+        ],
+        "hook_title": "Into the Colony",
+        "is_major_twist": false,
+        "next_up_hook": "A formidable player awaits inside the barrier.",
+        "prev_bridge": "The rules are set for the ultimate survival game.",
+        "pulse_lines": [
+          "The boundaries of the game are breached.",
+          "Sorcerers step into an unforgiving arena."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d67c64bc304dcbe54311a5eae0218666ec19c4211404f99fb6d33c8b58866586",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hiromi Higuruma introduces a terrifying domain-based rule system inside the colony, turning a standard fight into a high-stakes courtroom trial.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hiromi Higuruma"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Courtroom Verdict"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Antagonist",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Forces Yuuji into a domain expansion trial."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Hiromi Higuruma",
+            "roleBadge": "Sorcerer",
+            "standout": "Unique legal cursed technique.",
+            "statusAfter": "In Combat",
+            "statusLine": "Presiding over a lethal domain trial"
+          },
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Hiromi Higuruma"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Defends himself in Higuruma's domain."
+            ],
+            "importance": "MAIN",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "standout": "Facing an unprecedented challenge.",
+            "statusAfter": "On Trial",
+            "statusLine": "On trial within the enemy domain"
+          }
+        ],
+        "hook_title": "The Legal Battle",
+        "is_major_twist": true,
+        "next_up_hook": "The verdict of the trial threatens to alter everything.",
+        "prev_bridge": "The team encounters the deadliest players of the game.",
+        "pulse_lines": [
+          "Rules and laws dictate the flow of battle.",
+          "A fierce confrontation erupts within the domain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "051d2939cb6c0116127bee6a68dad07f25d1f935b5f2abd68d66d070c2660dab",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hiromi Higuruma delivers a shocking verdict inside the domain, forcing Yuuji Itadori to confront the heavy burden of his past actions in Shibuya.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hiromi Higuruma"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuuji Itadori"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Judgment Day"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hiromi Higuruma",
+            "roleBadge": "Sorcerer",
+            "statusAfter": "In Control",
+            "statusLine": "Weighing sins within his domain"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "statusAfter": "Convicted",
+            "statusLine": "Facing harsh judgment"
+          }
+        ],
+        "hook_title": "The Domain's Verdict",
+        "is_major_twist": false,
+        "next_up_hook": "The rules of the game shift once more.",
+        "prev_bridge": "The trial began with unexpected tension.",
+        "pulse_lines": [
+          "Judgment is passed within the sacred boundaries.",
+          "The stakes rise as rules dictate survival."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "9735e934a1c54c052b6b783f71f20fad0ff35c1e9db0899951597cada173eaed",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Megumi Fushiguro navigates the treacherous Culling Game colony, encountering dangerous obstacles and cunning adversaries lurking in the dark.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Megumi Fushiguro"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Colony Entry"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Megumi Fushiguro",
+            "roleBadge": "Sorcerer",
+            "statusAfter": "Active",
+            "statusLine": "Navigating the colony"
+          }
+        ],
+        "hook_title": "Shadows of the Colony",
+        "is_major_twist": false,
+        "next_up_hook": "A formidable opponent blocks the path.",
+        "prev_bridge": "The verdict set a new tone for the journey.",
+        "pulse_lines": [
+          "New players enter the deadly arena.",
+          "Alliances form under pressure."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0f2aaf4c437a30cd62969000574d155f4b46a09610588705f96b8f3ff46cff5f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yuuta Okkotsu demonstrates overwhelming special-grade power as he enforces his mandate, leaving no room for error in the chaotic battlefield.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yuuta Okkotsu"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Absolute Power"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Yuuta Okkotsu",
+            "roleBadge": "Special Grade",
+            "statusAfter": "Victorious",
+            "statusLine": "Enforcing execution"
+          }
+        ],
+        "hook_title": "The Executioner's Path",
+        "is_major_twist": false,
+        "next_up_hook": "The final confrontation draws near.",
+        "prev_bridge": "The colony presented unprecedented challenges.",
+        "pulse_lines": [
+          "Power clashes with absolute authority.",
+          "No room for hesitation remains."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5b841f0a6350d189d590ec02179d0d972ac87a4ec2673b8a294c3e222b26a217",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As new rules are introduced into the Culling Game, unexpected alliances emerge to challenge the overarching authority controlling the deadly tournament.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Culling Game"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Game Changing Rules"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "statusAfter": "Determined",
+            "statusLine": "Adapting to new rules"
+          }
+        ],
+        "hook_title": "Colliding Fates",
+        "is_major_twist": true,
+        "next_up_hook": "The battle for survival continues.",
+        "prev_bridge": "The executioner's path reshaped the stakes.",
+        "pulse_lines": [
+          "Secrets of the Culling Game are unraveled.",
+          "A major turning point alters the horizon."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a7ac35f9d505ce1c5a6ea3c1c4653956306510feac15297645aa13a44289a423",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hiromi Higuruma forces Yuuji Itadori into a domain trial where cursed energy is neutralized and sins are judged by a mysterious shinigami.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hiromi Higuruma"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yuuji Itadori"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Judgment Chamber"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Lawyer Turned Sorcerer",
+            "connections": [
+              "Yuuji Itadori"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Traps Itadori inside his domain expansion",
+              "Presents evidence of Itadori's past sins"
+            ],
+            "importance": "MAIN",
+            "name": "Hiromi Higuruma",
+            "roleBadge": "Sorcerer",
+            "standout": "Weighing guilt with absolute precision",
+            "statusAfter": "In Control",
+            "statusLine": "Presiding over the deadly trial"
+          },
+          {
+            "archetype": "Vessel",
+            "connections": [
+              "Hiromi Higuruma"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Navigates the complex rules of Higuruma's domain",
+              "Faces the heavy emotional burden of his actions"
+            ],
+            "importance": "MAIN",
+            "name": "Yuuji Itadori",
+            "roleBadge": "Vessel",
+            "standout": "Accepting responsibility for mass destruction",
+            "statusAfter": "On Trial",
+            "statusLine": "Standing trial for Shibuya"
+          },
+          {
+            "archetype": "Tactician",
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Assesses the chaotic situation in the background"
+            ],
+            "importance": "KEY",
+            "name": "Megumi Fushiguro",
+            "roleBadge": "Sorcerer",
+            "standout": "Analyzing domain rules",
+            "statusAfter": "Active",
+            "statusLine": "Navigating the colony"
+          }
+        ],
+        "hook_title": "Judgment Within The Domain",
+        "is_major_twist": true,
+        "next_up_hook": "The verdict is about to drop, altering the fate of all sorcerers inside the colony.",
+        "prev_bridge": "The rules of the Culling Game continue to push our heroes into dangerous encounters.",
+        "pulse_lines": [
+          "The trials of the Culling Game reach a tense legal battlefield.",
+          "Itadori faces an impossible trial inside Higuruma's domain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s03",
+  "work_key": "anilist:172463"
+}

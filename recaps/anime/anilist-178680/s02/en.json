@@ -1,0 +1,422 @@
+{
+  "pages": [
+    {
+      "content_hash": "fbd4a73549989d39b864108e4030cfe395ecc454f7613fed2dce0df4ec1d438b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Haruka Sakura returns to Furin High School alongside his dependable classmates, ready to defend the town of Makochi from any incoming threats that challenge Bofurin's peace.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Haruka Sakura"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Furin High School"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Brawler",
+            "connections": [
+              "Hajime Umemiya",
+              "Akihiko Nirei"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Leads the charge in protecting the town",
+              "Coordinates with peers for defense"
+            ],
+            "importance": "MAIN",
+            "name": "Haruka Sakura",
+            "roleBadge": "Protagonist",
+            "standout": "Unwavering loyalty to Bofurin.",
+            "statusAfter": "Active",
+            "statusLine": "Defending Makochi with Bofurin"
+          },
+          {
+            "archetype": "Leader",
+            "connections": [
+              "Haruka Sakura"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Provides crucial leadership to the students"
+            ],
+            "importance": "KEY",
+            "name": "Hajime Umemiya",
+            "roleBadge": "Captain",
+            "standout": "Charismatic command.",
+            "statusAfter": "Active",
+            "statusLine": "Guiding the defense force"
+          },
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Haruka Sakura"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Gathers vital information for the group"
+            ],
+            "importance": "KEY",
+            "name": "Akihiko Nirei",
+            "roleBadge": "Support",
+            "standout": "Detailed note-taking.",
+            "statusAfter": "Active",
+            "statusLine": "Recording intelligence for Bofurin"
+          }
+        ],
+        "hook_title": "Return to Furin",
+        "is_major_twist": false,
+        "next_up_hook": "New adversaries approach the territory.",
+        "prev_bridge": "Picking up right after the events of Season 1, Bofurin continues to stand tall as the guardians of Makochi.",
+        "pulse_lines": [
+          "Furin High School faces a brand new challenge as spring arrives.",
+          "Haruka Sakura steps up to protect the town with his comrades."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "dbbc0216874c9e7809f247e45d542d97a2bd5582f8319e2b9c3f4da4bb3a191f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Whispers of a formidable new faction reach the ears of Bofurin, forcing Hayato Suou and Ren Kaji to evaluate security measures across the sprawling town districts.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hayato Suou"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Ren Kaji"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Tactician",
+            "connections": [
+              "Haruka Sakura"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Assesses rival movements with a calm demeanor"
+            ],
+            "importance": "KEY",
+            "name": "Hayato Suou",
+            "roleBadge": "Combatant",
+            "standout": "Composed strategy.",
+            "statusAfter": "Active",
+            "statusLine": "Analyzing incoming threats"
+          },
+          {
+            "archetype": "Enforcer",
+            "connections": [
+              "Hajime Umemiya"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Secures outer sector boundaries"
+            ],
+            "importance": "KEY",
+            "name": "Ren Kaji",
+            "roleBadge": "Commander",
+            "standout": "Authoritative presence.",
+            "statusAfter": "Active",
+            "statusLine": "Patrolling the perimeter"
+          }
+        ],
+        "hook_title": "Shadows over Makochi",
+        "is_major_twist": false,
+        "next_up_hook": "A direct confrontation becomes unavoidable.",
+        "prev_bridge": "With rumors spreading, the tension in Makochi reaches a boiling point.",
+        "pulse_lines": [
+          "Unfamiliar faces test the boundaries of Bofurin's jurisdiction.",
+          "Tensions rise across the streets as old rivalries shift."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ad377c083fb0f19dc66d7b6a4e0b80bd3e939d519ffbb8f38a522216c70f9c19",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "A sudden skirmish erupts in the alleyways, pushing Haruka Sakura and Kyoutarou Sugishita to combine their strength against aggressive outsiders threatening the locals.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Haruka Sakura"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Kyoutarou Sugishita"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Brawler",
+            "connections": [
+              "Kyoutarou Sugishita"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Fights fiercely to protect civilians"
+            ],
+            "importance": "MAIN",
+            "name": "Haruka Sakura",
+            "roleBadge": "Protagonist",
+            "standout": "Exceptional fighting spirit.",
+            "statusAfter": "Active",
+            "statusLine": "Engaged in street combat"
+          },
+          {
+            "archetype": "Enforcer",
+            "connections": [
+              "Haruka Sakura",
+              "Hajime Umemiya"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Unleashes raw power against attackers"
+            ],
+            "importance": "KEY",
+            "name": "Kyoutarou Sugishita",
+            "roleBadge": "Fighter",
+            "standout": "Ferocious defense.",
+            "statusAfter": "Active",
+            "statusLine": "Backing up Sakura in battle"
+          }
+        ],
+        "hook_title": "Clash of Ideals",
+        "is_major_twist": false,
+        "next_up_hook": "The true mastermind reveals their intentions.",
+        "prev_bridge": "As street fights break out, Bofurin's unity is put to the ultimate test.",
+        "pulse_lines": [
+          "Fists fly as opposing forces test Bofurin's resolve.",
+          "Haruka Sakura steps forward to answer the challenge."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3767ed41ddff53e9c49c5771e8df28b028e527a54ed800739387e9aff82b375d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "While resting at the cafe, Kotoha Tachibana counsels the bruised fighters, just as Tasuku Tsubakino arrives to inject vibrant energy and crucial support into the defense.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Kotoha Tachibana"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Tasuku Tsubakino"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Confidant",
+            "connections": [
+              "Haruka Sakura"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Offers wise counsel and hospitality to the students"
+            ],
+            "importance": "KEY",
+            "name": "Kotoha Tachibana",
+            "roleBadge": "Support",
+            "standout": "Calming perspective.",
+            "statusAfter": "Active",
+            "statusLine": "Providing safe haven at the cafe"
+          },
+          {
+            "archetype": "Dynamo",
+            "connections": [
+              "Hajime Umemiya"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Brings tactical flair and strength to the team"
+            ],
+            "importance": "KEY",
+            "name": "Tasuku Tsubakino",
+            "roleBadge": "Combatant",
+            "standout": "Dazzling combat style.",
+            "statusAfter": "Active",
+            "statusLine": "Entering the battlefield with style"
+          }
+        ],
+        "hook_title": "Unseen Pressures",
+        "is_major_twist": false,
+        "next_up_hook": "A massive storm approaches Bofurin's borders.",
+        "prev_bridge": "With allies gathering and wounds tended, the defenders prepare for the next wave.",
+        "pulse_lines": [
+          "Kotoha Tachibana offers refuge and advice at the cafe.",
+          "Tasuku Tsubakino joins the fray with undeniable flair."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a0614ef1216f1954546cf89af4283ed29e95db8c42ac8d91ffa13ba283e2502b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Haruka Sakura and his allies stand firm against approaching adversaries, ready to protect Makochi town with unmatched resolve and fierce street-fighting skills.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Haruka Sakura"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Makochi town"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Defending the Border"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Haruka Sakura",
+            "roleBadge": "Protagonist",
+            "standout": "Unwavering determination",
+            "statusAfter": "Ready for battle",
+            "statusLine": "Guarding the territory"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hayato Suou",
+            "roleBadge": "Allied Fighter",
+            "standout": "Calm and composed demeanor",
+            "statusAfter": "Active",
+            "statusLine": "Providing tactical support"
+          }
+        ],
+        "hook_title": "Storm at the Gates",
+        "is_major_twist": false,
+        "next_up_hook": "The clash intensifies as true intentions come to light.",
+        "prev_bridge": "The storm approaches Bofurin's borders.",
+        "pulse_lines": [
+          "Tensions rise as Bofurin prepares for an incoming threat.",
+          "Haruka Sakura steps up to defend the local territory."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7262cef99d5e7278eea3a049991ccffc23c1edfbc3180c4422cec04a21298d2b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hajime Umemiya steps into the fray, displaying inspiring leadership and overwhelming strength to turn the tide of the intense confrontation.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hajime Umemiya"
+              },
+              {
+                "category": "POWER",
+                "text": "overwhelming strength"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Fight",
+            "title": "The Captain's Might"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hajime Umemiya",
+            "roleBadge": "Captain",
+            "standout": "Commanding presence",
+            "statusAfter": "Victorious",
+            "statusLine": "Leading the defense"
+          },
+          {
+            "entityType": "Character",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Akihiko Nirei",
+            "roleBadge": "Support",
+            "standout": "Detailed observational skills",
+            "statusAfter": "Active",
+            "statusLine": "Recording battle data"
+          }
+        ],
+        "hook_title": "Collision of Ideals",
+        "is_major_twist": true,
+        "next_up_hook": "A new chapter of peace begins in Makochi town.",
+        "prev_bridge": "Haruka Sakura and allies defend the border.",
+        "pulse_lines": [
+          "Fierce confrontations test the bonds within Bofurin.",
+          "Leadership qualities shine under intense pressure."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s02",
+  "work_key": "anilist:178680"
+}

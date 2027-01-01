@@ -1,0 +1,644 @@
+{
+  "pages": [
+    {
+      "content_hash": "9652e9544b9a703cf8f24b60de2f4d1fd7b1737c027ae8452ec7a67335638597",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As winter arrives in Akihabara, Shiroe evaluates the economic stability and the growing needs of the Round Table alliance, planning crucial steps for the future.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Akihabara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Winter's Approach"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Akatsuki",
+              "Naotsugu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Evaluates financial standing of the city.",
+              "Prepares for upcoming winter challenges."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Leader",
+            "standout": "Calm and calculated leadership.",
+            "statusAfter": "Active",
+            "statusLine": "Planning the future economic strategy of Akihabara."
+          }
+        ],
+        "hook_title": "The Apocalypse",
+        "is_major_twist": false,
+        "next_up_hook": "What financial hurdles await the guild masters?",
+        "prev_bridge": "Following the victory against the Goblins, peace briefly settles over Akihabara.",
+        "pulse_lines": [
+          "Akihabara faces a harsh winter after months of stability.",
+          "Shiroe ponders the grand financial blueprint of the city."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "56d066eb3cfba5a98f0587ef2d57571b32a35f462d226ed72c6c0c36281cb928",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Negotiations between various guilds in the region encounter fierce disagreements, testing Shiroe's diplomatic skills and the unity of the Round Table.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CRITICAL",
+                "text": "Round Table"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Diplomatic Friction"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Guardian",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Provides backup during diplomatic meetings."
+            ],
+            "importance": "KEY",
+            "name": "Naotsugu",
+            "roleBadge": "Defender",
+            "standout": "Steadfast ally.",
+            "statusAfter": "Active",
+            "statusLine": "Supporting Shiroe during tense guild talks."
+          }
+        ],
+        "hook_title": "The Battle of Loka",
+        "is_major_twist": false,
+        "next_up_hook": "Will diplomacy prevail or lead to conflict?",
+        "prev_bridge": "Shiroe begins addressing the economic demands of the coming season.",
+        "pulse_lines": [
+          "Guild negotiations face unexpected resistance.",
+          "Tensions rise over resource management."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bf53575e83fcb08ae409886cdb8ac85c2096c48934f7e48e7b020df63af2a1ea",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Adventurers venture into the depths of Palm to secure essential winter resources, discovering dangerous new environments and unexpected monster variants.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Palm"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Into the Depths"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Gathers intelligence in dangerous territory."
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Scout",
+            "standout": "Swift and silent recon.",
+            "statusAfter": "Active",
+            "statusLine": "Scouting ahead in the treacherous depths of Palm."
+          }
+        ],
+        "hook_title": "The Depths of Palm",
+        "is_major_twist": false,
+        "next_up_hook": "Can the exploration team escape safely?",
+        "prev_bridge": "Guild negotiations force the adventurers to look outward for resources.",
+        "pulse_lines": [
+          "Exploration teams uncover hidden dangers.",
+          "New zones present unfamiliar threats to adventurers."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8e722b7026dfba6703f74722943142e5bd638223582fdec8612f855d5edea48a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Cornered by hostile creatures in Palm, the exploration squad executes a risky escape maneuver, utilizing unique combat skills to break through.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Palm"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Daring Breakout"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Secures the escape route for the team."
+            ],
+            "importance": "MAIN",
+            "name": "Akatsuki",
+            "roleBadge": "Scout",
+            "standout": "Critical combat agility.",
+            "statusAfter": "Safe",
+            "statusLine": "Leading the tactical retreat from Palm."
+          }
+        ],
+        "hook_title": "Escape",
+        "is_major_twist": false,
+        "next_up_hook": "What consequences follow the dangerous expedition?",
+        "prev_bridge": "The team finds themselves cornered in the depths of Palm.",
+        "pulse_lines": [
+          "Trapped adventurers must rely on teamwork to survive.",
+          "A daring escape plan is put into motion."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4c693c0f69a5b34fe3d0a89550d759161dfa27b0e17ffea6330f25d6a0e6da66",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe and the team finally make their long-awaited return to Akihabara, facing immediate financial strains and complex administrative challenges as winter approaches the city.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Akihabara"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Homecoming Realities"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Akatsuki",
+              "Naotsugu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Returns to Akihabara.",
+              "Analyzes economic pressures."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Leader",
+            "standout": "Calculating the financial future.",
+            "statusAfter": "Active",
+            "statusLine": "Managing city finances."
+          }
+        ],
+        "hook_title": "Return to Akihabara",
+        "is_major_twist": false,
+        "next_up_hook": "What difficult resolutions await the guild masters?",
+        "prev_bridge": "The party returns after surviving the grueling expedition.",
+        "pulse_lines": [
+          "Shiroe and his group return home safely.",
+          "Financial burdens weigh heavily on the city's future."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "25c5de4678e9f18e1e9ac38e335aa402c4bdd93abb5880cb62804bc9463907a6",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Faced with a deepening economic deficit, Shiroe steps forward during the Round Table conference to propose a daring and controversial solution to secure Akihabara's independence.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "Round Table"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "The Conference Proposal"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Naotsugu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Addresses the Round Table conference.",
+              "Proposes Akihabara's budget strategy."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Leader",
+            "standout": "Unyielding diplomatic resolve.",
+            "statusAfter": "Active",
+            "statusLine": "Presenting financial plans to the Council."
+          }
+        ],
+        "hook_title": "Resolve",
+        "is_major_twist": false,
+        "next_up_hook": "Can the Crescent Moon Alliance rise to the occasion?",
+        "prev_bridge": "Shiroe prepares to face the guild masters.",
+        "pulse_lines": [
+          "Guild leaders gather to discuss monetary crises.",
+          "Shiroe proposes a bold plan."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e73c171809383c27b83e5c627891aada3ff2c6a2a9862f8928c2e6fd8f327c57",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "While the leaders debate macroeconomics, Akatsuki and the younger guild members take on local responsibilities, striving to prove their worth and protect their beloved home.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Akatsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Guild Support"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Takes on local security tasks.",
+              "Reflects on her role beside Shiroe."
+            ],
+            "importance": "KEY",
+            "name": "Akatsuki",
+            "roleBadge": "Protector",
+            "standout": "Steadfast loyalty to the team.",
+            "statusAfter": "Active",
+            "statusLine": "Guarding the streets and supporting allies."
+          }
+        ],
+        "hook_title": "Crescent Moon",
+        "is_major_twist": false,
+        "next_up_hook": "What hidden schemes target the Villain in Glasses?",
+        "prev_bridge": "The Crescent Moon Alliance rallies its members.",
+        "pulse_lines": [
+          "New ventures test the younger members.",
+          "Akatsuki seeks to prove her strength."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4855b887c6fe409d5b9290a2ef6827a3820ad85c74d7f9541c5109d3631c7a83",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe executes a massive financial maneuver that stuns his political rivals, cementing his infamous title as the Villain in Glasses while securing Akihabara's future.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "TWIST",
+                "text": "Villain in Glasses"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Mastermind's Gambit"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Akatsuki",
+              "Naotsugu"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Enacts his bold economic strategy.",
+              "Outmaneuvers political adversaries."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Mastermind",
+            "standout": "Brilliant execution of a high-stakes plan.",
+            "statusAfter": "Victorious",
+            "statusLine": "Executing his financial masterstroke."
+          }
+        ],
+        "hook_title": "Villain in Glasses",
+        "is_major_twist": true,
+        "next_up_hook": "What consequences will follow Shiroe's audacious gamble?",
+        "prev_bridge": "Political tensions reach a boiling point in Akihabara.",
+        "pulse_lines": [
+          "Shiroe faces intense political pressure.",
+          "A shocking tactical move alters the balance of power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2ce4d62bc370bccc966f0d2b26124ab52fa023557c9a595916e9d758edc2dcd7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Shiroe faces intense scrutiny during the high-stakes Round Table Conference as rival leaders question his aggressive financial maneuvers and long-term vision for the city.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "Round Table Conference"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Political Tension"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Presents his economic strategy to the council."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Mastermind",
+            "standout": "Calm under intense political pressure.",
+            "statusAfter": "Respected strategist",
+            "statusLine": "Defending his political stance."
+          },
+          {
+            "archetype": "Assassin",
+            "connections": [
+              "Shiroe"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Keeps watch outside the meeting hall."
+            ],
+            "importance": "KEY",
+            "name": "Akatsuki",
+            "roleBadge": "Guardian",
+            "standout": "Vigilant protector.",
+            "statusAfter": "On standby",
+            "statusLine": "Supporting Shiroe from the shadows."
+          }
+        ],
+        "hook_title": "Round Table Conference",
+        "is_major_twist": false,
+        "next_up_hook": "What new challenges await the heroes as external invitations arrive?",
+        "prev_bridge": "Shiroe's financial gamble creates immediate ripples across Akihabara.",
+        "pulse_lines": [
+          "The political landscape of Akihabara shifts dramatically during the critical assembly.",
+          "Faction leaders debate the future security and economy of the city."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0e51d7e36dc2c6aa08e9a7981433042cd84f56105a7596d14336dafec412445c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As new opportunities arise, individuals across the city begin to reevaluate their standing and take bold steps toward shaping their destinies in this unfamiliar world.",
+            "epRef": "Ep 10",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Seizing Destiny"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Analyzes incoming reports from various guilds."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Mastermind",
+            "standout": "Always thinking three steps ahead.",
+            "statusAfter": "Preparing for outreach",
+            "statusLine": "Planning the next operational phase."
+          }
+        ],
+        "hook_title": "Grab It in Your Hand",
+        "is_major_twist": false,
+        "next_up_hook": "An unexpected message arrives from the Eastal region.",
+        "prev_bridge": "The Round Table concludes with renewed determination.",
+        "pulse_lines": [
+          "Players take decisive actions to secure their personal and collective futures.",
+          "New goals emerge beyond the safe confines of Akihabara."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "acc1e32e0d7516b410d59655e35500a7e567e287058fbee5fb5d2d9198f5580a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "An official invitation from the Eastal region prompts Shiroe and his companions to deliberate on a risky diplomatic journey that could expand their sphere of influence.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Shiroe"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Eastal"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Diplomatic Outreach"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "connections": [
+              "Akatsuki"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Weighs the risks and rewards of the Eastal proposition."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Leader",
+            "standout": "Analytical diplomat.",
+            "statusAfter": "Ready for expedition",
+            "statusLine": "Reviewing the foreign invitation."
+          }
+        ],
+        "hook_title": "An Invitation from Eastal",
+        "is_major_twist": false,
+        "next_up_hook": "The expedition party heads toward the treacherous Forest of Lagranda.",
+        "prev_bridge": "Akihabara receives a summons from outside realms.",
+        "pulse_lines": [
+          "A formal request arrives from external territories, changing diplomatic dynamics.",
+          "Shiroe considers venturing beyond familiar borders."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "58d48c05339dc4845c4d16c7cd3e7e508f25fef7240825dd73a7107b4ffb2b1e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Navigating the perilous Forest of Lagranda, the travelers face fierce monsters and harsh terrain, requiring flawless coordination to survive the treacherous journey.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "LOCATION",
+                "text": "Forest of Lagranda"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Wilderness Trial"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Strategist",
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Manages party combat strategy against forest beasts."
+            ],
+            "importance": "MAIN",
+            "name": "Shiroe",
+            "roleBadge": "Commander",
+            "standout": "Composed tactical leadership.",
+            "statusAfter": "Advancing deeper",
+            "statusLine": "Directing tactical formations in the field."
+          }
+        ],
+        "hook_title": "The Forest of Lagranda",
+        "is_major_twist": false,
+        "next_up_hook": "What awaits the travelers at the end of their arduous expedition?",
+        "prev_bridge": "The journey into the dangerous wilderness begins.",
+        "pulse_lines": [
+          "The travel party encounters environmental hazards while crossing uncharted wilderness.",
+          "Monster encounters test the combat readiness of the vanguard."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s02",
+  "work_key": "anilist:20671"
+}

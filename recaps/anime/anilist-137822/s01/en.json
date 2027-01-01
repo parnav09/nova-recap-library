@@ -1,0 +1,1025 @@
+{
+  "pages": [
+    {
+      "content_hash": "0908e9f18de80668a92a78135d519239c85349312b44d645a73de0f18f68314d",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yoichi Isagi receives an invitation to the radical Blue Lock training facility, where Jinpachi Ego aims to forge Japan's ultimate egoistic striker.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Blue Lock"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Accepts the invitation to Blue Lock."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Joins the project",
+            "statusAfter": "Active",
+            "statusLine": "Entering Blue Lock"
+          }
+        ],
+        "hook_title": "The Dream Begins",
+        "is_major_twist": false,
+        "next_up_hook": "The first survival test begins.",
+        "prev_bridge": "The journey starts here.",
+        "pulse_lines": [
+          "A desperate gamble for Japanese football.",
+          "Three hundred strikers enter the facility."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "37cc6048e167704e0d6816e500a97d3de165ceb3dbb06f632e24834a3cc84760",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Strikers face an unorthodox game of tag inside a confined room, forcing Yoichi Isagi to awaken his hidden spatial awareness and ego.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Adapts during the tag game."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Awakens spatial awareness",
+            "statusAfter": "Active",
+            "statusLine": "Surviving tag"
+          }
+        ],
+        "hook_title": "Tag of Survival",
+        "is_major_twist": false,
+        "next_up_hook": "Teams are forced to form.",
+        "prev_bridge": "Survival instincts ignite.",
+        "pulse_lines": [
+          "A brutal game of tag eliminates the first player.",
+          "Instincts take over under intense pressure."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7f929a75ba472a7ec9cb2d5a5ee6b1458e4ce9b8f77da0e32ceed72049e76650",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team Z struggles to coordinate as individual egos clash against a stronger opponent, pushing Rensuke Kunigami and Meguru Bachira to show their strengths.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Rensuke Kunigami"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Meguru Bachira"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Winger",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dribbles past opponents with flair."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Meguru Bachira",
+            "roleBadge": "Forward",
+            "standout": "Unpredictable playstyle",
+            "statusAfter": "Active",
+            "statusLine": "Playing for Team Z"
+          }
+        ],
+        "hook_title": "The First Match",
+        "is_major_twist": false,
+        "next_up_hook": "A deeper understanding of ego.",
+        "prev_bridge": "Team Z takes the field.",
+        "pulse_lines": [
+          "Team Z steps onto the pitch.",
+          "Chemistry and ego clash instantly."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f84208bb302ffd13aca6a1f5364e42563b0827ad143f50f73e64e8e4b8e54c06",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yoichi Isagi figures out the secret behind scoring through spatial awareness, executing a brilliant goal that seals Team Z's first victory.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Scores the decisive goal for Team Z."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "First official victory",
+            "statusAfter": "Victorious",
+            "statusLine": "Scoring the winner"
+          }
+        ],
+        "hook_title": "The Awakening",
+        "is_major_twist": true,
+        "next_up_hook": "The competition intensifies further.",
+        "prev_bridge": "Victory sparks new ambitions.",
+        "pulse_lines": [
+          "Realizing what it truly means to devour opponents.",
+          "Yoichi Isagi takes the winning shot."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "64b5970e188fa8546d5bf756eeae08d92e9ada83f841ef0c6c2e50f0608eb4a5",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As the matches inside Blue Lock progress, Yoichi Isagi struggles to define his own absolute weapon, realizing that raw survival requires a deeper understanding of his football instincts.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Blue Lock"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Finding the Weapon"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Meguru Bachira"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Analyzes his playstyle to find a unique scoring formula."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Strategic growth",
+            "statusAfter": "Determined",
+            "statusLine": "Searching for his weapon"
+          },
+          {
+            "archetype": "Winger",
+            "connections": [
+              "Yoichi Isagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Encourages teammates to play with creative ego."
+            ],
+            "importance": "KEY",
+            "name": "Meguru Bachira",
+            "roleBadge": "Forward",
+            "standout": "Unpredictable flair",
+            "statusAfter": "Active",
+            "statusLine": "Embracing his monster"
+          }
+        ],
+        "hook_title": "The Awakening of Ego",
+        "is_major_twist": false,
+        "next_up_hook": "New challenges await as rivals step up.",
+        "prev_bridge": "Following their initial breakthrough, Team Z prepares for the next trial.",
+        "pulse_lines": [
+          "Internal pressures rise within Team Z.",
+          "Strikers must discover their unique weapons."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b1a327a5ecc5c2659a365d683b4bc64975c74032a4c83900d4582643252b0272",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team Z faces a fierce test against formidable opponents, forcing Rensuke Kunigami and Hyouma Chigiri to push their physical limits and confront their personal limitations.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Rensuke Kunigami"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hyouma Chigiri"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Clash of Egos"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Power Striker",
+            "connections": [
+              "Hyouma Chigiri"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Uses his powerful left foot to threaten the goal."
+            ],
+            "importance": "KEY",
+            "name": "Rensuke Kunigami",
+            "roleBadge": "Forward",
+            "standout": "Powerful strikes",
+            "statusAfter": "Fighting",
+            "statusLine": "Firing long-range shots"
+          },
+          {
+            "archetype": "Speedster",
+            "connections": [
+              "Rensuke Kunigami"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Holds back his true running potential due to past trauma."
+            ],
+            "importance": "KEY",
+            "name": "Hyouma Chigiri",
+            "roleBadge": "Forward",
+            "standout": "Reserved speed",
+            "statusAfter": "Cautious",
+            "statusLine": "Hiding his speed"
+          }
+        ],
+        "hook_title": "The Match Begins",
+        "is_major_twist": false,
+        "next_up_hook": "A hidden past threatens to break free.",
+        "prev_bridge": "The whistle blows and the intense match kicks off.",
+        "pulse_lines": [
+          "Tensions escalate on the field.",
+          "Individual brilliance clashes with teamwork."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7db700d2669bb1db3b4c1eeeb6761ca4c6020fde5a79de0d45d17bbf5812221f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Overcoming his fear of re-injury, Hyouma Chigiri unleashes his blistering speed, inspiring Team Z with an explosive display of raw athletic talent.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hyouma Chigiri"
+              },
+              {
+                "category": "POWER",
+                "text": "blistering speed"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": "Chigiri's Awakening"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Speedster",
+            "connections": [
+              "Yoichi Isagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Sprints past defenders using his legendary speed."
+            ],
+            "importance": "MAIN",
+            "name": "Hyouma Chigiri",
+            "roleBadge": "Forward",
+            "standout": "Blistering acceleration",
+            "statusAfter": "Liberated",
+            "statusLine": "Running without hesitation"
+          },
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Hyouma Chigiri"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Capitalizes on Chigiri's run to create a scoring chance."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Spatial awareness",
+            "statusAfter": "Inspired",
+            "statusLine": "Reading the field"
+          }
+        ],
+        "hook_title": "The Red Panther Unleashed",
+        "is_major_twist": true,
+        "next_up_hook": "The matches grow harder as elite rivals emerge.",
+        "prev_bridge": "Pressed into a corner, Chigiri must make a choice.",
+        "pulse_lines": [
+          "Chigiri faces his deepest fear.",
+          "A lightning-fast breakthrough changes the game."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d47482986b704684e3d42e532de0bc7fa23f736a17d7e49e85037be5bd0f9fe8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Team Z analyzes their hard-fought victory while Seishirou Nagi and Reo Mikage showcase their overwhelming dominance, proving that higher tiers of talent await.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Seishirou Nagi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Reo Mikage"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Elite Presence"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Genius",
+            "connections": [
+              "Reo Mikage"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Scores effortless goals with extraordinary trapping skills."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Seishirou Nagi",
+            "roleBadge": "Forward",
+            "standout": "Incredible trapping",
+            "statusAfter": "Dominant",
+            "statusLine": "Demonstrating genius control"
+          },
+          {
+            "archetype": "Playmaker",
+            "connections": [
+              "Seishirou Nagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Orchestrates precise passes to support Nagi's genius."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Reo Mikage",
+            "roleBadge": "Midfielder",
+            "standout": "Versatile playmaking",
+            "statusAfter": "Confident",
+            "statusLine": "Playing alongside Nagi"
+          }
+        ],
+        "hook_title": "The Source of Success",
+        "is_major_twist": false,
+        "next_up_hook": "The next stage of selection approaches rapidly.",
+        "prev_bridge": "With the latest match over, the players look toward tougher foes.",
+        "pulse_lines": [
+          "Strategies evolve as matches conclude.",
+          "New threats loom on the horizon."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d270276a69c2f6192a588967cf5938748cad2e5f35f2f3b524ff48ef585429ae",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yoichi Isagi pushes forward, unlocking a new layer of his spatial awareness while facing relentless pressure from opposing players on the field.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Field Vision"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Meguru Bachira"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Unlocks spatial awareness"
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Vision",
+            "statusAfter": "Focused",
+            "statusLine": "Pushing forward"
+          },
+          {
+            "archetype": "Winger",
+            "connections": [
+              "Yoichi Isagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Supports the team's attack"
+            ],
+            "importance": "KEY",
+            "name": "Meguru Bachira",
+            "roleBadge": "Forward",
+            "standout": "Creativity",
+            "statusAfter": "Active",
+            "statusLine": "Playing with flair"
+          },
+          {
+            "archetype": "Striker",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Contributes physical presence"
+            ],
+            "importance": "KEY",
+            "name": "Rensuke Kunigami",
+            "roleBadge": "Forward",
+            "standout": "Power",
+            "statusAfter": "Determined",
+            "statusLine": "Holding the line"
+          }
+        ],
+        "hook_title": "Awakening Desires",
+        "is_major_twist": false,
+        "next_up_hook": "The matches intensify as rivalries deepen.",
+        "prev_bridge": "Tensions rise as the selections continue.",
+        "pulse_lines": [
+          "The match reaches a fever pitch.",
+          "Deeper instincts awaken under pressure."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "ea67bd6de569a59d0f443ff643f9d0f9b0d222230099228af460d35e1df7907c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hyouma Chigiri confronts his past fears, breaking away with blistering speed to secure a crucial play that shifts the momentum of the match.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hyouma Chigiri"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Unleashed Speed"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Speedster",
+            "connections": [
+              "Yoichi Isagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Overcomes injury trauma"
+            ],
+            "importance": "MAIN",
+            "name": "Hyouma Chigiri",
+            "roleBadge": "Forward",
+            "standout": "Pace",
+            "statusAfter": "Liberated",
+            "statusLine": "Running without fear"
+          },
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Hyouma Chigiri"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Capitalizes on Chigiri's run"
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Awareness",
+            "statusAfter": "Inspired",
+            "statusLine": "Reading the play"
+          },
+          {
+            "archetype": "Striker",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Aids the offensive push"
+            ],
+            "importance": "KEY",
+            "name": "Rensuke Kunigami",
+            "roleBadge": "Forward",
+            "standout": "Resolve",
+            "statusAfter": "Steadfast",
+            "statusLine": "Supporting the attack"
+          }
+        ],
+        "hook_title": "Breaking Limits",
+        "is_major_twist": false,
+        "next_up_hook": "New challenges await as the tournament progresses.",
+        "prev_bridge": "Players unlock hidden potentials.",
+        "pulse_lines": [
+          "Players push past their previous boundaries.",
+          "Every second on the clock demands absolute ego."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1d49fe9433b9698821a5607022fe014a2b76f7216bb0d8b8d9d1ac675306b041",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "The match concludes with a dramatic final goal, forcing the defeated players to confront the harsh reality of their elimination from Blue Lock.",
+            "epRef": "Ep 11",
+            "highlights": [],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Decisive Goal"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Secures the winning outcome"
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Clutch play",
+            "statusAfter": "Triumphant",
+            "statusLine": "Victorious yet reflective"
+          },
+          {
+            "archetype": "Winger",
+            "connections": [
+              "Yoichi Isagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Joins the post-match celebration"
+            ],
+            "importance": "KEY",
+            "name": "Meguru Bachira",
+            "roleBadge": "Forward",
+            "standout": "Energy",
+            "statusAfter": "Excited",
+            "statusLine": "Celebrating victory"
+          },
+          {
+            "archetype": "Genius",
+            "connections": [
+              "Reo Mikage"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Watches the unfolding matches"
+            ],
+            "importance": "KEY",
+            "name": "Seishirou Nagi",
+            "roleBadge": "Forward",
+            "standout": "Talent",
+            "statusAfter": "Intrigued",
+            "statusLine": "Observing the field"
+          }
+        ],
+        "hook_title": "The Final Verdict",
+        "is_major_twist": true,
+        "next_up_hook": "The next selection phase brings even tougher opponents.",
+        "prev_bridge": "The climax of the match arrives.",
+        "pulse_lines": [
+          "The whistle blows on a defining match.",
+          "Winners and losers face their ultimate reality."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "56a29828460c0c718606f8da1db3590150f0b9e8c960db1e409bc6dfdc5db8f7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "The survivors advance to the next grueling stage of Blue Lock, where they encounter formidable new rivals and even stricter training conditions.",
+            "epRef": "Ep 12",
+            "highlights": [],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Entering Phase Two"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for the next phase"
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Determination",
+            "statusAfter": "Ready",
+            "statusLine": "Entering new trials"
+          },
+          {
+            "archetype": "Genius",
+            "connections": [
+              "Reo Mikage"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Adapts to the new environment"
+            ],
+            "importance": "KEY",
+            "name": "Seishirou Nagi",
+            "roleBadge": "Forward",
+            "standout": "Skill",
+            "statusAfter": "Engaged",
+            "statusLine": "Facing new challenges"
+          },
+          {
+            "archetype": "Playmaker",
+            "connections": [
+              "Seishirou Nagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Supports Nagi's advancement"
+            ],
+            "importance": "KEY",
+            "name": "Reo Mikage",
+            "roleBadge": "Midfielder",
+            "standout": "Strategy",
+            "statusAfter": "Focused",
+            "statusLine": "Partnering with Nagi"
+          }
+        ],
+        "hook_title": "Next Stage",
+        "is_major_twist": false,
+        "next_up_hook": "The battle for ultimate striker status continues.",
+        "prev_bridge": "The first selection concludes successfully.",
+        "pulse_lines": [
+          "A new selection tier opens its doors.",
+          "The remaining strikers face unprecedented trials."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "84be839fe8f04a99a4f062650b987201cb30216f6f041225db310dfb81568a21",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yoichi Isagi enters the mysterious second selection facility alone, discovering that the format has completely shifted into a solo trial where players must win matches to steal members from each other.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "second selection"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Solo Entry"
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Meguru Bachira"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Enters the second selection facility alone and faces a brand new survival trial."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Adaptability",
+            "statusAfter": "Determined",
+            "statusLine": "Navigating the second selection"
+          }
+        ],
+        "hook_title": "The Second Selection Begins",
+        "is_major_twist": false,
+        "next_up_hook": "Old allies become formidable opponents in the race to survive.",
+        "prev_bridge": "The first selection concludes, pushing the survivors into an intense new phase.",
+        "pulse_lines": [
+          "Strikers enter the second selection arena alone.",
+          "New rules force unexpected partnerships to form."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "09e5ac3fc3c2bdaaa287a23d14562ffbf3ec55ac592fc22490053a40847bbca1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Facing off against top-tier opponents, Yoichi Isagi and his team struggle to contain the overwhelming presence of Seishirou Nagi and Reo Mikage on the opposing side of the pitch.",
+            "epRef": "Ep 14",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Seishirou Nagi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Reo Mikage"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Clash of Talents"
+          }
+        ],
+        "display_label": "EPISODE 14",
+        "entities": [
+          {
+            "archetype": "Prodigy",
+            "connections": [
+              "Reo Mikage"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Demonstrates extraordinary trapping skills and goal-scoring prowess against Isagi's team."
+            ],
+            "importance": "KEY",
+            "name": "Seishirou Nagi",
+            "roleBadge": "Striker",
+            "standout": "Ball Control",
+            "statusAfter": "Victorious",
+            "statusLine": "Dominating the match"
+          },
+          {
+            "archetype": "Playmaker",
+            "connections": [
+              "Seishirou Nagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Coordinates lethal passes with Nagi to dismantle the opposing defense."
+            ],
+            "importance": "KEY",
+            "name": "Reo Mikage",
+            "roleBadge": "Midfielder",
+            "standout": "Vision",
+            "statusAfter": "Focused",
+            "statusLine": "Supporting Nagi's plays"
+          }
+        ],
+        "hook_title": "The Genius Appears",
+        "is_major_twist": false,
+        "next_up_hook": "The stakes rise as the losers face the threat of losing their teammates.",
+        "prev_bridge": "New trials demand immediate adaptation from every surviving striker.",
+        "pulse_lines": [
+          "Powerful rivals step onto the field.",
+          "Matches test individual growth against elite talent."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 14,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3d58fcc3c8de83ff7713b7c97af45707a7527e37afbc64c57aef5ac35c3c8100",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Following a crushing defeat, Yoichi Isagi makes the pivotal choice to take Seishirou Nagi onto his team, fundamentally altering the team dynamic and forcing Reo to experience separation.",
+            "epRef": "Ep 15",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Seishirou Nagi"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Draft"
+          }
+        ],
+        "display_label": "EPISODE 15",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Seishirou Nagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Chooses Nagi as his draft pick after a fierce tactical battle."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Strategic Choice",
+            "statusAfter": "Stepped Up",
+            "statusLine": "Expanding his team"
+          }
+        ],
+        "hook_title": "Stealing a Future",
+        "is_major_twist": true,
+        "next_up_hook": "With new members secured, the journey toward the next tier continues.",
+        "prev_bridge": "The intense battle against Nagi and Reo reaches its dramatic climax.",
+        "pulse_lines": [
+          "A painful choice follows a bitter defeat.",
+          "New alliances reshape the trajectory of the tournament."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 15,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5595271bf7f8f45b29fae9b2406efc6ca5a663f878668ad60b5fd6a0f0bd7019",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Yoichi Isagi pushes his spatial awareness to new limits during a high-paced three-man match, attempting to unlock a formula for consistent goal-scoring against elite defenders.",
+            "epRef": "Ep 16",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Yoichi Isagi"
+              },
+              {
+                "category": "POWER",
+                "text": "spatial awareness"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Expanding Vision"
+          }
+        ],
+        "display_label": "EPISODE 16",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Seishirou Nagi"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Leverages his growing spatial awareness to anticipate plays and create scoring opportunities."
+            ],
+            "importance": "MAIN",
+            "name": "Yoichi Isagi",
+            "roleBadge": "Forward",
+            "standout": "Evolution",
+            "statusAfter": "Evolving",
+            "statusLine": "Refining his weapon"
+          }
+        ],
+        "hook_title": "The Tri-Way Battle",
+        "is_major_twist": false,
+        "next_up_hook": "The second selection pushes every player closer to their absolute breaking point.",
+        "prev_bridge": "New teammates integrate into Isagi's squad for the upcoming trials.",
+        "pulse_lines": [
+          "Complex matches require higher levels of spatial awareness.",
+          "Rivalries intensify as top scorers lock horns."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 16,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:137822"
+}

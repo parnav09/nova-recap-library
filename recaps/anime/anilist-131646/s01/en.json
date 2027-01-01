@@ -1,0 +1,312 @@
+{
+  "pages": [
+    {
+      "content_hash": "58794bc0636327bc81402b68787b5857000193bba0160d9455dbf7083b08ce68",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Noé Archivist journeys to Paris seeking the legendary Book of Vanitas, only to be attacked by a malnomen vampire on the airship before a eccentric human healer intervenes.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Noé Archivist"
+              },
+              {
+                "category": "TWIST",
+                "text": "Book of Vanitas"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Airship Ambush"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Naive Vampire Seeker",
+            "connections": [
+              "Vanitas"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Boards an airship to Paris",
+              "Encounters a malnomen vampire attack"
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Noé Archivist",
+            "roleBadge": "Protagonist",
+            "standout": "Charmed by Vanitas's bold entrance.",
+            "statusAfter": "Aligned with Vanitas",
+            "statusLine": "Searching for the cursed grimoire in Paris"
+          },
+          {
+            "archetype": "Eccentric Human Doctor",
+            "connections": [
+              "Noé Archivist"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Saves Noé from a frenzied vampire",
+              "Cures the malnomen using his grimoire"
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Vanitas",
+            "roleBadge": "Protagonist",
+            "standout": "Claims to be a doctor for vampires.",
+            "statusAfter": "Traveling with Noé",
+            "statusLine": "Wielding the cursed blue grimoire"
+          }
+        ],
+        "hook_title": "Encounter on the Airship",
+        "is_major_twist": false,
+        "next_up_hook": "The duo arrives in Paris where dark forces gather around the blue grimoire.",
+        "prev_bridge": "Noé begins his fateful journey.",
+        "pulse_lines": [
+          "Noé Archivist boards an airship bound for Paris.",
+          "A mysterious human doctor calling himself Vanitas appears."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "246c092572b57350d22a3e22a8cdd1caed2897254982fd9fb7b55aace8578f53",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Vanitas drags Noé through the vibrant streets of Paris, meeting informant Dante while revealing his controversial mission to cure all cursed vampires against their will.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Vanitas"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Dante"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Parisian Intelligence"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Information Broker",
+            "connections": [
+              "Vanitas"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Provides leads on cursed vampires to Vanitas"
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Dante",
+            "roleBadge": "Ally",
+            "standout": "Always demands payment for secrets.",
+            "statusAfter": "Supplying further leads",
+            "statusLine": "Broker of information in Paris"
+          }
+        ],
+        "hook_title": "Welcome to the City of Flowers",
+        "is_major_twist": false,
+        "next_up_hook": "A sinister presence stalks them through the foggy alleys.",
+        "prev_bridge": "The mysterious alliance is established.",
+        "pulse_lines": [
+          "Noé and Vanitas explore the bustling streets of Paris.",
+          "Dante provides crucial intelligence about vampire curses."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "61d18444342abd3d82952fbac867257a07f71c9841b10a36496a1e6df41fe8b3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Investigating reports of a cursed vampire, Vanitas and Noé confront Amelia, testing Noé's resolve as he weighs the true cost of trusting his new human companion.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Amelia"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Noé"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Confronting Amelia"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Vampire in Hiding",
+            "connections": [
+              "Vanitas",
+              "Noé"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Becomes the target of Vanitas's curative crusade"
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Amelia",
+            "roleBadge": "Target",
+            "standout": "Struggles against her altering mind.",
+            "statusAfter": "Under Vanitas's care",
+            "statusLine": "Afflicted by a growing curse"
+          }
+        ],
+        "hook_title": "Fangs That Lay Bare Blood",
+        "is_major_twist": false,
+        "next_up_hook": "A masked ball hides deadly secrets in the dead of night.",
+        "prev_bridge": "Parisian streets hold many hidden dangers.",
+        "pulse_lines": [
+          "Dark rumors pull the duo into a dangerous confrontation.",
+          "Amelia's hidden past threatens to expose them all."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bb46ac9b7bb264eebed71e72bfebc83a234be897a994ac6052bb79ab158b8d20",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Vanitas and Noé infiltrate a lavish masquerade ball among high-ranking vampires, where concealed identities and sudden hostility put their fragile mission in immediate jeopardy.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Vanitas"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Masquerade Intrusion"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Vampire Observer",
+            "connections": [
+              "Vanitas"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Infiltrates the masquerade ball with Vanitas"
+            ],
+            "importance": "MAIN",
+            "name": "Noé Archivist",
+            "roleBadge": "Protagonist",
+            "standout": "Keeps a cautious eye on Vanitas.",
+            "statusAfter": "Deep inside enemy territory",
+            "statusLine": "Navigating high-society vampire politics"
+          }
+        ],
+        "hook_title": "Night of Mocking Masks",
+        "is_major_twist": true,
+        "next_up_hook": "The masquerade descends into chaos as hidden motives come to light.",
+        "prev_bridge": "Amelia's situation led them straight to the ball.",
+        "pulse_lines": [
+          "The pair infiltrates a high-society vampire masquerade.",
+          "Hidden enemies close in under the cover of festive masks."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1a676fbc1caa1e0d5651db81e1fb3a82042704e034a5406d392a1aa3e10864c8",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Noé and Vanitas navigate complex relationships as hidden pasts come to light, forcing both humans and vampires to confront uncomfortable truths about their alliances.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Noé"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Vanitas"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Confronting Truths"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Vampire Observer",
+            "connections": [
+              "Vanitas"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Explores connections and uncovers vital clues"
+            ],
+            "importance": "MAIN",
+            "name": "Noé Archivist",
+            "roleBadge": "Protagonist",
+            "standout": "Determined to understand Vanitas's true intentions.",
+            "statusAfter": "Engaged in ongoing investigations",
+            "statusLine": "Investigating deeper mysteries with Vanitas"
+          },
+          {
+            "archetype": "Human Doctor",
+            "connections": [
+              "Noé Archivist"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Pushes forward with his crusade despite mounting tension"
+            ],
+            "importance": "MAIN",
+            "name": "Vanitas",
+            "roleBadge": "Protagonist",
+            "standout": "Guarding his secrets closely.",
+            "statusAfter": "Proceeding with his mission",
+            "statusLine": "Wielding the grimoire amidst rising suspicions"
+          }
+        ],
+        "hook_title": "Ties of the Past",
+        "is_major_twist": false,
+        "next_up_hook": "The fragile partnership faces its ultimate test as new threats emerge.",
+        "prev_bridge": "The chaotic aftermath of the masquerade leaves lingering questions for the duo.",
+        "pulse_lines": [
+          "Unraveling secrets beneath the Parisian surface.",
+          "Old bonds and new dangers collide in the shadows."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:131646"
+}

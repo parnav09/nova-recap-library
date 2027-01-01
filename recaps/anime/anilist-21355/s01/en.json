@@ -1,0 +1,1381 @@
+{
+  "pages": [
+    {
+      "content_hash": "69c18ee12da358ebe611ac0fea98dd055fcc013d4cbfdaa225023c6e300bb50e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki is abruptly transported from a convenience store to a bustling fantasy capital filled with strange demi-humans and magic.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Isekai Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Gets suddenly summoned to a fantasy capital.",
+              "Meets Emilia and dies protecting her."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Discovers Return by Death after being brutally slain.",
+            "statusAfter": "Alive (Looped back)",
+            "statusLine": "Transported to a fantasy world with no gear or powers, only to discover a cruel time-loop ability."
+          },
+          {
+            "archetype": "Magical Half-Elf",
+            "connections": [
+              "Subaru Natsuki",
+              "Puck"
+            ],
+            "entityType": "HALF-ELF",
+            "episodeRoleSummary": [
+              "Searches for her stolen insignia in the capital.",
+              "Crosses paths with Subaru."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Emilia",
+            "roleBadge": "Heroine",
+            "standout": "Kind-hearted yet burdened by her heritage.",
+            "statusAfter": "Alive",
+            "statusLine": "A silver-haired half-elf searching for her stolen insignia in the royal capital slum."
+          },
+          {
+            "archetype": "Spirit Familiar",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "SPIRIT",
+            "episodeRoleSummary": [
+              "Protects Emilia and interacts with Subaru during daytime hours."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Puck",
+            "roleBadge": "Familiar",
+            "standout": "Deals with mana limits and goes to sleep at night.",
+            "statusAfter": "Active",
+            "statusLine": "A magical spirit companion bound to Emilia, manifested as a flying cat."
+          }
+        ],
+        "hook_title": "The End of the Beginning",
+        "is_major_twist": true,
+        "next_up_hook": "Subaru wakes up again at the fruit stand, realizing his death reset reality.",
+        "prev_bridge": "A fateful summoning begins a harrowing cycle.",
+        "pulse_lines": [
+          "A sudden summoning plunges Subaru into an alternate fantasy capital.",
+          "A fateful first death sets off a mysterious rewind of time."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bb0365e9fffa6355bdae371edd137f47ca61834090cca682c11517f63bfdebd2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki wakes up inside the sprawling Roswaal Mansion, treated by Emilia and cared by the twin maids Rem and Ram.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Emilia"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Awakening in the Mansion"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Isekai Protagonist",
+            "connections": [
+              "Emilia",
+              "Rem",
+              "Ram"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Wakes up in the mansion.",
+              "Interacts with the maids."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Adapts to his new environment.",
+            "statusAfter": "Alive",
+            "statusLine": "Recovering in the mansion after another loop."
+          },
+          {
+            "archetype": "Maid",
+            "connections": [
+              "Ram",
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [
+              "Serves in the mansion.",
+              "Monitors Subaru."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Rem",
+            "roleBadge": "Maid",
+            "standout": "Sharp blue hair and cautious demeanor.",
+            "statusAfter": "Alive",
+            "statusLine": "Maid of the Roswaal Mansion."
+          },
+          {
+            "archetype": "Maid",
+            "connections": [
+              "Rem",
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [
+              "Serves in the mansion.",
+              "Teases Subaru."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Ram",
+            "roleBadge": "Maid",
+            "standout": "Sharp pink hair and sharp tongue.",
+            "statusAfter": "Alive",
+            "statusLine": "Twin maid of the Roswaal Mansion."
+          }
+        ],
+        "hook_title": "The Mansion's Secret",
+        "is_major_twist": false,
+        "next_up_hook": "Subaru tries to secure a permanent place in the mansion.",
+        "prev_bridge": "Subaru wakes up again after resetting time.",
+        "pulse_lines": [
+          "Subaru learns about the mansion and its residents.",
+          "He recovers from his injuries under watchful eyes."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "62ab0641b40d72ef4769921fc8c201cf7dfe3868e6e8b9b08051f58295cfcf59",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki begins his new life as a butler in the mansion, trying to learn the ropes while getting closer to Emilia.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Life as a Butler"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Isekai Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Takes on chores.",
+              "Spends time with Emilia."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Tries hard to integrate.",
+            "statusAfter": "Alive",
+            "statusLine": "Working hard as a mansion butler."
+          },
+          {
+            "archetype": "Half-Elf Princess",
+            "connections": [
+              "Subaru Natsuki",
+              "Puck"
+            ],
+            "entityType": "ELF",
+            "episodeRoleSummary": [
+              "Interacts with Subaru.",
+              "Studies for the royal selection."
+            ],
+            "importance": "MAIN",
+            "name": "Emilia",
+            "roleBadge": "Heroine",
+            "standout": "Shows kindness to Subaru.",
+            "statusAfter": "Alive",
+            "statusLine": "Benefactor and candidate for the throne."
+          }
+        ],
+        "hook_title": "Starting Life from Zero",
+        "is_major_twist": false,
+        "next_up_hook": "A sudden illness threatens Subaru's peaceful routine.",
+        "prev_bridge": "Subaru settled into the mansion as a newcomer.",
+        "pulse_lines": [
+          "Subaru starts working as a butler in the mansion.",
+          "He builds rapport with the residents despite his odd habits."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0886d54a79e100c9a6999b3c584193d142f4927b2bd0669b4458d911ba951a2e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki visits the local village with Emilia and the maids, discovering more about the surrounding domain and its people.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Village Visit"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Isekai Protagonist",
+            "connections": [
+              "Emilia",
+              "Rem",
+              "Ram"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Interacts with villagers.",
+              "Builds local bonds."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Wins over the local children.",
+            "statusAfter": "Alive",
+            "statusLine": "Visiting the village with the mansion residents."
+          }
+        ],
+        "hook_title": "The Happy Manticore",
+        "is_major_twist": false,
+        "next_up_hook": "A hidden curse threatens the village and the mansion.",
+        "prev_bridge": "Subaru enjoyed a brief period of peace.",
+        "pulse_lines": [
+          "Subaru leaves the mansion for a trip to the nearby village.",
+          "Dark forces begin to stir around the domain."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "e024a992e97b92bb08ebdb8ca1c20fb615216ecd1070cb9562d4ac22fc1b322a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki suffers a sudden, agonizing death from an unknown curse, forcing him to restart his journey yet again.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "TWIST",
+                "text": "curse"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Fatal Curse"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Isekai Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Succumbs to a curse.",
+              "Triggers Return by Death."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Experiences another horrific demise.",
+            "statusAfter": "Reset via Return by Death",
+            "statusLine": "Stuck in another deadly loop due to a curse."
+          }
+        ],
+        "hook_title": "The Morning Promised Is Far Away",
+        "is_major_twist": true,
+        "next_up_hook": "Subaru must uncover the source of the curse before it kills him again.",
+        "prev_bridge": "Subaru explored the village and bonded with its residents.",
+        "pulse_lines": [
+          "Subaru falls victim to a mysterious lethal curse.",
+          "Time loops once again as he faces a brutal demise."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "6af00e564ca527f8f292df09aa54269d4161f11296cea988d23addc247b0043b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki investigates the cursed village and discovers he has been bitten by a mabeast, leading straight back to Rem.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Curse Discovery"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Uncovers the mabeast threat.",
+            "statusAfter": "Searching for answers in the mansion",
+            "statusLine": "Investigating the lethal curse."
+          },
+          {
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Rem",
+            "roleBadge": "Maid",
+            "standout": "Holds deep hostility.",
+            "statusAfter": "Confronted by Subaru",
+            "statusLine": "Under suspicion by Subaru."
+          }
+        ],
+        "hook_title": "The Curse Unveiled",
+        "is_major_twist": false,
+        "next_up_hook": "A terrifying night in the forest awaits.",
+        "prev_bridge": "Subaru wakes up yet again to unravel the mystery of his death.",
+        "pulse_lines": [
+          "Subaru investigates the source of the deadly curse plaguing the mansion.",
+          "Suspicion falls heavily on the maids as secrets begin to unravel."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0ccf88fbe57af51020c037af87b20354ac5104c1cfb769e38f7ddcd9c30c43e3",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki suffers another brutal death in the dark, forcing yet another painful reset via Return by Death.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "The Dark Forest"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Resets time once more.",
+            "statusAfter": "Alive in the new loop",
+            "statusLine": "Trapped in a cycle of deaths."
+          }
+        ],
+        "hook_title": "Joy, Apathy, and Missing Understanding",
+        "is_major_twist": false,
+        "next_up_hook": "Subaru plots his escape into the forest.",
+        "prev_bridge": "The curse strikes before Subaru can stop it.",
+        "pulse_lines": [
+          "Tragedy strikes again as the curse claims Subaru in the dead of night.",
+          "Another reset forces him to rethink his entire strategy."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "7ec6f31899bf1650e6ab7efff79a761f60998443d93720e1fed36191d75b00dc",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki and Rem face a swarm of deadly mabeasts in the forest, pushing their combat limits to the absolute edge.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Forest Ambush"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Rem",
+            "roleBadge": "Maid",
+            "standout": "Unleashes her demonic power.",
+            "statusAfter": "Badly injured in battle",
+            "statusLine": "Fighting fiercely against mabeasts."
+          }
+        ],
+        "hook_title": "I Cry, Crying Out, Screaming My Lungs Out",
+        "is_major_twist": false,
+        "next_up_hook": "Ram arrives to turn the tide.",
+        "prev_bridge": "Subaru drags Rem into the woods to save her.",
+        "pulse_lines": [
+          "Subaru attempts to flee the mansion with Rem into the dangerous forest.",
+          "Mabeasts attack, forcing a desperate battle for survival."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0459df64ad09f8c5e68521f9c054309d956423d0bbe12601eebbd9e234f29045",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Reinhard van Astrea arrives just in time to obliterate the mabeast threat, saving Subaru Natsuki and the maids.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Reinhard van Astrea"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": "Knight of the Hero"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Reinhard van Astrea",
+            "roleBadge": "Knight",
+            "standout": "Defeats the mabeast leader effortlessly.",
+            "statusAfter": "Victor and savior",
+            "statusLine": "Heroic intervention in the forest."
+          },
+          {
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Ram",
+            "roleBadge": "Maid",
+            "standout": "Works alongside Subaru.",
+            "statusAfter": "Safe at the mansion",
+            "statusLine": "Protecting her sister Rem."
+          }
+        ],
+        "hook_title": "The Meaning of Courage",
+        "is_major_twist": true,
+        "next_up_hook": "A peaceful era begins at the Roswaal Mansion.",
+        "prev_bridge": "The battle against the mabeasts reaches its climax.",
+        "pulse_lines": [
+          "Ram and Subaru team up to rescue Rem from the demon beast horde.",
+          "Reinhard's timely arrival saves everyone from total destruction."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1d0e720f7700488020e47c2acf6c535cc2f61f177ca77e35671888c488fcc350",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki enters the royal capital with Emilia, eager to enjoy sightseeing, but the shadow of the royal selection looms heavily over the city.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Emilia"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Arrival at the Capital"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Arrives in the capital and joins Emilia."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Excited for new adventures.",
+            "statusAfter": "In the capital",
+            "statusLine": "Exploring the royal capital."
+          },
+          {
+            "archetype": "Candidate",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HALF-ELF",
+            "episodeRoleSummary": [
+              "Travels to the capital for political duties."
+            ],
+            "importance": "MAIN",
+            "name": "Emilia",
+            "roleBadge": "Heroine",
+            "standout": "Graceful under pressure.",
+            "statusAfter": "Preparing for meetings",
+            "statusLine": "Preparing for the royal selection."
+          }
+        ],
+        "hook_title": "The Capital Beckons",
+        "is_major_twist": false,
+        "next_up_hook": "Political rivalries surface within the royal palace.",
+        "prev_bridge": "Leaving the mansion behind for the bustling capital.",
+        "pulse_lines": [
+          "Subaru arrives at the majestic royal capital alongside Emilia and company.",
+          "Political tensions rise as candidates gather for the royal selection."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cb181c3533d44cf724a47756c287549e9498b5b8713f4b55929d111ce2619e7e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki faces intense scrutiny and humiliation inside the royal castle as other candidates and knights challenge his right to stand beside Emilia.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Emilia"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Castle Confrontation"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Defends Emilia against hostile nobles."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Suffers a major emotional blow.",
+            "statusAfter": "Distraught",
+            "statusLine": "Humiliated in the throne room."
+          },
+          {
+            "archetype": "Candidate",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HALF-ELF",
+            "episodeRoleSummary": [
+              "Tells Subaru to stay away for his own safety."
+            ],
+            "importance": "MAIN",
+            "name": "Emilia",
+            "roleBadge": "Heroine",
+            "standout": "Pushes Subaru away.",
+            "statusAfter": "Inside the castle",
+            "statusLine": "Separated from Subaru after the dispute."
+          }
+        ],
+        "hook_title": "Remembrance of Grueling Days",
+        "is_major_twist": false,
+        "next_up_hook": "A bitter argument shatters the bond between Subaru and Emilia.",
+        "prev_bridge": "Entering the grand halls of the royal palace.",
+        "pulse_lines": [
+          "Subaru struggles to keep up with the harsh political realities.",
+          "Old tensions flare up inside the castle grounds."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "484ab0e8a9204cbaef8846408e2133dc094aab38889b022a51327f21ab8a3d5f",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki stays behind in the capital to train and prove his worth, struggling with his growing sense of helplessness and alienation from Emilia.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Stubborn Resolve"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Attempts to master combat skills."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Pushes his body to absolute limits.",
+            "statusAfter": "Exhausted",
+            "statusLine": "Training hard in the capital."
+          },
+          {
+            "archetype": "Healer",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMI-HUMAN",
+            "episodeRoleSummary": [
+              "Treats Subaru's reckless training wounds."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Felix Argyle",
+            "roleBadge": "Knight",
+            "standout": "Uses water magic skillfully.",
+            "statusAfter": "At the estate",
+            "statusLine": "Healing Subaru's injuries."
+          }
+        ],
+        "hook_title": "Return to the Capital",
+        "is_major_twist": false,
+        "next_up_hook": "Danger creeps closer to the mansion as Subaru remains in the city.",
+        "prev_bridge": "The painful rift between Subaru and Emilia deepens.",
+        "pulse_lines": [
+          "Subaru refuses to abandon Emilia despite their falling out.",
+          "Dark forces begin to gather in the shadows of the capital."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "999ecbdc5249dc5743ded0c8b88bf2918fdceec514052fc029c952685e1b10a7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki causes a disgraceful scene at the castle assembly, leading Emilia to cut all ties with him in a heartbreaking climax of lost trust.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Emilia"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Breaking Point"
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Emilia"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Humiliates himself publicly and loses Emilia's trust."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Hits rock bottom emotionally.",
+            "statusAfter": "Abandoned",
+            "statusLine": "Completely broken and alienated."
+          },
+          {
+            "archetype": "Candidate",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HALF-ELF",
+            "episodeRoleSummary": [
+              "Ends her relationship with Subaru for good."
+            ],
+            "importance": "MAIN",
+            "name": "Emilia",
+            "roleBadge": "Heroine",
+            "standout": "Firm and heartbroken decision.",
+            "statusAfter": "Departed",
+            "statusLine": "Walking away from Subaru."
+          }
+        ],
+        "hook_title": "Self-Annihilation Fiend",
+        "is_major_twist": true,
+        "next_up_hook": "A fresh nightmare begins as new threats surround the isolated mansion.",
+        "prev_bridge": "Tensions reach a boiling point inside the royal assembly.",
+        "pulse_lines": [
+          "Subaru's inflated ego and desperation lead to a catastrophic public breakdown.",
+          "Emilia officially severs ties, leaving Subaru utterly broken."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c050eaf6735c206008623323b3848559e03616023e35cc81ade56c66ba67a779",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru discovers the mansion abandoned and brutally attacked by the Witch Cult, leading to a horrifying encounter with Petelgeuse and the tragic death of Rem.",
+            "epRef": "Ep 14",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Twist",
+            "title": "Mansion Massacre"
+          }
+        ],
+        "display_label": "EPISODE 14",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Rem"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Witnesses the horrific destruction of the mansion and Rem's death."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Pushed past his absolute breaking point.",
+            "statusAfter": "Desperate and grieving",
+            "statusLine": "Traumatized by the brutal massacre."
+          },
+          {
+            "archetype": "Loyal Maid",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMON",
+            "episodeRoleSummary": [
+              "Fights valiantly against cultists to save Subaru."
+            ],
+            "importance": "MAIN",
+            "name": "Rem",
+            "roleBadge": "Deuteragonist",
+            "standout": "Shows ultimate devotion.",
+            "statusAfter": "Deceased",
+            "statusLine": "Sacrificing herself to protect Subaru."
+          }
+        ],
+        "hook_title": "The Sickness of Waste and Selfishness",
+        "is_major_twist": false,
+        "next_up_hook": "Can Subaru escape this frozen nightmare alive?",
+        "prev_bridge": "Subaru faces the aftermath of his isolation.",
+        "pulse_lines": [
+          "Subaru stays behind at the mansion while Emilia and others leave.",
+          "A chilling attack by the cult plunges the sanctuary into absolute despair."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 14,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bd1e9c20cb8cba38691e3d5e1b695d9f41afb189674b92de3d28c7c5ef7383c0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Carrying Rem's frozen body back to the capital, Subaru encounters sheer madness before meeting a gruesome end, forcing another desperate loop restart.",
+            "epRef": "Ep 15",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Emotional",
+            "title": "Frozen Despair"
+          }
+        ],
+        "display_label": "EPISODE 15",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Rem"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Carries Rem's body and suffers a horrific death."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Endures psychological torture.",
+            "statusAfter": "Loop Reset",
+            "statusLine": "Trapped in a cycle of overwhelming despair."
+          },
+          {
+            "archetype": "Spirit",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "SPIRIT",
+            "episodeRoleSummary": [
+              "Briefly interacts with a broken Subaru."
+            ],
+            "importance": "KEY",
+            "name": "Beatrice",
+            "roleBadge": "Support",
+            "standout": "Holds cryptic knowledge.",
+            "statusAfter": "In Library",
+            "statusLine": "Confined within her forbidden library."
+          }
+        ],
+        "hook_title": "The Outside Madness",
+        "is_major_twist": true,
+        "next_up_hook": "A new loop begins with fresh resolve.",
+        "prev_bridge": "The mansion falls to the Witch Cult.",
+        "pulse_lines": [
+          "Freezing cold and absolute terror consume the ruined estate.",
+          "Subaru confronts an unimaginable fate before resetting once more."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 15,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "84435bbb856fddb4a13402ba68610356857b051f941a7eebf6d28e6d5bc407bd",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Determined to save everyone, Subaru seeks help from Crusch and Anastasia, but his arrogant demands and lack of leverage result in outright rejection.",
+            "epRef": "Ep 16",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Political Rejection"
+          }
+        ],
+        "display_label": "EPISODE 16",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Crusch Karsten"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Fails to secure military aid from candidate camps."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Meets harsh political realities.",
+            "statusAfter": "Frustrated",
+            "statusLine": "Struggling to find allies against the cult."
+          },
+          {
+            "archetype": "Candidate",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Rejects Subaru due to his lack of standing and pride."
+            ],
+            "importance": "KEY",
+            "name": "Crusch Karsten",
+            "roleBadge": "Rival Leader",
+            "standout": "Displays sharp political acumen.",
+            "statusAfter": "Unconvinced",
+            "statusLine": "Firmly refusing Subaru's baseless demands."
+          }
+        ],
+        "hook_title": "The Greed of Avarice",
+        "is_major_twist": false,
+        "next_up_hook": "The threat of the White Whale looms large.",
+        "prev_bridge": "Subaru resets to break the curse.",
+        "pulse_lines": [
+          "Subaru returns to the capital determined to forge alliances.",
+          "Political tensions block his desperate pleas for help."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 16,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "a66311374ff0c2a97f509bb840be3c3236f6fc9c589e45d2850659fe666aec02",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru confesses his curse to Emilia, violating the taboo and causing a definitive rift, while Rem pulls him back from the abyss with unwavering devotion.",
+            "epRef": "Ep 17",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Confession and Collapse"
+          }
+        ],
+        "display_label": "EPISODE 17",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Emilia",
+              "Rem"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Breaks the taboo of his return-by-death power."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Reaches an emotional low.",
+            "statusAfter": "Humbled by Rem",
+            "statusLine": "Emotionally shattered by his own failures."
+          },
+          {
+            "archetype": "Loyal Maid",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMON",
+            "episodeRoleSummary": [
+              "Delivers a powerful speech to restore Subaru's hope."
+            ],
+            "importance": "MAIN",
+            "name": "Rem",
+            "roleBadge": "Deuteragonist",
+            "standout": "Provides emotional salvation.",
+            "statusAfter": "Committed to Subaru",
+            "statusLine": "Rebuilding Subaru's broken spirit."
+          }
+        ],
+        "hook_title": "Such a Pathetic Grunt",
+        "is_major_twist": false,
+        "next_up_hook": "A renewed partnership prepares for the ultimate hunt.",
+        "prev_bridge": "Political doors close on Subaru.",
+        "pulse_lines": [
+          "Subaru's frustrations boil over into an explosive argument.",
+          "Rem makes a fateful choice that changes everything."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 17,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "80026e1ac5e7144e381948a69bdf375a6180f4bc1b71a0931002ec2ab5c1f0de",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki breaks down completely in front of Rem, confessing all his failures and self-hatred, but Rem responds with unwavering love and pushes him to start over from zero.",
+            "epRef": "Ep 18",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Rem"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Emotional",
+            "title": "Starting from Zero"
+          }
+        ],
+        "display_label": "EPISODE 18",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Rem"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Faces his inner demons and accepts Rem's help."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "A powerful emotional turning point.",
+            "statusAfter": "Determined and humbled.",
+            "statusLine": "Reborn with a renewed sense of purpose."
+          },
+          {
+            "archetype": "Loyal Maid",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "DEMON",
+            "episodeRoleSummary": [
+              "Delivers an inspiring speech to save Subaru's soul."
+            ],
+            "importance": "MAIN",
+            "name": "Rem",
+            "roleBadge": "Deuteragonist",
+            "standout": "Delivers one of the most iconic speeches in the series.",
+            "statusAfter": "Deeply devoted to Subaru.",
+            "statusLine": "Standing firmly by Subaru's side."
+          }
+        ],
+        "hook_title": "From Zero",
+        "is_major_twist": false,
+        "next_up_hook": "Alliances form to hunt the legendary beast.",
+        "prev_bridge": "After reaching rock bottom, Subaru finds his reason to fight.",
+        "pulse_lines": [
+          "Subaru's raw confession strips away his delusions.",
+          "Rem offers absolute devotion to lift him from despair."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 18,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "127890963216384680b53594f1ea1dfa81b2ace670f0db276aa2ceb70231b668",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Subaru Natsuki tries to enlist Crusch Karsten and other camp leaders to fight the White Whale, ultimately clashing with opposition before the gigantic mabeast blocks their road.",
+            "epRef": "Ep 19",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Crusch Karsten"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "White Whale"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "The White Whale Appears"
+          }
+        ],
+        "display_label": "EPISODE 19",
+        "entities": [
+          {
+            "archetype": "Fierce Leader",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Evaluates Subaru's proposal with cold pragmatism."
+            ],
+            "importance": "KEY",
+            "name": "Crusch Karsten",
+            "roleBadge": "Candidate",
+            "standout": "Tests Subaru's resolve.",
+            "statusAfter": "Agrees to form an alliance.",
+            "statusLine": "Negotiating terms with Subaru."
+          },
+          {
+            "archetype": "Merchant",
+            "connections": [
+              "Subaru Natsuki"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Transports Subaru and gets caught in the terrifying encounter."
+            ],
+            "importance": "MINOR",
+            "isNew": true,
+            "name": "Otto Suwen",
+            "roleBadge": "Merchant",
+            "standout": "Provides transport leading to the battle.",
+            "statusAfter": "Terrified by the White Whale.",
+            "statusLine": "Trapped in the chaos of the beast's arrival."
+          }
+        ],
+        "hook_title": "Whiteout",
+        "is_major_twist": false,
+        "next_up_hook": "The allied forces prepare to face the monster in an epic showdown.",
+        "prev_bridge": "Subaru secures a fragile alliance to take down the White Whale.",
+        "pulse_lines": [
+          "Subaru seeks aid from proud candidates.",
+          "The terrifying White Whale descends upon the snow."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 19,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "78b8e8b6482a920595f93bd9cbaf70f1d78dace72675f3bfed4419ea7e2fb39c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "The battle against the White Whale begins with Wilhelm van Astrea leading the assault, using his deep personal hatred and swordsmanship to carve into the fearsome mabeast.",
+            "epRef": "Ep 20",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Wilhelm van Astrea"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "White Whale"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Vengeance in the Mist"
+          }
+        ],
+        "display_label": "EPISODE 20",
+        "entities": [
+          {
+            "archetype": "Vengeful Veteran",
+            "connections": [
+              "White Whale"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Unleashes his wrath upon the White Whale."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Wilhelm van Astrea",
+            "roleBadge": "Swordsman",
+            "standout": "Delivers heavy blows to the beast.",
+            "statusAfter": "Engaged in mortal combat.",
+            "statusLine": "Fighting fiercely against his lifelong nemesis."
+          }
+        ],
+        "hook_title": "Wilhelm van Astrea",
+        "is_major_twist": false,
+        "next_up_hook": "The beast reveals terrifying new abilities to overwhelm the allied army.",
+        "prev_bridge": "The battle lines are drawn against the colossal threat.",
+        "pulse_lines": [
+          "Swords clash against impenetrable scales.",
+          "An old knight seeks vengeance against the monster."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 20,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d28ff2e981264f3ae89be78b97846a080e8ef13d1e1c51d82ae7fd23de340889",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As the White Whale divides itself into three distinct entities, Subaru Natsuki uses the Witch's scent to bait the beast into a trap, turning the tide of the desperate battle.",
+            "epRef": "Ep 21",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Subaru Natsuki"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "White Whale"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Bait Strategy"
+          }
+        ],
+        "display_label": "EPISODE 21",
+        "entities": [
+          {
+            "archetype": "Protagonist",
+            "connections": [
+              "Rem",
+              "Crusch Karsten"
+            ],
+            "entityType": "HUMAN",
+            "episodeRoleSummary": [
+              "Successfully lures the White Whale using the Witch's scent."
+            ],
+            "importance": "MAIN",
+            "name": "Subaru Natsuki",
+            "roleBadge": "Protagonist",
+            "standout": "Takes a massive risk to secure victory.",
+            "statusAfter": "Leading the monster into position.",
+            "statusLine": "Acting as the ultimate decoy against the beast."
+          }
+        ],
+        "hook_title": "A Wager That Defies Despair",
+        "is_major_twist": true,
+        "next_up_hook": "The final blow approaches as reinforcements arrive.",
+        "prev_bridge": "The battle intensifies as the White Whale unleashes its clones.",
+        "pulse_lines": [
+          "The White Whale splits into multiple illusions.",
+          "Subaru uses his own scent to lure the monster."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 21,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:21355"
+}

@@ -1,0 +1,1204 @@
+{
+  "pages": [
+    {
+      "content_hash": "9c1c3386e23d02f79d780b2401b5c98746c17a020b83984c7eb9e22876a01a4e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Rakuro Hizutome, an obsessive trash-game hunter, discards his usual broken titles to test Shangri-La Frontier, a legendary god-tier virtual reality game boasting millions of active players.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Rakuro Hizutome"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Shangri-La Frontier"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Entering the Masterpiece"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Trash Game Hunter",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Starts playing Shangri-La Frontier for the first time."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Rakuro Hizutome",
+            "roleBadge": "Protagonist",
+            "standout": "Expert gamer dodging standard setups",
+            "statusAfter": "In-game",
+            "statusLine": "Logged into Shangri-La Frontier as Sunraku."
+          }
+        ],
+        "hook_title": "Trash Game Hunter Enters God-Tier",
+        "is_major_twist": false,
+        "next_up_hook": "What bizarre avatar choices will Rakuro make in this new world?",
+        "prev_bridge": "Starting the legendary journey.",
+        "pulse_lines": [
+          "Rakuro Hizutome seeks the thrill of broken retro video games.",
+          "He finally logs into the massive hit Shangri-La Frontier."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cf2e2f77c34907ac8e5a27c9a456224a603c4fde311453ee10095d927fc39dfd",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Opting for a ridiculous bird-mask head and leaving his body bare to maximize agility, Rakuro adopts the name Sunraku and begins exploring the vast new virtual fields.",
+            "epRef": "Ep 2",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "The Bird-Headed Adventurer"
+          }
+        ],
+        "display_label": "EPISODE 02",
+        "entities": [
+          {
+            "archetype": "Adventurer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Customizes avatar with a bird mask and minimal armor."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Player",
+            "standout": "Unique minimalist build",
+            "statusAfter": "Exploring",
+            "statusLine": "Exploring initial zones."
+          }
+        ],
+        "hook_title": "Bird Mask and Bare Basics",
+        "is_major_twist": false,
+        "next_up_hook": "Encountering the first real challenge of the realm.",
+        "prev_bridge": "Entering with a weird avatar setup.",
+        "pulse_lines": [
+          "Rakuro creates his bizarre avatar with a bird head mask.",
+          "He starts his journey completely stripped of standard gear."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 2,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f720b494489dccaa31945c5712b58c897e3cd7832217f86fa1c93f496a56da85",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Applying skills learned from surviving notoriously broken games, Sunraku dismantles early game monsters with uncanny speed, drawing curious glances from other players.",
+            "epRef": "Ep 3",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Reflexes of a Trash Hunter"
+          }
+        ],
+        "display_label": "EPISODE 03",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Defeats local monsters using trash-game evasion tactics."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Player",
+            "standout": "Exceptional evasion skills",
+            "statusAfter": "Leveling up",
+            "statusLine": "Fighter in early zones."
+          }
+        ],
+        "hook_title": "First Blood and Fast Reflexes",
+        "is_major_twist": false,
+        "next_up_hook": "A hidden path opens up to a terrifying encounter.",
+        "prev_bridge": "Testing combat mechanics.",
+        "pulse_lines": [
+          "Sunraku tests his trash-game honed reflexes against early monsters.",
+          "His unorthodox combat style surprises onlookers."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 3,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5faaa984eccfb8148854a2dc3cf36ca6ec953e9ebf9629f84fdfa5456b75fcec",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Straying away from conventional paths, Sunraku triggers a rare event and comes face to face with Lycaon the Nightslayer, one of the game's terrifying unique monsters.",
+            "epRef": "Ep 4",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Lycaon the Nightslayer"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "The Nightslayer Appears"
+          }
+        ],
+        "display_label": "EPISODE 04",
+        "entities": [
+          {
+            "archetype": "Unique Boss",
+            "entityType": "Monster",
+            "episodeRoleSummary": [
+              "Appears suddenly to challenge Sunraku."
+            ],
+            "importance": "KEY",
+            "isNew": true,
+            "name": "Lycaon the Nightslayer",
+            "roleBadge": "Unique Monster",
+            "standout": "Overwhelming predatory aura",
+            "statusAfter": "In combat",
+            "statusLine": "Confronting Sunraku in a hidden area."
+          },
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Encounters Lycaon unexpectedly."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Player",
+            "standout": "Staring down a unique boss",
+            "statusAfter": "Fighting for survival",
+            "statusLine": "Facing an impossible boss."
+          }
+        ],
+        "hook_title": "Meeting the Unique Monster",
+        "is_major_twist": true,
+        "next_up_hook": "Can a low-level player survive an encounter with a unique scenario boss?",
+        "prev_bridge": "Venturing into unknown territory.",
+        "pulse_lines": [
+          "Sunraku stumbles upon a deeply hidden high-level scenario.",
+          "A fearsome unique monster appears before him."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 4,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "93b7e442aa115ccb675a6e36e75efdfdbb60a62928673f25437447db96cdda4e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku struggles desperately against Lycaon the Nightslayer, utilizing all his trash-game hunter reflexes to survive the brutal onslaught of the unique monster.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Lycaon the Nightslayer"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Surviving the Night"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "connections": [
+              "Lycaon the Nightslayer"
+            ],
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Dodges lethal attacks from the unique monster."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Extreme evasion skills",
+            "statusAfter": "Injured but alive",
+            "statusLine": "Fighting for survival against Lycaon."
+          }
+        ],
+        "hook_title": "The Battle Against Lycaon",
+        "is_major_twist": false,
+        "next_up_hook": "Can Sunraku find a way to land even a single hit?",
+        "prev_bridge": "The battle begins with overwhelming danger.",
+        "pulse_lines": [
+          "Sunraku faces the terrifying Unique Monster.",
+          "Every single move means instant death."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "5d5c0001869c14c23be424a6ddb92e2085f73fa9489831f06b8eef13991ece00",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Having survived the terrifying encounter, Sunraku analyzes his experience and prepares for his next grand adventure in the vast world of Shangri-La Frontier.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "New Horizons"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for future quests."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Resilient mindset",
+            "statusAfter": "Ready for exploration",
+            "statusLine": "Recovering and planning next steps."
+          }
+        ],
+        "hook_title": "Beyond the Threshold",
+        "is_major_twist": false,
+        "next_up_hook": "What new town or challenge awaits him?",
+        "prev_bridge": "The unique monster encounter leaves a lasting mark.",
+        "pulse_lines": [
+          "The grueling encounter comes to its close.",
+          "New paths open up for the skilled player."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "b362f9e0ae85ccaddd75f4e31be826f47efb66ecf3fa3137c706c44494cf9389",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku explores new towns, upgrading his weaponry and interacting with fellow players while uncovering deeper lore about the game's hidden mechanics.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Preparing for Battle"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Buys new items and talks to merchants."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Smart resource management",
+            "statusAfter": "Well-equipped",
+            "statusLine": "Upgrading gear in town."
+          }
+        ],
+        "hook_title": "Gathering Gear",
+        "is_major_twist": false,
+        "next_up_hook": "A tough new dungeon calls out to him.",
+        "prev_bridge": "Gear upgrades are essential for survival.",
+        "pulse_lines": [
+          "Sunraku visits new locations to upgrade equipment.",
+          "Encounters with other players change his solo routine."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "23c70ce4fb9e912ddf1f73a24fd1c3531833e25489ff75c4b95e6b923b24780e",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Venture into a perilous new labyrinth, Sunraku uses his wits and newly acquired gear to overcome tricky traps and fierce monster guardians.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Labyrinth Trial"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Fights dungeon monsters and disarms traps."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Tactical dungeon crawling",
+            "statusAfter": "Advancing deeper",
+            "statusLine": "Exploring a dark dungeon."
+          }
+        ],
+        "hook_title": "Into the Labyrinth",
+        "is_major_twist": false,
+        "next_up_hook": "What lies at the very bottom of the labyrinth?",
+        "prev_bridge": "The journey continues inside uncharted territory.",
+        "pulse_lines": [
+          "A dangerous new dungeon tests his abilities.",
+          "Traps and foes lurk in every dark corner."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "f278048dd5a8baaca46d5265c2ba761e921909902a2df6fd1b4cd8cde93a3946",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku descends further into the treacherous dungeon, facing harsh traps and formidable foes while testing his gaming limits in Shangri-La Frontier.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "LOCATION",
+                "text": "dungeon"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Ready for combat",
+            "statusLine": "Navigating difficult dungeon floors."
+          }
+        ],
+        "hook_title": "Shadows of the Labyrinth",
+        "is_major_twist": false,
+        "next_up_hook": "What awaits in the depths?",
+        "prev_bridge": "Moving deeper into unexplored territory.",
+        "pulse_lines": [
+          "Deeper levels reveal hidden horrors.",
+          "Sunraku prepares for the impending battle."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d2bbdec095b2fe60a8c580380c9f413dbd13ad3c0ab50a8d25e5d5621a9ca0a0",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Facing a terrifying boss monster, Sunraku utilizes every bit of his trash-gaming experience to exploit enemy patterns and turn the tides.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "TWIST",
+                "text": "boss monster"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Victorious in battle",
+            "statusLine": "Engaged in a brutal fight."
+          }
+        ],
+        "hook_title": "The Monster's Domain",
+        "is_major_twist": false,
+        "next_up_hook": "New paths open up after the win.",
+        "prev_bridge": "From exploration to intense combat.",
+        "pulse_lines": [
+          "A fierce encounter shakes the underground.",
+          "Tactical prowess becomes the only way to survive."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bf3085d157222dd07d824c8dfd37def3ee5cf802b352a38cb60d27f6617f6f7c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "After claiming valuable rewards from the dungeon, Sunraku returns to civilization to upgrade his gear and plan his next major quest.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "POWER",
+                "text": "gear"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Gear enhanced",
+            "statusLine": "Upgrading equipment in town."
+          }
+        ],
+        "hook_title": "Rewards and Revelations",
+        "is_major_twist": false,
+        "next_up_hook": "A new challenger approaches.",
+        "prev_bridge": "Returning from the dark depths.",
+        "pulse_lines": [
+          "Rare loot brings new opportunities.",
+          "The adventure expands beyond the maze."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "475a99fc74613da599dafad997a11942d868b7c7e90cde3725322a51e8e3bb4c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku crosses paths with notable players who recognize his unique skills, setting the stage for cooperative challenges and future rivalries.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "CRITICAL",
+                "text": "players"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Ready for multiplayer adventures",
+            "statusLine": "Interacting with other adventurers."
+          }
+        ],
+        "hook_title": "Encounters on the Surface",
+        "is_major_twist": false,
+        "next_up_hook": "The journey continues into uncharted lands.",
+        "prev_bridge": "Meeting others in the vast world.",
+        "pulse_lines": [
+          "Fellow players take notice of his feats.",
+          "New alliances and rivalries begin to form."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "91d8680b5da8a7acd0599425bd6e6cadc368a95172b71d123329bd44cddcbaf1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku delves deeper into the mysteries of Shangri-La Frontier, preparing his gear and meeting new allies as tougher foes approach.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Preparation for Battle"
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for upcoming battles."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Expert gamer",
+            "statusAfter": "Active",
+            "statusLine": "Gear prepared and ready for action"
+          }
+        ],
+        "hook_title": "Shadows of the Past",
+        "is_major_twist": false,
+        "next_up_hook": "The journey into danger continues.",
+        "prev_bridge": "Adventures unfold in the vast world.",
+        "pulse_lines": [
+          "New paths open in the vast virtual world.",
+          "Sunraku prepares for upcoming challenges."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "0c189096cfeea8b84bba1ec047a9d10c9ab3c64a203fa676454135740b42310c",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Exploring uncharted regions, Sunraku uncovers hidden lore and faces dangerous monsters that test his unique gaming reflexes.",
+            "epRef": "Ep 14",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Into the Unknown"
+          }
+        ],
+        "display_label": "EPISODE 14",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Fights regional monsters."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Quick reflexes",
+            "statusAfter": "Active",
+            "statusLine": "Exploring dangerous areas"
+          }
+        ],
+        "hook_title": "Uncharted Territory",
+        "is_major_twist": false,
+        "next_up_hook": "More formidable foes appear.",
+        "prev_bridge": "Sunraku moves into new zones.",
+        "pulse_lines": [
+          "Dangers lurk around every corner.",
+          "Strategy becomes the key to survival."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 14,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3176a93ef95b0169bfaaa410d4d68f4ab0ffe7a22531658a89eb05c23872e6c5",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "A fierce battle erupts against a challenging enemy, pushing Sunraku to his absolute limits in a breathtaking display of skill.",
+            "epRef": "Ep 15",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "The Fierce Duel"
+          }
+        ],
+        "display_label": "EPISODE 15",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Battles a tough enemy."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Combat prowess",
+            "statusAfter": "Victorious",
+            "statusLine": "Engaged in heavy combat"
+          }
+        ],
+        "hook_title": "Clash of Steel",
+        "is_major_twist": false,
+        "next_up_hook": "The aftermath of the intense battle.",
+        "prev_bridge": "Combat begins against the foe.",
+        "pulse_lines": [
+          "Intense combat tests every skill.",
+          "Victory hangs by a thread."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 15,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "857b59e641770d5c1bdd71b021dd05febf8fb424f86364e1bb8c7fc1fa919777",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "After a grueling victory, Sunraku collects rare loot and sets his sights on the next grand challenge awaiting him in the game.",
+            "epRef": "Ep 16",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Next Objectives"
+          }
+        ],
+        "display_label": "EPISODE 16",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Gathers rewards and plans next steps."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Loot collector",
+            "statusAfter": "Ready",
+            "statusLine": "Collecting rare loot"
+          }
+        ],
+        "hook_title": "New Horizons",
+        "is_major_twist": false,
+        "next_up_hook": "New quests await on the horizon.",
+        "prev_bridge": "Victory leads to new opportunities.",
+        "pulse_lines": [
+          "Rewards and recognition follow hard-fought victories.",
+          "The adventure expands further."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 16,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "3d2ac212bd536d181f084f6bd1ed50e7cb62ffdcfa6b81e9d2a36949eafe9790",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku prepares meticulously for the upcoming challenges, analyzing enemy patterns and upgrading gear to secure an edge in the harsh environment of Shangri-La Frontier.",
+            "epRef": "Ep 17",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 17",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Ready for action",
+            "statusLine": "Gearing up for battle"
+          }
+        ],
+        "hook_title": "Shadows of the Past",
+        "is_major_twist": false,
+        "next_up_hook": "The battle lines are drawn as new foes emerge.",
+        "prev_bridge": "Preparations are finalized for the trials ahead.",
+        "pulse_lines": [
+          "Preparations reach a critical juncture as new strategies take shape.",
+          "The journey delves deeper into uncharted territories."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 17,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d471e207e3c20b0ff41e84bce5fd1aa7c8dfe2e90b8081c10869e84eacbb96a1",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku engages in a high-stakes confrontation, utilizing quick reflexes and unorthodox tactics to survive the relentless onslaught of a powerful opponent.",
+            "epRef": "Ep 18",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 18",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Victorious",
+            "statusLine": "In active combat"
+          }
+        ],
+        "hook_title": "Fierce Confrontations",
+        "is_major_twist": false,
+        "next_up_hook": "The aftermath of the fight reveals hidden secrets.",
+        "prev_bridge": "The fierce battle pushes limits to the edge.",
+        "pulse_lines": [
+          "Tensions flare as combatants clash with unrelenting intensity.",
+          "Tactics are tested against formidable adversaries."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 18,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "91fe277b0589a5737285fb8a1cc7d9f1e974c7169f2e6cd7b301a9eb92b36226",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Crucial information regarding the game's hidden mechanics comes to light, providing Sunraku with vital clues needed for the next phase of the adventure.",
+            "epRef": "Ep 19",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 19",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Informative",
+            "statusLine": "Uncovering lore"
+          }
+        ],
+        "hook_title": "Unveiled Truths",
+        "is_major_twist": false,
+        "next_up_hook": "The path forward is illuminated by newfound knowledge.",
+        "prev_bridge": "New lore bridges the gap to the final challenge.",
+        "pulse_lines": [
+          "Mysteries of the world begin to unravel before eager eyes.",
+          "New alliances and discoveries change the landscape."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 19,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "2cafa0eaf119e2e0e24ed54ef2fb006e84eee043d988f8b7c668f11c95770a0a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "An unexpected development alters the battlefield dynamics, forcing Sunraku to adapt on the fly and face an unprecedented threat head-on.",
+            "epRef": "Ep 20",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 20",
+        "entities": [
+          {
+            "entityType": "Human",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "statusAfter": "Engaged",
+            "statusLine": "Facing a major twist"
+          }
+        ],
+        "hook_title": "The Gathering Storm",
+        "is_major_twist": true,
+        "next_up_hook": "The epic conflict continues to unfold.",
+        "prev_bridge": "The storm breaks over the arena of battle.",
+        "pulse_lines": [
+          "Darkness looms on the horizon as a major confrontation approaches.",
+          "All preparation culminates in this pivotal moment."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 20,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "828d2194213ca1b629b0e3d2f3df5ba46c22d7f5d8ef4904b8b00f0abb572171",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku finalizes his preparations alongside his trusted companions, ensuring all items and strategies are perfectly aligned for the looming battle.",
+            "epRef": "Ep 21",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Final Preparations"
+          }
+        ],
+        "display_label": "EPISODE 21",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for the major clash."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Tactical mind",
+            "statusAfter": "Prepared",
+            "statusLine": "Ready for battle"
+          }
+        ],
+        "hook_title": "The Climax Looms",
+        "is_major_twist": false,
+        "next_up_hook": "The battle finally begins.",
+        "prev_bridge": "The stage is set for an epic confrontation.",
+        "pulse_lines": [
+          "Preparations reach their absolute peak before the grand showdown.",
+          "Every tactical advantage is weighed carefully."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 21,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "4797cde3fa75275995a9ebc915b49d13c87346e0dc8b31aa426ca238cca69c76",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "The intense combat sequence unfolds as Sunraku pushes his limits against formidable opposition, testing every ounce of his acquired skills.",
+            "epRef": "Ep 22",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "The Clash Begins"
+          }
+        ],
+        "display_label": "EPISODE 22",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Fights fiercely against the enemy."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Combat prowess",
+            "statusAfter": "Fighting",
+            "statusLine": "Engaged in combat"
+          }
+        ],
+        "hook_title": "Into the Fray",
+        "is_major_twist": false,
+        "next_up_hook": "The stakes rise higher as secrets unfold.",
+        "prev_bridge": "Preparations give way to chaotic action.",
+        "pulse_lines": [
+          "The confrontation commences with overwhelming intensity.",
+          "Enemies strike with unmatched ferocity."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 22,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "04825ae91c3cdf737c8cb27e2fc82aea7391f986026d3607fcda3d3850d7efcf",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku unleashes a hidden tactical maneuver, stunning his adversaries and turning the tide of the desperate battle in his favor.",
+            "epRef": "Ep 23",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Power-Up",
+            "title": "Turning the Tables"
+          }
+        ],
+        "display_label": "EPISODE 23",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Executes a crucial turn of events."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Strategic brilliance",
+            "statusAfter": "Victorious in phase",
+            "statusLine": "Gaining the upper hand"
+          }
+        ],
+        "hook_title": "Turning the Tide",
+        "is_major_twist": true,
+        "next_up_hook": "The final resolution approaches rapidly.",
+        "prev_bridge": "The battle reaches its absolute zenith.",
+        "pulse_lines": [
+          "A critical moment shifts the momentum of the entire encounter.",
+          "Unexpected strategies turn the tables."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 23,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d2022658f0cb30be497af51517aec8182fad51c1c7316c933b59ad512f7098fd",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "With the immediate threat neutralized, Sunraku reflects on the monumental victory and looks forward to the next great adventure.",
+            "epRef": "Ep 24",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Aftermath"
+          }
+        ],
+        "display_label": "EPISODE 24",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Celebrates the triumph and plans ahead."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Resilience",
+            "statusAfter": "Ready for next adventure",
+            "statusLine": "Victorious and contemplative"
+          }
+        ],
+        "hook_title": "Resolution and Beyond",
+        "is_major_twist": false,
+        "next_up_hook": "The adventure continues into uncharted territories.",
+        "prev_bridge": "The climax concludes with stunning success.",
+        "pulse_lines": [
+          "The dust settles on a hard-fought victory.",
+          "New horizons open up for the next journey."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 24,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c1e2a6fdadebd5629d45d60180efb674b172d381e864008ea7d5ab26ff020414",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Sunraku stands at the threshold of new adventures, reviewing his hard-earned triumphs and preparing his equipment for the vast unknown waiting within Shangri-La Frontier.",
+            "epRef": "Ep 25",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Sunraku"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Shangri-La Frontier"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": ""
+          }
+        ],
+        "display_label": "EPISODE 25",
+        "entities": [
+          {
+            "archetype": "Gamer",
+            "entityType": "Human",
+            "episodeRoleSummary": [
+              "Prepares for upcoming quests and organizes gear."
+            ],
+            "importance": "MAIN",
+            "name": "Sunraku",
+            "roleBadge": "Protagonist",
+            "standout": "Tactical mind",
+            "statusAfter": "Eager and prepared",
+            "statusLine": "Ready for the next adventure"
+          }
+        ],
+        "hook_title": "A New Horizon",
+        "is_major_twist": false,
+        "next_up_hook": "The legend continues as fresh quests await.",
+        "prev_bridge": "Reflecting on past battles, the stage is set for the final season chapter.",
+        "pulse_lines": [
+          "The journey reaches its culmination as new paths unfold.",
+          "Sunraku prepares for the next great challenge."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 25,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:151970"
+}

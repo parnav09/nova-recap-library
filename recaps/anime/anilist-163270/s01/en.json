@@ -1,0 +1,63 @@
+{
+  "pages": [
+    {
+      "content_hash": "f3e4a19e5705d93d4b32f13bcb6e1ebf2da48357876c89ba13c716232fd43038",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Haruka Sakura arrives in a rough town seeking to fight his way to the top of Furin High School, but soon discovers the school operates as a protective vigilante force known as Bofurin.",
+            "epRef": "Ep 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Haruka Sakura"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Furin High School"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Arrival at Furin High"
+          }
+        ],
+        "display_label": "EPISODE 01",
+        "entities": [
+          {
+            "archetype": "Delinquent Fighter",
+            "connections": [
+              "Bofurin"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Arrives in the town with strong fighting ambitions.",
+              "Learns about the protective group Bofurin."
+            ],
+            "importance": "MAIN",
+            "isNew": true,
+            "name": "Haruka Sakura",
+            "roleBadge": "Protagonist",
+            "standout": "Distinctive two-toned hair and eyes.",
+            "statusAfter": "Active and exploring the town.",
+            "statusLine": "Arrives in town seeking fights and top status at Furin High."
+          }
+        ],
+        "hook_title": "A New Delinquent Arrives in Town",
+        "is_major_twist": false,
+        "next_up_hook": "Sakura faces his first real test within the streets protected by Bofurin.",
+        "prev_bridge": "The beginning of Sakura's journey in the delinquent-heavy town.",
+        "pulse_lines": [
+          "Haruka Sakura steps into a town notorious for its fighters.",
+          "He encounters unexpected kindness and a town protector group."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:163270"
+}

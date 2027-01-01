@@ -1,0 +1,106 @@
+{
+  "pages": [
+    {
+      "content_hash": "25e7d0298247bd11548e7cb1db1ab5b6c847214d78873970986a36c064b57506",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Loid Forger embarks on a winter family trip with Yor and Anya to advance Operation Strix, while Anya inadvertently sets off a chain of events threatening world peace during a dessert-making contest.",
+            "epRef": "Act 1",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Loid Forger"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Anya"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "The Trip Begins"
+          }
+        ],
+        "display_label": "ACT I",
+        "entities": [
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Spy",
+            "connections": [
+              "Yor Forger",
+              "Anya Forger"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Plans the winter vacation to help Operation Strix."
+            ],
+            "importance": "MAIN",
+            "name": "Loid Forger",
+            "roleBadge": "Twilight",
+            "standout": "Calm and calculated planner.",
+            "statusAfter": "On vacation",
+            "statusLine": "Master spy navigating a family trip."
+          },
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Telepath",
+            "connections": [
+              "Loid Forger",
+              "Yor Forger",
+              "Bond"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Triggers a perilous chain of events over a dessert."
+            ],
+            "importance": "MAIN",
+            "name": "Anya Forger",
+            "roleBadge": "Daughter",
+            "standout": "Innocent yet chaotic catalyst.",
+            "statusAfter": "Involved in trouble",
+            "statusLine": "Telepathic child chasing a sweet reward."
+          },
+          {
+            "actTags": [
+              "Act I"
+            ],
+            "archetype": "Assassin",
+            "connections": [
+              "Loid Forger",
+              "Anya Forger"
+            ],
+            "entityType": "Character",
+            "episodeRoleSummary": [
+              "Acts as the devoted mother on the trip."
+            ],
+            "importance": "MAIN",
+            "name": "Yor Forger",
+            "roleBadge": "Thorn Princess",
+            "standout": "Protective mother figure.",
+            "statusAfter": "On vacation",
+            "statusLine": "Assassin hiding her lethal skills."
+          }
+        ],
+        "hook_title": "Winter Vacation Begins",
+        "is_major_twist": false,
+        "next_up_hook": "The winter getaway spirals out of control.",
+        "prev_bridge": "The Forger family sets off for a peaceful winter retreat.",
+        "pulse_lines": [
+          "Loid plans a family winter getaway to secure Operation Strix.",
+          "Anya seeks out a traditional dessert to win a cooking competition."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 1,
+      "recap_format_version": 3
+    }
+  ],
+  "stream_key": "en",
+  "unit_key": "s01",
+  "work_key": "anilist:158928"
+}

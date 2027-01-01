@@ -293,6 +293,521 @@
       },
       "page_unit_number": 4,
       "recap_format_version": 3
+    },
+    {
+      "content_hash": "8444e21353d2857364e3db9285997cc3be9c23daffab0cb6640f742a657a1ce7",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong reviews his overwhelming powers while the association finalizes the dangerous Jeju Island re-conquest raid involving elite S-rank hunters.",
+            "epRef": "Ep 5",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Jeju Island"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Gathering Storm"
+          }
+        ],
+        "display_label": "EPISODE 05",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "statusAfter": "Ready for deploymenting operations on Jeju Island with his shadows.",
+            "statusLine": "Preparing for the Jeju raid"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Head",
+            "statusAfter": "Monitoring the dangerous raid preparations closely.",
+            "statusLine": "Overseeing hunter deployment"
+          }
+        ],
+        "hook_title": "Shadows Mobilize",
+        "is_major_twist": false,
+        "next_up_hook": "The gates of Jeju Island open to an unprecedented threat.",
+        "prev_bridge": "The Demon Castle clears as Jin-U sets his sights on new horizons.",
+        "pulse_lines": [
+          "The S-rank hunters gather for the perilous Jeju Island operation.",
+          "Jin-U prepares his growing shadow army for what lies ahead."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 5,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "219d724311e140de3023a79f12e65d09044d46229d35a3b629cdf16538176e69",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha and the elite S-rank team touch down on Jeju Island, immediately facing wave after wave of deadly mutated ant monsters in brutal combat.",
+            "epRef": "Ep 6",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              },
+              {
+                "category": "LOCATION",
+                "text": "Jeju Island"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Landing on Hell"
+          }
+        ],
+        "display_label": "EPISODE 06",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "statusAfter": "Engaged in intense frontline battle against the island's monsters.",
+            "statusLine": "Leading the S-rank vanguard"
+          }
+        ],
+        "hook_title": "Shadows of Jeju",
+        "is_major_twist": false,
+        "next_up_hook": "The true terror of the island awakens from the depths.",
+        "prev_bridge": "Preparations conclude as the elite team makes landfall.",
+        "pulse_lines": [
+          "The elite strike team lands on the infested island shores.",
+          "Monstrous foes emerge from the shadows to test the hunters' limits."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 6,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "feefb1c30b1fa65a636e7ad6e6450c16f5f653f7b1f544f2b3290f2c97621451",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "As the raid begins on Jeju Island, Jin-U Seong deploys his advanced tactical units while Geon-Hui Go monitors the hazardous operation from headquarters.",
+            "epRef": "Ep 7",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Geon-Hui Go"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Setup",
+            "title": "Deployment"
+          }
+        ],
+        "display_label": "EPISODE 07",
+        "entities": [
+          {
+            "archetype": "Necromancer",
+            "connections": [
+              "Geon-Hui Go"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Coordinates shadow soldiers on the island."
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "standout": "Tactical brilliance",
+            "statusAfter": "Active on battlefield",
+            "statusLine": "Leading the shadow deployment"
+          },
+          {
+            "archetype": "Leader",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Watches over the raid progress."
+            ],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Head",
+            "standout": "Strategic oversight",
+            "statusAfter": "Monitoring operations",
+            "statusLine": "Monitoring from headquarters"
+          }
+        ],
+        "hook_title": "Shadows of Jeju",
+        "is_major_twist": false,
+        "next_up_hook": "The monsters strike back with terrifying force.",
+        "prev_bridge": "The strike team lands on the island.",
+        "pulse_lines": [
+          "The elite forces clash on the dangerous shores.",
+          "Jin-U prepares his tactical shadow army."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 7,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "8ba64338c5401b193bb1e2336c123e1a198561cc33893b8dbae5a53d6673bdec",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Hae-In Cha engages the monstrous threats on the frontline, showcasing her exceptional swordsmanship while the shadows back her up.",
+            "epRef": "Ep 8",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Frontline Defense"
+          }
+        ],
+        "display_label": "EPISODE 08",
+        "entities": [
+          {
+            "archetype": "Swordsman",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Engages enemies with precise blade skills."
+            ],
+            "importance": "MAIN",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Blade mastery",
+            "statusAfter": "Engaged in combat",
+            "statusLine": "Fighting on the frontline"
+          }
+        ],
+        "hook_title": "Vanguard Clash",
+        "is_major_twist": false,
+        "next_up_hook": "A deeper abyss opens up before the hunters.",
+        "prev_bridge": "The battle intensifies across the island.",
+        "pulse_lines": [
+          "Hae-In Cha enters the front lines of combat.",
+          "Unseen dangers threaten the entire hunter squad."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 8,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "1263d3f7feb5e8a66a52e862b8d2b4209b62fedb632d9e188152a225159af22b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong unleashes his vast shadow legion on the battlefield, stunning Hae-In Cha and dominating the enemy forces with ruthless tactical efficiency.",
+            "epRef": "Ep 9",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Hae-In Cha"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Power-Up",
+            "title": "Legion's Might"
+          }
+        ],
+        "display_label": "EPISODE 09",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "statusAfter": "Active on battlefield",
+            "statusLine": "Leading the shadow deployment"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "statusAfter": "Watching in awe",
+            "statusLine": "Observing the battle"
+          }
+        ],
+        "hook_title": "Shadows Awaken",
+        "is_major_twist": false,
+        "next_up_hook": "The true depth of the dungeon reveals a greater menace.",
+        "prev_bridge": "The battle reaches a fever pitch as shadows flood the zone.",
+        "pulse_lines": [
+          "Jin-U deploys his ultimate shadow army against the monstrous threat.",
+          "Hae-In Cha witnesses the terrifying scale of the necromancer's power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 9,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "c07ebb97d8d3e63ca30e79444db9f24bbac8e289d9b7fc709a3c56b66c38309b",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Geon-Hui Go watches closely from headquarters as Jin-U Seong ventures deeper into the perilous abyss, facing unprecedented magical anomalies.",
+            "epRef": "Ep 10",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Geon-Hui Go"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Lore",
+            "title": "Into the Abyss"
+          }
+        ],
+        "display_label": "EPISODE 10",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Head",
+            "statusAfter": "Observing crisis",
+            "statusLine": "Monitoring from headquarters"
+          }
+        ],
+        "hook_title": "Abyssal Descent",
+        "is_major_twist": false,
+        "next_up_hook": "New combatants step forward to challenge the encroaching darkness.",
+        "prev_bridge": "Jin-U pushes further into the unknown sectors.",
+        "pulse_lines": [
+          "A deeper danger emerges from the dark recesses of the dungeon.",
+          "Association leaders monitor the crisis from afar."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 10,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "cb61e10f5dd6418077c1dbc786c77aae7c4c46c76883d46c0846ea3a735a3d0a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Igris and Beru engage formidable foes in intense combat, securing crucial ground while Jin-U Seong orchestrates the overarching strategy.",
+            "epRef": "Ep 11",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Igris"
+              },
+              {
+                "category": "CHARACTER",
+                "text": "Beru"
+              }
+            ],
+            "isMajorTwist": false,
+            "semanticPill": "Fight",
+            "title": "Shadow Vanguard"
+          }
+        ],
+        "display_label": "EPISODE 11",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Igris",
+            "roleBadge": "Shadow Knight",
+            "statusAfter": "Victorious in skirmish",
+            "statusLine": "Fighting on the front lines"
+          },
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Beru",
+            "roleBadge": "Shadow General",
+            "statusAfter": "Active combatant",
+            "statusLine": "Crushing enemy resistance"
+          }
+        ],
+        "hook_title": "Shadow Clash",
+        "is_major_twist": false,
+        "next_up_hook": "The final confrontation of the arc draws near.",
+        "prev_bridge": "The shadow commanders take charge of the battlefield.",
+        "pulse_lines": [
+          "Fierce combat erupts against elite dungeon adversaries.",
+          "Loyal shadow soldiers protect their master at all costs."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 11,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "d4534335029ede3398aeeb945eba25917016e13b542f13fae9db3779b17862a2",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong successfully concludes the harrowing raid, solidifying his absolute dominance while allies regroup and evaluate the aftermath of the battle.",
+            "epRef": "Ep 12",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Setup",
+            "title": "End of the Raid"
+          }
+        ],
+        "display_label": "EPISODE 12",
+        "entities": [
+          {
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [],
+            "importance": "KEY",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "statusAfter": "Resting after battle",
+            "statusLine": "Victorious commander"
+          }
+        ],
+        "hook_title": "Apex Resolution",
+        "is_major_twist": true,
+        "next_up_hook": "New horizons and greater trials await the shadow monarch.",
+        "prev_bridge": "The climax of the raid concludes with decisive victory.",
+        "pulse_lines": [
+          "The dust settles over a hard-fought and grueling campaign.",
+          "Jin-U Seong stands tall as a beacon of unmatched power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 12,
+      "recap_format_version": 3
+    },
+    {
+      "content_hash": "bbdff6b028d31a5f6a30de91ba186a429c9b6c5d7bbea393475efd7fe802552a",
+      "episode_page_json": {
+        "beats": [
+          {
+            "content": "Jin-U Seong faces intense scrutiny as his true capabilities become harder to conceal, leaving observers questioning his actual hunter rank.",
+            "epRef": "Ep 13",
+            "highlights": [
+              {
+                "category": "CHARACTER",
+                "text": "Jin-U Seong"
+              },
+              {
+                "category": "TWIST",
+                "text": "hunter rank"
+              }
+            ],
+            "isMajorTwist": true,
+            "semanticPill": "Twist",
+            "title": "Unveiling the Power"
+          }
+        ],
+        "display_label": "EPISODE 13",
+        "entities": [
+          {
+            "archetype": "Shadow Monarch",
+            "connections": [
+              "Hae-In Cha",
+              "Geon-Hui Go"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Deals with increasing attention on his true power level",
+              "Navigates difficult questions regarding his rank"
+            ],
+            "importance": "MAIN",
+            "name": "Jin-U Seong",
+            "roleBadge": "S-Rank Ascendant",
+            "standout": "Commands absolute presence.",
+            "statusAfter": "Stepping further into the spotlight",
+            "statusLine": "Confronting deep inquiries into his strength"
+          },
+          {
+            "archetype": "Swordmaster",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Watches Jin-U's actions closely",
+              "Senses the overwhelming aura surrounding him"
+            ],
+            "importance": "KEY",
+            "name": "Hae-In Cha",
+            "roleBadge": "S-Rank Hunter",
+            "standout": "Perceptive and cautious.",
+            "statusAfter": "Investigating further",
+            "statusLine": "Observing Jin-U with intense curiosity"
+          },
+          {
+            "archetype": "Association Leader",
+            "connections": [
+              "Jin-U Seong"
+            ],
+            "entityType": "CHARACTER",
+            "episodeRoleSummary": [
+              "Analyzes the shifting power dynamics within the association",
+              "Monitors Jin-U's alarming growth"
+            ],
+            "importance": "KEY",
+            "name": "Geon-Hui Go",
+            "roleBadge": "Association Head",
+            "standout": "Wise and calculating.",
+            "statusAfter": "Evaluating the next crisis",
+            "statusLine": "Reviewing reports from headquarters"
+          }
+        ],
+        "hook_title": "You Aren't E-Rank, Are You?",
+        "is_major_twist": true,
+        "next_up_hook": "The shadows expand as new challenges test the monarch's limits.",
+        "prev_bridge": "The dust settles, leaving lingering questions about the E-rank hunter's true identity.",
+        "pulse_lines": [
+          "The shadows stir as hidden truths begin to surface.",
+          "A confrontation reveals the staggering depth of newfound power."
+        ],
+        "recap_format_version": 3
+      },
+      "page_unit_number": 13,
+      "recap_format_version": 3
     }
   ],
   "stream_key": "en",
